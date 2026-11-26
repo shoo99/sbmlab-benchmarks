@@ -1,0 +1,9 @@
+search,engine,version,mbr,entrapment,n_target_groups,n_entrapment_groups,entrapment_1pep,entrapment_2pep,entrapment_3pep_plus,share_entrapment_1pep,target_1pep,share_target_1pep,n_0pep,n_no_global_pep,entrapment_1pep_razor,target_1pep_razor,share_entrapment_1pep_razor,share_target_1pep_razor,two_pep_target,two_pep_entrapment,stricter_target,stricter_entrapment
+FragPipe s3 MBR on,fragpipe,FragPipe 24.0,on,"shuffle (FDRBench 1.1.1, protein level, one twin per target peptide)",7753,54,50,3,1,0.9259,1047,0.135,0,,50,1164,0.9259,0.1501,6706,4,6706,3
+MaxQuant s3 MBR on,maxquant,MaxQuant 2.8.1.0,on,"shuffle (FDRBench 1.1.1, protein level, one twin per target peptide)",5411,40,29,10,1,0.725,562,0.1039,0,,29,619,0.725,0.1144,4849,11,4849,5
+FragPipe s3 MBR off,fragpipe,FragPipe 24.0,off,"shuffle (FDRBench 1.1.1, protein level, one twin per target peptide)",7753,54,50,3,1,0.9259,1047,0.135,0,,50,1164,0.9259,0.1501,6706,4,6706,3
+MaxQuant s3 MBR off,maxquant,MaxQuant 2.8.1.0,off,"shuffle (FDRBench 1.1.1, protein level, one twin per target peptide)",5411,40,29,10,1,0.725,562,0.1039,0,,29,619,0.725,0.1144,4849,11,4849,5
+DIA-NN orbi s3 MBR on,diann,DIA-NN 2.3.2,on,"shuffle (FDRBench 1.1.1, protein level, one twin per target peptide)",8744,23,22,1,0,0.9565,746,0.0853,0,24,22,906,0.9565,0.1036,7998,1,7998,3
+DIA-NN orbi s3 MBR off,diann,DIA-NN 2.3.2,off,"shuffle (FDRBench 1.1.1, protein level, one twin per target peptide)",9033,20,17,2,1,0.85,679,0.0752,0,74,17,840,0.85,0.093,8354,3,8354,2
+DIA-NN swath s3 MBR on,diann,DIA-NN 2.3.2,on,"shuffle (FDRBench 1.1.1, protein level, one twin per target peptide)",8415,27,25,2,0,0.9259,476,0.0566,0,41,26,638,0.963,0.0758,7939,2,7939,2
+DIA-NN swath s3 MBR off,diann,DIA-NN 2.3.2,off,"shuffle (FDRBench 1.1.1, protein level, one twin per target peptide)",8758,24,16,8,0,0.6667,452,0.0516,0,76,18,611,0.75,0.0698,8306,8,8306,8

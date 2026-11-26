@@ -1,0 +1,7 @@
+search	engine	version	mbr	result	baseline	entrapment
+FragPipe s1 MBR on repeat	fragpipe	FragPipe 24.0	on	/home/sysoft/entrapment-hye/v2/fp/fp_s1_mbr_on_repeat		/mnt/g/entrapment-hye/v2/db/s1/entrapment_info.json
+FragPipe s1 MBR off repeat	fragpipe	FragPipe 24.0	off	/home/sysoft/entrapment-hye/v2/fp/fp_s1_mbr_off_repeat		/mnt/g/entrapment-hye/v2/db/s1/entrapment_info.json
+MaxQuant s1 MBR off repeat	maxquant	MaxQuant 2.8.1.0	off	/mnt/g/entrapment-hye/v2/mq/mq_s1_mbr_off_repeat/raw/combined/txt		/mnt/g/entrapment-hye/v2/db/s1/entrapment_info.json
+DIA-NN orbi s1 MBR on repeat	diann	DIA-NN 2.3.2	on	/mnt/g/entrapment-hye/v2/orbi/s1_mbr_on_repeat/report.parquet		/mnt/g/entrapment-hye/v2/db/s1/entrapment_info.json
+DIA-NN orbi s1 MBR off repeat (first pass)	diann	DIA-NN 2.3.2	off	/mnt/g/entrapment-hye/v2/orbi/s1_mbr_on_repeat/report-first-pass.parquet		/mnt/g/entrapment-hye/v2/db/s1/entrapment_info.json
+DIA-NN orbi s1 MBR off fresh search	diann	DIA-NN 2.3.2	off	/mnt/g/entrapment-hye/v2/orbi/s1_mbr_off_fresh/report.parquet		/mnt/g/entrapment-hye/v2/db/s1/entrapment_info.json

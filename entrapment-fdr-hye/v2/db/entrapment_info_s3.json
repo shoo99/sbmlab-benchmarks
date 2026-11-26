@@ -1,0 +1,39 @@
+{
+ "mode": "shuffle (FDRBench 1.1.1, protein level, one twin per target peptide)",
+ "seed": 3,
+ "fdrbench_command": "/home/sysoft/tools-ext/fdrbench-1.1.1/fdrbench-1.1.1/fdrbench-1.1.1.jar -level protein -db /home/sysoft/fp-hye/db/hye_sp.fasta -o seed3/fdrbench_out.fasta -I2L -diann -uniprot -fix_nc c -check -fold 1 -seed 3",
+ "target_proteins": 31695,
+ "entrapment_proteins": 31695,
+ "dropped_proteins": 0,
+ "target_peptides_0mc_7-30": 699832,
+ "target_peptides_with_more_than_one_twin": 0,
+ "entrapment_peptides_with_more_than_one_target": 2,
+ "twins_equal_to_their_target": 35,
+ "r_by_digestion": {
+  "0mc_7-30": {
+   "target_peptides": 699832,
+   "entrapment_peptides": 699830,
+   "entrapment_equal_to_target": 36,
+   "r": 1.0
+  },
+  "1mc_7-30_diann": {
+   "target_peptides": 1832367,
+   "entrapment_peptides": 1831977,
+   "entrapment_equal_to_target": 2163,
+   "r": 0.9998
+  },
+  "2mc_7-50_fragpipe": {
+   "target_peptides": 3518981,
+   "entrapment_peptides": 3518418,
+   "entrapment_equal_to_target": 7057,
+   "r": 0.9998
+  }
+ },
+ "r_peptides": 1.0,
+ "r_proteins": 1.0,
+ "targets_starting_with_M": 31615,
+ "entrapment_starting_with_M": 7131,
+ "entrapment_names_not_prefixed": 0,
+ "entrapment_genes_not_prefixed": 0,
+ "peptide_rule": "cleavage after K/R (no P rule), I = L; r for the rules in r_by_digestion"
+}

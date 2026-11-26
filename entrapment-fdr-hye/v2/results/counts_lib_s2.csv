@@ -1,0 +1,107 @@
+search,engine,version,mbr,level,threshold,n_target,n_entrapment,n_baseline_target,r
+FragPipe s2 MBR on,fragpipe,FragPipe 24.0,on,precursor,reported,80024,76,81863,1.0
+FragPipe s2 MBR on,fragpipe,FragPipe 24.0,on,peptide,reported,64756,74,66309,1.0
+FragPipe s2 MBR on,fragpipe,FragPipe 24.0,on,protein,reported,7764,67,7937,1.0
+FragPipe s2 MBR on,fragpipe,FragPipe 24.0,on,precursor_run,reported,399141,310,405673,1.0
+FragPipe s2 MBR on,fragpipe,FragPipe 24.0,on,precursor_run_mbr,reported,79464,61,78731,1.0
+MaxQuant s2 MBR on,maxquant,MaxQuant 2.8.1.0,on,precursor,reported,47023,71,51041,1.0
+MaxQuant s2 MBR on,maxquant,MaxQuant 2.8.1.0,on,peptide,reported,38783,71,42240,1.0
+MaxQuant s2 MBR on,maxquant,MaxQuant 2.8.1.0,on,protein,0.001,4743,6,4771,1.0
+MaxQuant s2 MBR on,maxquant,MaxQuant 2.8.1.0,on,protein,0.005,5185,23,5324,1.0
+MaxQuant s2 MBR on,maxquant,MaxQuant 2.8.1.0,on,protein,0.01,5349,45,5628,1.0
+MaxQuant s2 MBR on,maxquant,MaxQuant 2.8.1.0,on,protein,0.02,5349,45,5628,1.0
+MaxQuant s2 MBR on,maxquant,MaxQuant 2.8.1.0,on,protein,0.05,5349,45,5628,1.0
+MaxQuant s2 MBR on,maxquant,MaxQuant 2.8.1.0,on,precursor_run,reported,232335,264,249508,1.0
+MaxQuant s2 MBR on,maxquant,MaxQuant 2.8.1.0,on,precursor_run_mbr,reported,53359,91,54551,1.0
+FragPipe s2 MBR off,fragpipe,FragPipe 24.0,off,precursor,reported,80024,76,81863,1.0
+FragPipe s2 MBR off,fragpipe,FragPipe 24.0,off,peptide,reported,64756,74,66309,1.0
+FragPipe s2 MBR off,fragpipe,FragPipe 24.0,off,protein,reported,7764,67,7937,1.0
+FragPipe s2 MBR off,fragpipe,FragPipe 24.0,off,precursor_run,reported,319677,249,326942,1.0
+MaxQuant s2 MBR off,maxquant,MaxQuant 2.8.1.0,off,precursor,reported,47023,71,51041,1.0
+MaxQuant s2 MBR off,maxquant,MaxQuant 2.8.1.0,off,peptide,reported,38783,71,42240,1.0
+MaxQuant s2 MBR off,maxquant,MaxQuant 2.8.1.0,off,protein,0.001,4743,6,4771,1.0
+MaxQuant s2 MBR off,maxquant,MaxQuant 2.8.1.0,off,protein,0.005,5185,23,5324,1.0
+MaxQuant s2 MBR off,maxquant,MaxQuant 2.8.1.0,off,protein,0.01,5349,45,5628,1.0
+MaxQuant s2 MBR off,maxquant,MaxQuant 2.8.1.0,off,protein,0.02,5349,45,5628,1.0
+MaxQuant s2 MBR off,maxquant,MaxQuant 2.8.1.0,off,protein,0.05,5349,45,5628,1.0
+MaxQuant s2 MBR off,maxquant,MaxQuant 2.8.1.0,off,precursor_run,reported,178976,173,194957,1.0
+DIA-NN orbi s2 MBR on,diann,DIA-NN 2.3.2,on,precursor,0.001,81880,19,80126,1.0
+DIA-NN orbi s2 MBR on,diann,DIA-NN 2.3.2,on,precursor,0.005,95068,105,96311,1.0
+DIA-NN orbi s2 MBR on,diann,DIA-NN 2.3.2,on,precursor,0.01,99939,182,102336,1.0
+DIA-NN orbi s2 MBR on,diann,DIA-NN 2.3.2,on,precursor,0.02,99939,182,102336,1.0
+DIA-NN orbi s2 MBR on,diann,DIA-NN 2.3.2,on,precursor,0.05,99939,182,102336,1.0
+DIA-NN orbi s2 MBR on,diann,DIA-NN 2.3.2,on,peptide,0.001,69419,19,68306,1.0
+DIA-NN orbi s2 MBR on,diann,DIA-NN 2.3.2,on,peptide,0.005,78984,105,80383,1.0
+DIA-NN orbi s2 MBR on,diann,DIA-NN 2.3.2,on,peptide,0.01,82799,182,85074,1.0
+DIA-NN orbi s2 MBR on,diann,DIA-NN 2.3.2,on,peptide,0.02,82799,182,85074,1.0
+DIA-NN orbi s2 MBR on,diann,DIA-NN 2.3.2,on,peptide,0.05,82799,182,85074,1.0
+DIA-NN orbi s2 MBR on,diann,DIA-NN 2.3.2,on,protein,0.001,8245,2,8540,1.0
+DIA-NN orbi s2 MBR on,diann,DIA-NN 2.3.2,on,protein,0.005,8696,9,8998,1.0
+DIA-NN orbi s2 MBR on,diann,DIA-NN 2.3.2,on,protein,0.01,8858,16,9197,1.0
+DIA-NN orbi s2 MBR on,diann,DIA-NN 2.3.2,on,protein,0.02,9050,38,9392,1.0
+DIA-NN orbi s2 MBR on,diann,DIA-NN 2.3.2,on,protein,0.05,9283,112,9704,1.0
+DIA-NN orbi s2 MBR on,diann,DIA-NN 2.3.2,on,precursor_run,0.001,368263,48,357953,1.0
+DIA-NN orbi s2 MBR on,diann,DIA-NN 2.3.2,on,precursor_run,0.005,457209,304,454804,1.0
+DIA-NN orbi s2 MBR on,diann,DIA-NN 2.3.2,on,precursor_run,0.01,485510,564,485502,1.0
+DIA-NN orbi s2 MBR on,diann,DIA-NN 2.3.2,on,precursor_run,0.02,485510,564,485502,1.0
+DIA-NN orbi s2 MBR on,diann,DIA-NN 2.3.2,on,precursor_run,0.05,485510,564,485502,1.0
+DIA-NN orbi s2 MBR off,diann,DIA-NN 2.3.2,off,precursor,0.001,110439,575,115287,1.0
+DIA-NN orbi s2 MBR off,diann,DIA-NN 2.3.2,off,precursor,0.005,110439,575,115287,1.0
+DIA-NN orbi s2 MBR off,diann,DIA-NN 2.3.2,off,precursor,0.01,110439,575,115287,1.0
+DIA-NN orbi s2 MBR off,diann,DIA-NN 2.3.2,off,precursor,0.02,110439,575,115287,1.0
+DIA-NN orbi s2 MBR off,diann,DIA-NN 2.3.2,off,precursor,0.05,110439,575,115287,1.0
+DIA-NN orbi s2 MBR off,diann,DIA-NN 2.3.2,off,peptide,0.001,89454,574,93723,1.0
+DIA-NN orbi s2 MBR off,diann,DIA-NN 2.3.2,off,peptide,0.005,89454,574,93723,1.0
+DIA-NN orbi s2 MBR off,diann,DIA-NN 2.3.2,off,peptide,0.01,89454,574,93723,1.0
+DIA-NN orbi s2 MBR off,diann,DIA-NN 2.3.2,off,peptide,0.02,89454,574,93723,1.0
+DIA-NN orbi s2 MBR off,diann,DIA-NN 2.3.2,off,peptide,0.05,89454,574,93723,1.0
+DIA-NN orbi s2 MBR off,diann,DIA-NN 2.3.2,off,protein,0.001,10302,549,11109,1.0
+DIA-NN orbi s2 MBR off,diann,DIA-NN 2.3.2,off,protein,0.005,10302,549,11109,1.0
+DIA-NN orbi s2 MBR off,diann,DIA-NN 2.3.2,off,protein,0.01,10302,549,11109,1.0
+DIA-NN orbi s2 MBR off,diann,DIA-NN 2.3.2,off,protein,0.02,10302,549,11109,1.0
+DIA-NN orbi s2 MBR off,diann,DIA-NN 2.3.2,off,protein,0.05,10302,549,11109,1.0
+DIA-NN orbi s2 MBR off,diann,DIA-NN 2.3.2,off,precursor_run,0.001,362725,70,358886,1.0
+DIA-NN orbi s2 MBR off,diann,DIA-NN 2.3.2,off,precursor_run,0.005,419841,383,427238,1.0
+DIA-NN orbi s2 MBR off,diann,DIA-NN 2.3.2,off,precursor_run,0.01,441419,788,454798,1.0
+DIA-NN orbi s2 MBR off,diann,DIA-NN 2.3.2,off,precursor_run,0.02,441419,788,454798,1.0
+DIA-NN orbi s2 MBR off,diann,DIA-NN 2.3.2,off,precursor_run,0.05,441419,788,454798,1.0
+DIA-NN swath s2 MBR on,diann,DIA-NN 2.3.2,on,precursor,0.001,79004,6,81479,1.0
+DIA-NN swath s2 MBR on,diann,DIA-NN 2.3.2,on,precursor,0.005,99422,92,102836,1.0
+DIA-NN swath s2 MBR on,diann,DIA-NN 2.3.2,on,precursor,0.01,105832,165,110934,1.0
+DIA-NN swath s2 MBR on,diann,DIA-NN 2.3.2,on,precursor,0.02,105832,165,110934,1.0
+DIA-NN swath s2 MBR on,diann,DIA-NN 2.3.2,on,precursor,0.05,105832,165,110934,1.0
+DIA-NN swath s2 MBR on,diann,DIA-NN 2.3.2,on,peptide,0.001,70448,6,72490,1.0
+DIA-NN swath s2 MBR on,diann,DIA-NN 2.3.2,on,peptide,0.005,85302,92,88437,1.0
+DIA-NN swath s2 MBR on,diann,DIA-NN 2.3.2,on,peptide,0.01,89910,165,94586,1.0
+DIA-NN swath s2 MBR on,diann,DIA-NN 2.3.2,on,peptide,0.02,89910,165,94586,1.0
+DIA-NN swath s2 MBR on,diann,DIA-NN 2.3.2,on,peptide,0.05,89910,165,94586,1.0
+DIA-NN swath s2 MBR on,diann,DIA-NN 2.3.2,on,protein,0.001,8067,0,8429,1.0
+DIA-NN swath s2 MBR on,diann,DIA-NN 2.3.2,on,protein,0.005,8459,7,8759,1.0
+DIA-NN swath s2 MBR on,diann,DIA-NN 2.3.2,on,protein,0.01,8596,8,8964,1.0
+DIA-NN swath s2 MBR on,diann,DIA-NN 2.3.2,on,protein,0.02,8796,24,9222,1.0
+DIA-NN swath s2 MBR on,diann,DIA-NN 2.3.2,on,protein,0.05,9048,94,9496,1.0
+DIA-NN swath s2 MBR on,diann,DIA-NN 2.3.2,on,precursor_run,0.001,413738,26,400098,1.0
+DIA-NN swath s2 MBR on,diann,DIA-NN 2.3.2,on,precursor_run,0.005,544777,263,557179,1.0
+DIA-NN swath s2 MBR on,diann,DIA-NN 2.3.2,on,precursor_run,0.01,585069,528,601238,1.0
+DIA-NN swath s2 MBR on,diann,DIA-NN 2.3.2,on,precursor_run,0.02,585069,528,601238,1.0
+DIA-NN swath s2 MBR on,diann,DIA-NN 2.3.2,on,precursor_run,0.05,585069,528,601238,1.0
+DIA-NN swath s2 MBR off,diann,DIA-NN 2.3.2,off,precursor,0.001,120128,822,127209,1.0
+DIA-NN swath s2 MBR off,diann,DIA-NN 2.3.2,off,precursor,0.005,120128,822,127209,1.0
+DIA-NN swath s2 MBR off,diann,DIA-NN 2.3.2,off,precursor,0.01,120128,822,127209,1.0
+DIA-NN swath s2 MBR off,diann,DIA-NN 2.3.2,off,precursor,0.02,120128,822,127209,1.0
+DIA-NN swath s2 MBR off,diann,DIA-NN 2.3.2,off,precursor,0.05,120128,822,127209,1.0
+DIA-NN swath s2 MBR off,diann,DIA-NN 2.3.2,off,peptide,0.001,98833,822,105472,1.0
+DIA-NN swath s2 MBR off,diann,DIA-NN 2.3.2,off,peptide,0.005,98833,822,105472,1.0
+DIA-NN swath s2 MBR off,diann,DIA-NN 2.3.2,off,peptide,0.01,98833,822,105472,1.0
+DIA-NN swath s2 MBR off,diann,DIA-NN 2.3.2,off,peptide,0.02,98833,822,105472,1.0
+DIA-NN swath s2 MBR off,diann,DIA-NN 2.3.2,off,peptide,0.05,98833,822,105472,1.0
+DIA-NN swath s2 MBR off,diann,DIA-NN 2.3.2,off,protein,0.001,10450,775,11510,1.0
+DIA-NN swath s2 MBR off,diann,DIA-NN 2.3.2,off,protein,0.005,10450,775,11510,1.0
+DIA-NN swath s2 MBR off,diann,DIA-NN 2.3.2,off,protein,0.01,10450,775,11510,1.0
+DIA-NN swath s2 MBR off,diann,DIA-NN 2.3.2,off,protein,0.02,10450,775,11510,1.0
+DIA-NN swath s2 MBR off,diann,DIA-NN 2.3.2,off,protein,0.05,10450,775,11510,1.0
+DIA-NN swath s2 MBR off,diann,DIA-NN 2.3.2,off,precursor_run,0.001,405323,55,406331,1.0
+DIA-NN swath s2 MBR off,diann,DIA-NN 2.3.2,off,precursor_run,0.005,481163,458,498469,1.0
+DIA-NN swath s2 MBR off,diann,DIA-NN 2.3.2,off,precursor_run,0.01,505115,1008,530696,1.0
+DIA-NN swath s2 MBR off,diann,DIA-NN 2.3.2,off,precursor_run,0.02,505115,1008,530696,1.0
+DIA-NN swath s2 MBR off,diann,DIA-NN 2.3.2,off,precursor_run,0.05,505115,1008,530696,1.0

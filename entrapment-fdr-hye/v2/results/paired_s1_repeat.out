@@ -1,0 +1,13 @@
+FragPipe s1 MBR on repeat                    peptide T  64660 E   77 E>=s>T   54 E>T>=s   6 ties   0 unp  0  lower 0.0012 paired 0.0022 (ties 0.0022) combined 0.0024
+FragPipe s1 MBR on repeat                    protein T   7790 E   70 E>=s>T   29 E>T>=s   0 ties   0 unp  0  lower 0.0089 paired 0.0126 (ties 0.0126) combined 0.0178
+FragPipe s1 MBR off repeat                   peptide T  64660 E   77 E>=s>T   54 E>T>=s   6 ties   0 unp  0  lower 0.0012 paired 0.0022 (ties 0.0022) combined 0.0024
+FragPipe s1 MBR off repeat                   protein T   7790 E   70 E>=s>T   29 E>T>=s   0 ties   0 unp  0  lower 0.0089 paired 0.0126 (ties 0.0126) combined 0.0178
+MaxQuant s1 MBR off repeat                   peptide T  38574 E   92 E>=s>T   83 E>T>=s   2 ties   0 unp  0  lower 0.0024 paired 0.0046 (ties 0.0046) combined 0.0048
+MaxQuant s1 MBR off repeat                   protein T   5385 E   54 E>=s>T   33 E>T>=s   2 ties   0 unp  0  lower 0.0099 paired 0.0167 (ties 0.0167) combined 0.0199
+DIA-NN orbi s1 MBR on repeat                 peptide T  81167 E  109 E>=s>T   73 E>T>=s   3 ties   0 unp  0  lower 0.0013 paired 0.0023 (ties 0.0023) combined 0.0027
+DIA-NN orbi s1 MBR on repeat                 protein T   8785 E   34 E>=s>T   15 E>T>=s   0 ties   0 unp  0  lower 0.0039 paired 0.0056 (ties 0.0056) combined 0.0077
+DIA-NN orbi s1 MBR off repeat (first pass)   peptide T  83723 E  178 E>=s>T  126 E>T>=s   6 ties   0 unp  0  lower 0.0021 paired 0.0038 (ties 0.0038) combined 0.0042
+DIA-NN orbi s1 MBR off repeat (first pass)   protein T   9028 E   25 E>=s>T    9 E>T>=s   1 ties   0 unp  0  lower 0.0028 paired 0.0040 (ties 0.0040) combined 0.0055
+DIA-NN orbi s1 MBR off fresh search          peptide T  83723 E  178 E>=s>T  126 E>T>=s   6 ties   0 unp  0  lower 0.0021 paired 0.0038 (ties 0.0038) combined 0.0042
+DIA-NN orbi s1 MBR off fresh search          protein T   9028 E   25 E>=s>T    9 E>T>=s   1 ties   0 unp  0  lower 0.0028 paired 0.0040 (ties 0.0040) combined 0.0055
+wrote paired_s1_repeat.csv: 12 rows

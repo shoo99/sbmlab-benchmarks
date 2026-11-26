@@ -1,0 +1,17 @@
+FragPipe s2 MBR on                           peptide T  64756 E   74 E>=s>T   52 E>T>=s   4 ties   0 unp  0  lower 0.0011 paired 0.0021 (ties 0.0021) combined 0.0023
+FragPipe s2 MBR on                           protein T   7764 E   67 E>=s>T   33 E>T>=s   0 ties   1 unp  0  lower 0.0086 paired 0.0128 (ties 0.0130) combined 0.0171
+MaxQuant s2 MBR on                           peptide T  38783 E   71 E>=s>T   59 E>T>=s   0 ties   0 unp  0  lower 0.0018 paired 0.0034 (ties 0.0034) combined 0.0037
+MaxQuant s2 MBR on                           protein T   5349 E   45 E>=s>T   28 E>T>=s   1 ties   0 unp  0  lower 0.0083 paired 0.0139 (ties 0.0139) combined 0.0167
+FragPipe s2 MBR off                          peptide T  64756 E   74 E>=s>T   52 E>T>=s   4 ties   0 unp  0  lower 0.0011 paired 0.0021 (ties 0.0021) combined 0.0023
+FragPipe s2 MBR off                          protein T   7764 E   67 E>=s>T   33 E>T>=s   0 ties   1 unp  0  lower 0.0086 paired 0.0128 (ties 0.0130) combined 0.0171
+MaxQuant s2 MBR off                          peptide T  38783 E   71 E>=s>T   59 E>T>=s   0 ties   0 unp  0  lower 0.0018 paired 0.0034 (ties 0.0034) combined 0.0037
+MaxQuant s2 MBR off                          protein T   5349 E   45 E>=s>T   28 E>T>=s   1 ties   0 unp  0  lower 0.0083 paired 0.0139 (ties 0.0139) combined 0.0167
+DIA-NN orbi s2 MBR on                        peptide T  80444 E  115 E>=s>T   90 E>T>=s   1 ties   0 unp  0  lower 0.0014 paired 0.0026 (ties 0.0026) combined 0.0029
+DIA-NN orbi s2 MBR on                        protein T   8779 E   35 E>=s>T   19 E>T>=s   0 ties   0 unp  0  lower 0.0040 paired 0.0061 (ties 0.0061) combined 0.0079
+DIA-NN orbi s2 MBR off                       peptide T  83259 E  216 E>=s>T  165 E>T>=s   3 ties   0 unp  0  lower 0.0026 paired 0.0046 (ties 0.0046) combined 0.0052
+DIA-NN orbi s2 MBR off                       protein T   8944 E   22 E>=s>T    9 E>T>=s   0 ties   0 unp  0  lower 0.0024 paired 0.0035 (ties 0.0035) combined 0.0049
+DIA-NN swath s2 MBR on                       peptide T  87395 E   99 E>=s>T   76 E>T>=s   1 ties   0 unp  0  lower 0.0011 paired 0.0020 (ties 0.0020) combined 0.0023
+DIA-NN swath s2 MBR on                       protein T   8252 E   16 E>=s>T    4 E>T>=s   0 ties   0 unp  0  lower 0.0019 paired 0.0024 (ties 0.0024) combined 0.0039
+DIA-NN swath s2 MBR off                      peptide T  90216 E  214 E>=s>T  166 E>T>=s   3 ties   0 unp  0  lower 0.0024 paired 0.0043 (ties 0.0043) combined 0.0047
+DIA-NN swath s2 MBR off                      protein T   8715 E   13 E>=s>T    5 E>T>=s   0 ties   0 unp  0  lower 0.0015 paired 0.0021 (ties 0.0021) combined 0.0030
+wrote paired_s2.csv: 16 rows

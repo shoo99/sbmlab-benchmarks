@@ -1,0 +1,531 @@
+folder,dataset,tool,version,setting,subset,metric,value,n
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR on,FragPipe 24.0,MBR on; as reported,precursor,n_target,80016,80076
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR on,FragPipe 24.0,MBR on; as reported,precursor,n_entrapment,60,80076
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR on,FragPipe 24.0,MBR on; as reported,precursor,fdp_lower,0.00075,80076
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR on,FragPipe 24.0,MBR on; as reported,precursor,fdp_combined,0.0015,80076
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR on,FragPipe 24.0,MBR on; as reported,precursor,share_targets_lost,0.0226,80076
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR on,FragPipe 24.0,MBR on; as reported,peptide,n_target,64735,64794
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR on,FragPipe 24.0,MBR on; as reported,peptide,n_entrapment,59,64794
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR on,FragPipe 24.0,MBR on; as reported,peptide,fdp_lower,0.00091,64794
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR on,FragPipe 24.0,MBR on; as reported,peptide,fdp_combined,0.00182,64794
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR on,FragPipe 24.0,MBR on; as reported,peptide,share_targets_lost,0.0237,64794
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR on,FragPipe 24.0,MBR on; as reported,protein,n_target,7753,7807
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR on,FragPipe 24.0,MBR on; as reported,protein,n_entrapment,54,7807
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR on,FragPipe 24.0,MBR on; as reported,protein,fdp_lower,0.00692,7807
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR on,FragPipe 24.0,MBR on; as reported,protein,fdp_combined,0.01383,7807
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR on,FragPipe 24.0,MBR on; as reported,protein,share_targets_lost,0.0232,7807
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR on,FragPipe 24.0,MBR on; as reported,precursor_run,n_target,399787,400062
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR on,FragPipe 24.0,MBR on; as reported,precursor_run,n_entrapment,275,400062
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR on,FragPipe 24.0,MBR on; as reported,precursor_run,fdp_lower,0.00069,400062
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR on,FragPipe 24.0,MBR on; as reported,precursor_run,fdp_combined,0.00137,400062
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR on,FragPipe 24.0,MBR on; as reported,precursor_run,share_targets_lost,0.0145,400062
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR on,FragPipe 24.0,MBR on; as reported,precursor_run_mbr,n_target,80161,80223
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR on,FragPipe 24.0,MBR on; as reported,precursor_run_mbr,n_entrapment,62,80223
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR on,FragPipe 24.0,MBR on; as reported,precursor_run_mbr,fdp_lower,0.00077,80223
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR on,FragPipe 24.0,MBR on; as reported,precursor_run_mbr,fdp_combined,0.00155,80223
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR on,FragPipe 24.0,MBR on; as reported,precursor_run_mbr,share_targets_lost,-0.0182,80223
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; as reported,precursor,n_target,47546,47607
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; as reported,precursor,n_entrapment,61,47607
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; as reported,precursor,fdp_lower,0.00128,47607
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; as reported,precursor,fdp_combined,0.00256,47607
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; as reported,precursor,share_targets_lost,0.0685,47607
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; as reported,peptide,n_target,39137,39197
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; as reported,peptide,n_entrapment,60,39197
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; as reported,peptide,fdp_lower,0.00153,39197
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; as reported,peptide,fdp_combined,0.00306,39197
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; as reported,peptide,share_targets_lost,0.0735,39197
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.001,protein,n_target,4832,4836
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.001,protein,n_entrapment,4,4836
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.001,protein,fdp_lower,0.00083,4836
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.001,protein,fdp_combined,0.00165,4836
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.001,protein,share_targets_lost,-0.0128,4836
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.005,protein,n_target,5204,5222
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.005,protein,n_entrapment,18,5222
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.005,protein,fdp_lower,0.00345,5222
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.005,protein,fdp_combined,0.00689,5222
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.005,protein,share_targets_lost,0.0225,5222
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.01,protein,n_target,5411,5451
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.01,protein,n_entrapment,40,5451
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.01,protein,fdp_lower,0.00734,5451
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.01,protein,fdp_combined,0.01468,5451
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.01,protein,share_targets_lost,0.0386,5451
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.02,protein,n_target,5411,5451
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.02,protein,n_entrapment,40,5451
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.02,protein,fdp_lower,0.00734,5451
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.02,protein,fdp_combined,0.01468,5451
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.02,protein,share_targets_lost,0.0386,5451
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.05,protein,n_target,5411,5451
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.05,protein,n_entrapment,40,5451
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.05,protein,fdp_lower,0.00734,5451
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.05,protein,fdp_combined,0.01468,5451
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.05,protein,share_targets_lost,0.0386,5451
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; as reported,precursor_run,n_target,234307,234539
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; as reported,precursor_run,n_entrapment,232,234539
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; as reported,precursor_run,fdp_lower,0.00099,234539
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; as reported,precursor_run,fdp_combined,0.00198,234539
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; as reported,precursor_run,share_targets_lost,0.0609,234539
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; as reported,precursor_run_mbr,n_target,53907,53992
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; as reported,precursor_run_mbr,n_entrapment,85,53992
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; as reported,precursor_run_mbr,fdp_lower,0.00157,53992
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; as reported,precursor_run_mbr,fdp_combined,0.00315,53992
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR on,MaxQuant 2.8.1.0,MBR on; as reported,precursor_run_mbr,share_targets_lost,0.0118,53992
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR off,FragPipe 24.0,MBR off; as reported,precursor,n_target,80016,80076
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR off,FragPipe 24.0,MBR off; as reported,precursor,n_entrapment,60,80076
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR off,FragPipe 24.0,MBR off; as reported,precursor,fdp_lower,0.00075,80076
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR off,FragPipe 24.0,MBR off; as reported,precursor,fdp_combined,0.0015,80076
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR off,FragPipe 24.0,MBR off; as reported,precursor,share_targets_lost,0.0226,80076
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR off,FragPipe 24.0,MBR off; as reported,peptide,n_target,64735,64794
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR off,FragPipe 24.0,MBR off; as reported,peptide,n_entrapment,59,64794
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR off,FragPipe 24.0,MBR off; as reported,peptide,fdp_lower,0.00091,64794
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR off,FragPipe 24.0,MBR off; as reported,peptide,fdp_combined,0.00182,64794
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR off,FragPipe 24.0,MBR off; as reported,peptide,share_targets_lost,0.0237,64794
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR off,FragPipe 24.0,MBR off; as reported,protein,n_target,7753,7807
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR off,FragPipe 24.0,MBR off; as reported,protein,n_entrapment,54,7807
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR off,FragPipe 24.0,MBR off; as reported,protein,fdp_lower,0.00692,7807
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR off,FragPipe 24.0,MBR off; as reported,protein,fdp_combined,0.01383,7807
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR off,FragPipe 24.0,MBR off; as reported,protein,share_targets_lost,0.0232,7807
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR off,FragPipe 24.0,MBR off; as reported,precursor_run,n_target,319626,319839
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR off,FragPipe 24.0,MBR off; as reported,precursor_run,n_entrapment,213,319839
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR off,FragPipe 24.0,MBR off; as reported,precursor_run,fdp_lower,0.00067,319839
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR off,FragPipe 24.0,MBR off; as reported,precursor_run,fdp_combined,0.00133,319839
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",FragPipe s3 MBR off,FragPipe 24.0,MBR off; as reported,precursor_run,share_targets_lost,0.0224,319839
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR off,MaxQuant 2.8.1.0,MBR off; as reported,precursor,n_target,47545,47606
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR off,MaxQuant 2.8.1.0,MBR off; as reported,precursor,n_entrapment,61,47606
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR off,MaxQuant 2.8.1.0,MBR off; as reported,precursor,fdp_lower,0.00128,47606
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR off,MaxQuant 2.8.1.0,MBR off; as reported,precursor,fdp_combined,0.00256,47606
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR off,MaxQuant 2.8.1.0,MBR off; as reported,precursor,share_targets_lost,0.0685,47606
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR off,MaxQuant 2.8.1.0,MBR off; as reported,peptide,n_target,39137,39197
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR off,MaxQuant 2.8.1.0,MBR off; as reported,peptide,n_entrapment,60,39197
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR off,MaxQuant 2.8.1.0,MBR off; as reported,peptide,fdp_lower,0.00153,39197
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR off,MaxQuant 2.8.1.0,MBR off; as reported,peptide,fdp_combined,0.00306,39197
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR off,MaxQuant 2.8.1.0,MBR off; as reported,peptide,share_targets_lost,0.0735,39197
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.001,protein,n_target,4832,4836
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.001,protein,n_entrapment,4,4836
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.001,protein,fdp_lower,0.00083,4836
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.001,protein,fdp_combined,0.00165,4836
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.001,protein,share_targets_lost,-0.0128,4836
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.005,protein,n_target,5204,5222
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.005,protein,n_entrapment,18,5222
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.005,protein,fdp_lower,0.00345,5222
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.005,protein,fdp_combined,0.00689,5222
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.005,protein,share_targets_lost,0.0225,5222
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.01,protein,n_target,5411,5451
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.01,protein,n_entrapment,40,5451
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.01,protein,fdp_lower,0.00734,5451
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.01,protein,fdp_combined,0.01468,5451
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.01,protein,share_targets_lost,0.0386,5451
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.02,protein,n_target,5411,5451
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.02,protein,n_entrapment,40,5451
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.02,protein,fdp_lower,0.00734,5451
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.02,protein,fdp_combined,0.01468,5451
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.02,protein,share_targets_lost,0.0386,5451
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.05,protein,n_target,5411,5451
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.05,protein,n_entrapment,40,5451
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.05,protein,fdp_lower,0.00734,5451
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.05,protein,fdp_combined,0.01468,5451
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.05,protein,share_targets_lost,0.0386,5451
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR off,MaxQuant 2.8.1.0,MBR off; as reported,precursor_run,n_target,180400,180547
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR off,MaxQuant 2.8.1.0,MBR off; as reported,precursor_run,n_entrapment,147,180547
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR off,MaxQuant 2.8.1.0,MBR off; as reported,precursor_run,fdp_lower,0.00081,180547
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR off,MaxQuant 2.8.1.0,MBR off; as reported,precursor_run,fdp_combined,0.00163,180547
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",MaxQuant s3 MBR off,MaxQuant 2.8.1.0,MBR off; as reported,precursor_run,share_targets_lost,0.0747,180547
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,precursor,n_target,74757,74769
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,precursor,n_entrapment,12,74769
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,precursor,fdp_lower,0.00016,74769
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,precursor,fdp_combined,0.00032,74769
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,precursor,share_targets_lost,0.0371,74769
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.005,precursor,n_target,93064,93116
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.005,precursor,n_entrapment,52,93116
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.005,precursor,fdp_lower,0.00056,93116
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.005,precursor,fdp_combined,0.00112,93116
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.005,precursor,share_targets_lost,0.0061,93116
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.01,precursor,n_target,97198,97304
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.01,precursor,n_entrapment,106,97304
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.01,precursor,fdp_lower,0.00109,97304
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.01,precursor,fdp_combined,0.00218,97304
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.01,precursor,share_targets_lost,0.0159,97304
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.02,precursor,n_target,98958,99082
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.02,precursor,n_entrapment,124,99082
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.02,precursor,fdp_lower,0.00125,99082
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.02,precursor,fdp_combined,0.0025,99082
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.02,precursor,share_targets_lost,0.0195,99082
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.05,precursor,n_target,100218,100367
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.05,precursor,n_entrapment,149,100367
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.05,precursor,fdp_lower,0.00148,100367
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.05,precursor,fdp_combined,0.00297,100367
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.05,precursor,share_targets_lost,0.0204,100367
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,peptide,n_target,64036,64048
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,peptide,n_entrapment,12,64048
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,peptide,fdp_lower,0.00019,64048
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,peptide,fdp_combined,0.00037,64048
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,peptide,share_targets_lost,0.0316,64048
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.005,peptide,n_target,77694,77746
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.005,peptide,n_entrapment,52,77746
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.005,peptide,fdp_lower,0.00067,77746
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.005,peptide,fdp_combined,0.00134,77746
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.005,peptide,share_targets_lost,0.0057,77746
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.01,peptide,n_target,80795,80901
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.01,peptide,n_entrapment,106,80901
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.01,peptide,fdp_lower,0.00131,80901
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.01,peptide,fdp_combined,0.00262,80901
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.01,peptide,share_targets_lost,0.0169,80901
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.02,peptide,n_target,82205,82329
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.02,peptide,n_entrapment,124,82329
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.02,peptide,fdp_lower,0.00151,82329
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.02,peptide,fdp_combined,0.00301,82329
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.02,peptide,share_targets_lost,0.0203,82329
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.05,peptide,n_target,83225,83373
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.05,peptide,n_entrapment,148,83373
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.05,peptide,fdp_lower,0.00178,83373
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.05,peptide,fdp_combined,0.00355,83373
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.05,peptide,share_targets_lost,0.0217,83373
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,protein,n_target,7972,7975
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,protein,n_entrapment,3,7975
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,protein,fdp_lower,0.00038,7975
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,protein,fdp_combined,0.00075,7975
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,protein,share_targets_lost,0.0317,7975
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.005,protein,n_target,8516,8526
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.005,protein,n_entrapment,10,8526
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.005,protein,fdp_lower,0.00117,8526
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.005,protein,fdp_combined,0.00235,8526
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.005,protein,share_targets_lost,0.0306,8526
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.01,protein,n_target,8744,8767
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.01,protein,n_entrapment,23,8767
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.01,protein,fdp_lower,0.00262,8767
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.01,protein,fdp_combined,0.00525,8767
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.01,protein,share_targets_lost,0.0265,8767
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.02,protein,n_target,9039,9087
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.02,protein,n_entrapment,48,9087
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.02,protein,fdp_lower,0.00528,9087
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.02,protein,fdp_combined,0.01056,9087
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.02,protein,share_targets_lost,0.0267,9087
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.05,protein,n_target,9426,9560
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.05,protein,n_entrapment,134,9560
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.05,protein,fdp_lower,0.01402,9560
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.05,protein,fdp_combined,0.02803,9560
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.05,protein,share_targets_lost,0.0414,9560
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,precursor_run,n_target,363281,363326
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,precursor_run,n_entrapment,45,363326
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,precursor_run,fdp_lower,0.00012,363326
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,precursor_run,fdp_combined,0.00025,363326
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,precursor_run,share_targets_lost,-0.0149,363326
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.005,precursor_run,n_target,454509,454783
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.005,precursor_run,n_entrapment,274,454783
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.005,precursor_run,fdp_lower,0.0006,454783
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.005,precursor_run,fdp_combined,0.0012,454783
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.005,precursor_run,share_targets_lost,0.0006,454783
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.01,precursor_run,n_target,485178,485643
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.01,precursor_run,n_entrapment,465,485643
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.01,precursor_run,fdp_lower,0.00096,485643
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.01,precursor_run,fdp_combined,0.00191,485643
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.01,precursor_run,share_targets_lost,0.0007,485643
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.02,precursor_run,n_target,485178,485643
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.02,precursor_run,n_entrapment,465,485643
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.02,precursor_run,fdp_lower,0.00096,485643
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.02,precursor_run,fdp_combined,0.00191,485643
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.02,precursor_run,share_targets_lost,0.0007,485643
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.05,precursor_run,n_target,485178,485643
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.05,precursor_run,n_entrapment,465,485643
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.05,precursor_run,fdp_lower,0.00096,485643
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.05,precursor_run,fdp_combined,0.00191,485643
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.05,precursor_run,share_targets_lost,0.0007,485643
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.001,precursor,n_target,80047,80066
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.001,precursor,n_entrapment,19,80066
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.001,precursor,fdp_lower,0.00024,80066
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.001,precursor,fdp_combined,0.00047,80066
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.001,precursor,share_targets_lost,0.0013,80066
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.005,precursor,n_target,94700,94795
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.005,precursor,n_entrapment,95,94795
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.005,precursor,fdp_lower,0.001,94795
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.005,precursor,fdp_combined,0.002,94795
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.005,precursor,share_targets_lost,0.0177,94795
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.01,precursor,n_target,100700,100881
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.01,precursor,n_entrapment,181,100881
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.01,precursor,fdp_lower,0.00179,100881
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.01,precursor,fdp_combined,0.00359,100881
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.01,precursor,share_targets_lost,0.0206,100881
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.02,precursor,n_target,106360,106713
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.02,precursor,n_entrapment,353,106713
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.02,precursor,fdp_lower,0.00331,106713
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.02,precursor,fdp_combined,0.00662,106713
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.02,precursor,share_targets_lost,0.0262,106713
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.05,precursor,n_target,110035,110546
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.05,precursor,n_entrapment,511,110546
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.05,precursor,fdp_lower,0.00462,110546
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.05,precursor,fdp_combined,0.00925,110546
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.05,precursor,share_targets_lost,0.0354,110546
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.001,peptide,n_target,68064,68083
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.001,peptide,n_entrapment,19,68083
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.001,peptide,fdp_lower,0.00028,68083
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.001,peptide,fdp_combined,0.00056,68083
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.001,peptide,share_targets_lost,0.0039,68083
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.005,peptide,n_target,79087,79182
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.005,peptide,n_entrapment,95,79182
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.005,peptide,fdp_lower,0.0012,79182
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.005,peptide,fdp_combined,0.0024,79182
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.005,peptide,share_targets_lost,0.0172,79182
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.01,peptide,n_target,83650,83830
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.01,peptide,n_entrapment,180,83830
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.01,peptide,fdp_lower,0.00215,83830
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.01,peptide,fdp_combined,0.00429,83830
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.01,peptide,share_targets_lost,0.0219,83830
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.02,peptide,n_target,88031,88383
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.02,peptide,n_entrapment,352,88383
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.02,peptide,fdp_lower,0.00398,88383
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.02,peptide,fdp_combined,0.00797,88383
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.02,peptide,share_targets_lost,0.0274,88383
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.05,peptide,n_target,90181,90691
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.05,peptide,n_entrapment,510,90691
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.05,peptide,fdp_lower,0.00562,90691
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.05,peptide,fdp_combined,0.01125,90691
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.05,peptide,share_targets_lost,0.0372,90691
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.001,protein,n_target,8379,8381
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.001,protein,n_entrapment,2,8381
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.001,protein,fdp_lower,0.00024,8381
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.001,protein,fdp_combined,0.00048,8381
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.001,protein,share_targets_lost,0.0199,8381
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.005,protein,n_target,8842,8854
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.005,protein,n_entrapment,12,8854
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.005,protein,fdp_lower,0.00136,8854
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.005,protein,fdp_combined,0.00271,8854
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.005,protein,share_targets_lost,0.0222,8854
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.01,protein,n_target,9033,9053
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.01,protein,n_entrapment,20,9053
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.01,protein,fdp_lower,0.00221,9053
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.01,protein,fdp_combined,0.00442,9053
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.01,protein,share_targets_lost,0.0262,9053
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.02,protein,n_target,9241,9285
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.02,protein,n_entrapment,44,9285
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.02,protein,fdp_lower,0.00474,9285
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.02,protein,fdp_combined,0.00948,9285
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.02,protein,share_targets_lost,0.0284,9285
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.05,protein,n_target,9588,9706
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.05,protein,n_entrapment,118,9706
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.05,protein,fdp_lower,0.01216,9706
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.05,protein,fdp_combined,0.02431,9706
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.05,protein,share_targets_lost,0.0391,9706
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.001,precursor_run,n_target,361005,361068
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.001,precursor_run,n_entrapment,63,361068
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.001,precursor_run,fdp_lower,0.00017,361068
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.001,precursor_run,fdp_combined,0.00035,361068
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.001,precursor_run,share_targets_lost,-0.0059,361068
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.005,precursor_run,n_target,422026,422371
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.005,precursor_run,n_entrapment,345,422371
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.005,precursor_run,fdp_lower,0.00082,422371
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.005,precursor_run,fdp_combined,0.00163,422371
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.005,precursor_run,share_targets_lost,0.0122,422371
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.01,precursor_run,n_target,443963,444666
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.01,precursor_run,n_entrapment,703,444666
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.01,precursor_run,fdp_lower,0.00158,444666
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.01,precursor_run,fdp_combined,0.00316,444666
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.01,precursor_run,share_targets_lost,0.0238,444666
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.02,precursor_run,n_target,443963,444666
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.02,precursor_run,n_entrapment,703,444666
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.02,precursor_run,fdp_lower,0.00158,444666
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.02,precursor_run,fdp_combined,0.00316,444666
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.02,precursor_run,share_targets_lost,0.0238,444666
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.05,precursor_run,n_target,443963,444666
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.05,precursor_run,n_entrapment,703,444666
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.05,precursor_run,fdp_lower,0.00158,444666
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.05,precursor_run,fdp_combined,0.00316,444666
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN orbi s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.05,precursor_run,share_targets_lost,0.0238,444666
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,precursor,n_target,67065,67073
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,precursor,n_entrapment,8,67073
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,precursor,fdp_lower,0.00012,67073
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,precursor,fdp_combined,0.00024,67073
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,precursor,share_targets_lost,0.0623,67073
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.005,precursor,n_target,99062,99129
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.005,precursor,n_entrapment,67,99129
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.005,precursor,fdp_lower,0.00068,99129
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.005,precursor,fdp_combined,0.00135,99129
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.005,precursor,share_targets_lost,0.017,99129
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.01,precursor,n_target,104573,104695
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.01,precursor,n_entrapment,122,104695
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.01,precursor,fdp_lower,0.00117,104695
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.01,precursor,fdp_combined,0.00233,104695
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.01,precursor,share_targets_lost,0.0253,104695
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.02,precursor,n_target,106548,106707
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.02,precursor,n_entrapment,159,106707
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.02,precursor,fdp_lower,0.00149,106707
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.02,precursor,fdp_combined,0.00298,106707
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.02,precursor,share_targets_lost,0.0311,106707
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.05,precursor,n_target,107212,107397
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.05,precursor,n_entrapment,185,107397
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.05,precursor,fdp_lower,0.00172,107397
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.05,precursor,fdp_combined,0.00345,107397
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.05,precursor,share_targets_lost,0.0335,107397
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,peptide,n_target,64256,64264
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,peptide,n_entrapment,8,64264
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,peptide,fdp_lower,0.00012,64264
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,peptide,fdp_combined,0.00025,64264
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,peptide,share_targets_lost,0.0294,64264
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.005,peptide,n_target,85186,85253
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.005,peptide,n_entrapment,67,85253
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.005,peptide,fdp_lower,0.00079,85253
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.005,peptide,fdp_combined,0.00157,85253
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.005,peptide,share_targets_lost,0.0219,85253
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.01,peptide,n_target,88508,88630
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.01,peptide,n_entrapment,122,88630
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.01,peptide,fdp_lower,0.00138,88630
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.01,peptide,fdp_combined,0.00275,88630
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.01,peptide,share_targets_lost,0.0348,88630
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.02,peptide,n_target,90115,90274
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.02,peptide,n_entrapment,159,90274
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.02,peptide,fdp_lower,0.00176,90274
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.02,peptide,fdp_combined,0.00352,90274
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.02,peptide,share_targets_lost,0.0387,90274
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.05,peptide,n_target,90610,90795
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.05,peptide,n_entrapment,185,90795
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.05,peptide,fdp_lower,0.00204,90795
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.05,peptide,fdp_combined,0.00408,90795
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.05,peptide,share_targets_lost,0.042,90795
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,protein,n_target,7561,7561
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,protein,n_entrapment,0,7561
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,protein,fdp_lower,0.0,7561
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,protein,fdp_combined,0.0,7561
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,protein,share_targets_lost,0.0511,7561
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.005,protein,n_target,8085,8092
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.005,protein,n_entrapment,7,8092
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.005,protein,fdp_lower,0.00087,8092
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.005,protein,fdp_combined,0.00173,8092
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.005,protein,share_targets_lost,0.0459,8092
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.01,protein,n_target,8415,8442
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.01,protein,n_entrapment,27,8442
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.01,protein,fdp_lower,0.0032,8442
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.01,protein,fdp_combined,0.0064,8442
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.01,protein,share_targets_lost,0.0393,8442
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.02,protein,n_target,8824,8892
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.02,protein,n_entrapment,68,8892
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.02,protein,fdp_lower,0.00765,8892
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.02,protein,fdp_combined,0.01529,8892
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.02,protein,share_targets_lost,0.0277,8892
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.05,protein,n_target,9227,9378
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.05,protein,n_entrapment,151,9378
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.05,protein,fdp_lower,0.0161,9378
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.05,protein,fdp_combined,0.0322,9378
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.05,protein,share_targets_lost,0.0399,9378
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,precursor_run,n_target,409000,409026
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,precursor_run,n_entrapment,26,409026
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,precursor_run,fdp_lower,6e-05,409026
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,precursor_run,fdp_combined,0.00013,409026
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,precursor_run,share_targets_lost,-0.0222,409026
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.005,precursor_run,n_target,561628,561957
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.005,precursor_run,n_entrapment,329,561957
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.005,precursor_run,fdp_lower,0.00059,561957
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.005,precursor_run,fdp_combined,0.00117,561957
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.005,precursor_run,share_targets_lost,-0.008,561957
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.01,precursor_run,n_target,597397,598009
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.01,precursor_run,n_entrapment,612,598009
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.01,precursor_run,fdp_lower,0.00102,598009
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.01,precursor_run,fdp_combined,0.00205,598009
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.01,precursor_run,share_targets_lost,0.0064,598009
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.02,precursor_run,n_target,597397,598009
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.02,precursor_run,n_entrapment,612,598009
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.02,precursor_run,fdp_lower,0.00102,598009
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.02,precursor_run,fdp_combined,0.00205,598009
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.02,precursor_run,share_targets_lost,0.0064,598009
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.05,precursor_run,n_target,597397,598009
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.05,precursor_run,n_entrapment,612,598009
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.05,precursor_run,fdp_lower,0.00102,598009
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.05,precursor_run,fdp_combined,0.00205,598009
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR on,DIA-NN 2.3.2,MBR on; q <= 0.05,precursor_run,share_targets_lost,0.0064,598009
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.001,precursor,n_target,81645,81667
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.001,precursor,n_entrapment,22,81667
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.001,precursor,fdp_lower,0.00027,81667
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.001,precursor,fdp_combined,0.00054,81667
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.001,precursor,share_targets_lost,-0.0015,81667
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.005,precursor,n_target,100739,100844
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.005,precursor,n_entrapment,105,100844
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.005,precursor,fdp_lower,0.00104,100844
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.005,precursor,fdp_combined,0.00208,100844
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.005,precursor,share_targets_lost,0.0212,100844
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.01,precursor,n_target,107553,107781
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.01,precursor,n_entrapment,228,107781
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.01,precursor,fdp_lower,0.00212,107781
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.01,precursor,fdp_combined,0.00423,107781
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.01,precursor,share_targets_lost,0.0339,107781
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.02,precursor,n_target,113452,113926
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.02,precursor,n_entrapment,474,113926
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.02,precursor,fdp_lower,0.00416,113926
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.02,precursor,fdp_combined,0.00832,113926
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.02,precursor,share_targets_lost,0.0453,113926
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.05,precursor,n_target,118354,119151
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.05,precursor,n_entrapment,797,119151
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.05,precursor,fdp_lower,0.00669,119151
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.05,precursor,fdp_combined,0.01338,119151
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.05,precursor,share_targets_lost,0.0561,119151
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.001,peptide,n_target,72188,72210
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.001,peptide,n_entrapment,22,72210
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.001,peptide,fdp_lower,0.0003,72210
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.001,peptide,fdp_combined,0.00061,72210
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.001,peptide,share_targets_lost,0.0047,72210
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.005,peptide,n_target,85897,86002
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.005,peptide,n_entrapment,105,86002
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.005,peptide,fdp_lower,0.00122,86002
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.005,peptide,fdp_combined,0.00244,86002
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.005,peptide,share_targets_lost,0.0295,86002
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.01,peptide,n_target,90930,91158
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.01,peptide,n_entrapment,228,91158
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.01,peptide,fdp_lower,0.0025,91158
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.01,peptide,fdp_combined,0.005,91158
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.01,peptide,share_targets_lost,0.0424,91158
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.02,peptide,n_target,95307,95781
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.02,peptide,n_entrapment,474,95781
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.02,peptide,fdp_lower,0.00495,95781
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.02,peptide,fdp_combined,0.0099,95781
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.02,peptide,share_targets_lost,0.0541,95781
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.05,peptide,n_target,98340,99137
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.05,peptide,n_entrapment,797,99137
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.05,peptide,fdp_lower,0.00804,99137
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.05,peptide,fdp_combined,0.01608,99137
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.05,peptide,share_targets_lost,0.0663,99137
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.001,protein,n_target,8189,8194
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.001,protein,n_entrapment,5,8194
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.001,protein,fdp_lower,0.00061,8194
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.001,protein,fdp_combined,0.00122,8194
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.001,protein,share_targets_lost,0.0305,8194
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.005,protein,n_target,8590,8606
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.005,protein,n_entrapment,16,8606
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.005,protein,fdp_lower,0.00186,8606
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.005,protein,fdp_combined,0.00372,8606
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.005,protein,share_targets_lost,0.0246,8606
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.01,protein,n_target,8758,8782
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.01,protein,n_entrapment,24,8782
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.01,protein,fdp_lower,0.00273,8782
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.01,protein,fdp_combined,0.00547,8782
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.01,protein,share_targets_lost,0.0327,8782
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.02,protein,n_target,9087,9141
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.02,protein,n_entrapment,54,9141
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.02,protein,fdp_lower,0.00591,9141
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.02,protein,fdp_combined,0.01181,9141
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.02,protein,share_targets_lost,0.0305,9141
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.05,protein,n_target,9481,9650
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.05,protein,n_entrapment,169,9650
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.05,protein,fdp_lower,0.01751,9650
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.05,protein,fdp_combined,0.03503,9650
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.05,protein,share_targets_lost,0.0314,9650
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.001,precursor_run,n_target,417454,417521
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.001,precursor_run,n_entrapment,67,417521
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.001,precursor_run,fdp_lower,0.00016,417521
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.001,precursor_run,fdp_combined,0.00032,417521
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.001,precursor_run,share_targets_lost,-0.0274,417521
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.005,precursor_run,n_target,487642,488131
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.005,precursor_run,n_entrapment,489,488131
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.005,precursor_run,fdp_lower,0.001,488131
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.005,precursor_run,fdp_combined,0.002,488131
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.005,precursor_run,share_targets_lost,0.0217,488131
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.01,precursor_run,n_target,509645,510655
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.01,precursor_run,n_entrapment,1010,510655
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.01,precursor_run,fdp_lower,0.00198,510655
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.01,precursor_run,fdp_combined,0.00396,510655
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.01,precursor_run,share_targets_lost,0.0397,510655
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.02,precursor_run,n_target,509645,510655
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.02,precursor_run,n_entrapment,1010,510655
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.02,precursor_run,fdp_lower,0.00198,510655
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.02,precursor_run,fdp_combined,0.00396,510655
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.02,precursor_run,share_targets_lost,0.0397,510655
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.05,precursor_run,n_target,509645,510655
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.05,precursor_run,n_entrapment,1010,510655
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.05,precursor_run,fdp_lower,0.00198,510655
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.05,precursor_run,fdp_combined,0.00396,510655
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 1",DIA-NN swath s3 MBR off,DIA-NN 2.3.2,MBR off; q <= 0.05,precursor_run,share_targets_lost,0.0397,510655

@@ -1,0 +1,79 @@
+search                                        level     q         targets  entrap      r fdp_lower  fdp_comb   lost
+FragPipe s1 MBR on repeat                     precursor reported    79924      81      1    0.0010    0.0020      -
+FragPipe s1 MBR on repeat                     peptide   reported    64660      77      1    0.0012    0.0024      -
+FragPipe s1 MBR on repeat                     protein   reported     7790      70      1    0.0089    0.0178      -
+FragPipe s1 MBR on repeat                     precursor_run reported   398288     323      1    0.0008    0.0016      -
+FragPipe s1 MBR on repeat                     precursor_run_mbr reported    78840      58      1    0.0007    0.0015      -
+FragPipe s1 MBR off repeat                    precursor reported    79924      81      1    0.0010    0.0020      -
+FragPipe s1 MBR off repeat                    peptide   reported    64660      77      1    0.0012    0.0024      -
+FragPipe s1 MBR off repeat                    protein   reported     7790      70      1    0.0089    0.0178      -
+FragPipe s1 MBR off repeat                    precursor_run reported   319448     265      1    0.0008    0.0017      -
+MaxQuant s1 MBR off repeat                    precursor reported    46899      95      1    0.0020    0.0040      -
+MaxQuant s1 MBR off repeat                    peptide   reported    38574      92      1    0.0024    0.0048      -
+MaxQuant s1 MBR off repeat                    protein   0.001        4901       6      1    0.0012    0.0024      -
+MaxQuant s1 MBR off repeat                    protein   0.005        5195      27      1    0.0052    0.0103      -
+MaxQuant s1 MBR off repeat                    protein   0.01         5385      54      1    0.0099    0.0199      -
+MaxQuant s1 MBR off repeat                    protein   0.02         5390      55      1    0.0101    0.0202      -
+MaxQuant s1 MBR off repeat                    protein   0.05         5390      55      1    0.0101    0.0202      -
+MaxQuant s1 MBR off repeat                    precursor_run reported   178049     234      1    0.0013    0.0026      -
+DIA-NN orbi s1 MBR on repeat                  precursor 0.001       76034      14      1    0.0002    0.0004      -
+DIA-NN orbi s1 MBR on repeat                  precursor 0.005       93263      58      1    0.0006    0.0012      -
+DIA-NN orbi s1 MBR on repeat                  precursor 0.01        97562     109      1    0.0011    0.0022      -
+DIA-NN orbi s1 MBR on repeat                  precursor 0.02        99170     129      1    0.0013    0.0026      -
+DIA-NN orbi s1 MBR on repeat                  precursor 0.05       100314     148      1    0.0015    0.0029      -
+DIA-NN orbi s1 MBR on repeat                  peptide   0.001       65022      14      1    0.0002    0.0004      -
+DIA-NN orbi s1 MBR on repeat                  peptide   0.005       77984      58      1    0.0007    0.0015      -
+DIA-NN orbi s1 MBR on repeat                  peptide   0.01        81167     109      1    0.0013    0.0027      -
+DIA-NN orbi s1 MBR on repeat                  peptide   0.02        82455     129      1    0.0016    0.0031      -
+DIA-NN orbi s1 MBR on repeat                  peptide   0.05        83380     148      1    0.0018    0.0035      -
+DIA-NN orbi s1 MBR on repeat                  protein   0.001        8241       5      1    0.0006    0.0012      -
+DIA-NN orbi s1 MBR on repeat                  protein   0.005        8576      17      1    0.0020    0.0040      -
+DIA-NN orbi s1 MBR on repeat                  protein   0.01         8785      34      1    0.0039    0.0077      -
+DIA-NN orbi s1 MBR on repeat                  protein   0.02         9076      59      1    0.0065    0.0129      -
+DIA-NN orbi s1 MBR on repeat                  protein   0.05         9432     129      1    0.0135    0.0270      -
+DIA-NN orbi s1 MBR on repeat                  precursor_run 0.001      373221      59      1    0.0002    0.0003      -
+DIA-NN orbi s1 MBR on repeat                  precursor_run 0.005      456389     287      1    0.0006    0.0013      -
+DIA-NN orbi s1 MBR on repeat                  precursor_run 0.01       484856     465      1    0.0010    0.0019      -
+DIA-NN orbi s1 MBR on repeat                  precursor_run 0.02       484856     465      1    0.0010    0.0019      -
+DIA-NN orbi s1 MBR on repeat                  precursor_run 0.05       484856     465      1    0.0010    0.0019      -
+DIA-NN orbi s1 MBR off repeat (first pass)    precursor 0.001       79176      18      1    0.0002    0.0004      -
+DIA-NN orbi s1 MBR off repeat (first pass)    precursor 0.005       95149      98      1    0.0010    0.0021      -
+DIA-NN orbi s1 MBR off repeat (first pass)    precursor 0.01       100709     178      1    0.0018    0.0035      -
+DIA-NN orbi s1 MBR off repeat (first pass)    precursor 0.02       106494     370      1    0.0035    0.0069      -
+DIA-NN orbi s1 MBR off repeat (first pass)    precursor 0.05       110534     554      1    0.0050    0.0100      -
+DIA-NN orbi s1 MBR off repeat (first pass)    peptide   0.001       67420      18      1    0.0003    0.0005      -
+DIA-NN orbi s1 MBR off repeat (first pass)    peptide   0.005       79482      98      1    0.0012    0.0025      -
+DIA-NN orbi s1 MBR off repeat (first pass)    peptide   0.01        83723     178      1    0.0021    0.0042      -
+DIA-NN orbi s1 MBR off repeat (first pass)    peptide   0.02        88236     370      1    0.0042    0.0083      -
+DIA-NN orbi s1 MBR off repeat (first pass)    peptide   0.05        90718     554      1    0.0061    0.0121      -
+DIA-NN orbi s1 MBR off repeat (first pass)    protein   0.001        8373       2      1    0.0002    0.0005      -
+DIA-NN orbi s1 MBR off repeat (first pass)    protein   0.005        8865      14      1    0.0016    0.0032      -
+DIA-NN orbi s1 MBR off repeat (first pass)    protein   0.01         9028      25      1    0.0028    0.0055      -
+DIA-NN orbi s1 MBR off repeat (first pass)    protein   0.02         9232      41      1    0.0044    0.0088      -
+DIA-NN orbi s1 MBR off repeat (first pass)    protein   0.05         9611     117      1    0.0120    0.0240      -
+DIA-NN orbi s1 MBR off repeat (first pass)    precursor_run 0.001      361917      79      1    0.0002    0.0004      -
+DIA-NN orbi s1 MBR off repeat (first pass)    precursor_run 0.005      420584     376      1    0.0009    0.0018      -
+DIA-NN orbi s1 MBR off repeat (first pass)    precursor_run 0.01       444965     764      1    0.0017    0.0034      -
+DIA-NN orbi s1 MBR off repeat (first pass)    precursor_run 0.02       444965     764      1    0.0017    0.0034      -
+DIA-NN orbi s1 MBR off repeat (first pass)    precursor_run 0.05       444965     764      1    0.0017    0.0034      -
+DIA-NN orbi s1 MBR off fresh search           precursor 0.001       79176      18      1    0.0002    0.0004      -
+DIA-NN orbi s1 MBR off fresh search           precursor 0.005       95149      98      1    0.0010    0.0021      -
+DIA-NN orbi s1 MBR off fresh search           precursor 0.01       100709     178      1    0.0018    0.0035      -
+DIA-NN orbi s1 MBR off fresh search           precursor 0.02       106494     370      1    0.0035    0.0069      -
+DIA-NN orbi s1 MBR off fresh search           precursor 0.05       110534     554      1    0.0050    0.0100      -
+DIA-NN orbi s1 MBR off fresh search           peptide   0.001       67420      18      1    0.0003    0.0005      -
+DIA-NN orbi s1 MBR off fresh search           peptide   0.005       79482      98      1    0.0012    0.0025      -
+DIA-NN orbi s1 MBR off fresh search           peptide   0.01        83723     178      1    0.0021    0.0042      -
+DIA-NN orbi s1 MBR off fresh search           peptide   0.02        88236     370      1    0.0042    0.0083      -
+DIA-NN orbi s1 MBR off fresh search           peptide   0.05        90718     554      1    0.0061    0.0121      -
+DIA-NN orbi s1 MBR off fresh search           protein   0.001        8373       2      1    0.0002    0.0005      -
+DIA-NN orbi s1 MBR off fresh search           protein   0.005        8865      14      1    0.0016    0.0032      -
+DIA-NN orbi s1 MBR off fresh search           protein   0.01         9028      25      1    0.0028    0.0055      -
+DIA-NN orbi s1 MBR off fresh search           protein   0.02         9232      41      1    0.0044    0.0088      -
+DIA-NN orbi s1 MBR off fresh search           protein   0.05         9611     117      1    0.0120    0.0240      -
+DIA-NN orbi s1 MBR off fresh search           precursor_run 0.001      361917      79      1    0.0002    0.0004      -
+DIA-NN orbi s1 MBR off fresh search           precursor_run 0.005      420584     376      1    0.0009    0.0018      -
+DIA-NN orbi s1 MBR off fresh search           precursor_run 0.01       444965     764      1    0.0017    0.0034      -
+DIA-NN orbi s1 MBR off fresh search           precursor_run 0.02       444965     764      1    0.0017    0.0034      -
+DIA-NN orbi s1 MBR off fresh search           precursor_run 0.05       444965     764      1    0.0017    0.0034      -
+wrote scores.csv (308 rows)

@@ -1,0 +1,9 @@
+FragPipe s3 MBR on                                   T  7753 E  54  E by peptides 1/2/3+  50  3  1  (93% single)  T single  1047 (13.5%)
+MaxQuant s3 MBR on                                   T  5411 E  40  E by peptides 1/2/3+  29 10  1  (72% single)  T single   562 (10.4%)
+FragPipe s3 MBR off                                  T  7753 E  54  E by peptides 1/2/3+  50  3  1  (93% single)  T single  1047 (13.5%)
+MaxQuant s3 MBR off                                  T  5411 E  40  E by peptides 1/2/3+  29 10  1  (72% single)  T single   562 (10.4%)
+DIA-NN orbi s3 MBR on                                T  8744 E  23  E by peptides 1/2/3+  22  1  0  (96% single)  T single   746 (8.5%)
+DIA-NN orbi s3 MBR off                               T  9033 E  20  E by peptides 1/2/3+  17  2  1  (85% single)  T single   679 (7.5%)
+DIA-NN swath s3 MBR on                               T  8415 E  27  E by peptides 1/2/3+  25  2  0  (93% single)  T single   476 (5.7%)
+DIA-NN swath s3 MBR off                              T  8758 E  24  E by peptides 1/2/3+  16  8  0  (67% single)  T single   452 (5.2%)
+wrote single_peptide_s3.csv: 8 rows

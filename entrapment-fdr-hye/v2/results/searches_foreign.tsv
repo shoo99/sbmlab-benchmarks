@@ -1,0 +1,5 @@
+search	engine	version	mbr	result	baseline	entrapment
+DIA-NN orbi foreign MBR on	diann	DIA-NN 2.3.2	on	/mnt/g/entrapment-hye/v2/orbi/foreign_mbr_on/report.parquet	/mnt/g/entrapment-hye/v2/orbi/target_mbr_on/report.parquet	/mnt/g/entrapment-hye/v2/db/foreign/entrapment_info.json
+DIA-NN orbi foreign MBR off	diann	DIA-NN 2.3.2	off	/mnt/g/entrapment-hye/v2/orbi/foreign_mbr_on/report-first-pass.parquet	/mnt/g/entrapment-hye/v2/orbi/target_mbr_on/report-first-pass.parquet	/mnt/g/entrapment-hye/v2/db/foreign/entrapment_info.json
+DIA-NN swath foreign MBR on	diann	DIA-NN 2.3.2	on	/mnt/g/entrapment-hye/v2/swath/foreign_mbr_on/report.parquet	/mnt/g/entrapment-hye/v2/swath/target_mbr_on/report.parquet	/mnt/g/entrapment-hye/v2/db/foreign/entrapment_info.json
+DIA-NN swath foreign MBR off	diann	DIA-NN 2.3.2	off	/mnt/g/entrapment-hye/v2/swath/foreign_mbr_on/report-first-pass.parquet	/mnt/g/entrapment-hye/v2/swath/target_mbr_on/report-first-pass.parquet	/mnt/g/entrapment-hye/v2/db/foreign/entrapment_info.json

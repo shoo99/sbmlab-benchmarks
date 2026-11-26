@@ -1,0 +1,108 @@
+search                                        level     q         targets  entrap      r fdp_lower  fdp_comb   lost
+FragPipe s2 MBR on                            precursor reported    80024      76      1    0.0009    0.0019  0.022
+FragPipe s2 MBR on                            peptide   reported    64756      74      1    0.0011    0.0023  0.023
+FragPipe s2 MBR on                            protein   reported     7764      67      1    0.0086    0.0171  0.022
+FragPipe s2 MBR on                            precursor_run reported   399141     310      1    0.0008    0.0015  0.016
+FragPipe s2 MBR on                            precursor_run_mbr reported    79464      61      1    0.0008    0.0015 -0.009
+MaxQuant s2 MBR on                            precursor reported    47023      71      1    0.0015    0.0030  0.079
+MaxQuant s2 MBR on                            peptide   reported    38783      71      1    0.0018    0.0037  0.082
+MaxQuant s2 MBR on                            protein   0.001        4743       6      1    0.0013    0.0025  0.006
+MaxQuant s2 MBR on                            protein   0.005        5185      23      1    0.0044    0.0088  0.026
+MaxQuant s2 MBR on                            protein   0.01         5349      45      1    0.0083    0.0167  0.050
+MaxQuant s2 MBR on                            protein   0.02         5349      45      1    0.0083    0.0167  0.050
+MaxQuant s2 MBR on                            protein   0.05         5349      45      1    0.0083    0.0167  0.050
+MaxQuant s2 MBR on                            precursor_run reported   232335     264      1    0.0011    0.0023  0.069
+MaxQuant s2 MBR on                            precursor_run_mbr reported    53359      91      1    0.0017    0.0034  0.022
+FragPipe s2 MBR off                           precursor reported    80024      76      1    0.0009    0.0019  0.022
+FragPipe s2 MBR off                           peptide   reported    64756      74      1    0.0011    0.0023  0.023
+FragPipe s2 MBR off                           protein   reported     7764      67      1    0.0086    0.0171  0.022
+FragPipe s2 MBR off                           precursor_run reported   319677     249      1    0.0008    0.0016  0.022
+MaxQuant s2 MBR off                           precursor reported    47023      71      1    0.0015    0.0030  0.079
+MaxQuant s2 MBR off                           peptide   reported    38783      71      1    0.0018    0.0037  0.082
+MaxQuant s2 MBR off                           protein   0.001        4743       6      1    0.0013    0.0025  0.006
+MaxQuant s2 MBR off                           protein   0.005        5185      23      1    0.0044    0.0088  0.026
+MaxQuant s2 MBR off                           protein   0.01         5349      45      1    0.0083    0.0167  0.050
+MaxQuant s2 MBR off                           protein   0.02         5349      45      1    0.0083    0.0167  0.050
+MaxQuant s2 MBR off                           protein   0.05         5349      45      1    0.0083    0.0167  0.050
+MaxQuant s2 MBR off                           precursor_run reported   178976     173      1    0.0010    0.0019  0.082
+DIA-NN orbi s2 MBR on                         precursor 0.001       76363      14      1    0.0002    0.0004  0.017
+DIA-NN orbi s2 MBR on                         precursor 0.005       93344      66      1    0.0007    0.0014  0.003
+DIA-NN orbi s2 MBR on                         precursor 0.01        97061     115      1    0.0012    0.0024  0.017
+DIA-NN orbi s2 MBR on                         precursor 0.02        98427     147      1    0.0015    0.0030  0.025
+DIA-NN orbi s2 MBR on                         precursor 0.05        99917     182      1    0.0018    0.0036  0.023
+DIA-NN orbi s2 MBR on                         peptide   0.001       66157      14      1    0.0002    0.0004 -0.001
+DIA-NN orbi s2 MBR on                         peptide   0.005       77698      66      1    0.0008    0.0017  0.006
+DIA-NN orbi s2 MBR on                         peptide   0.01        80444     115      1    0.0014    0.0029  0.021
+DIA-NN orbi s2 MBR on                         peptide   0.02        81532     147      1    0.0018    0.0036  0.028
+DIA-NN orbi s2 MBR on                         peptide   0.05        82799     182      1    0.0022    0.0044  0.027
+DIA-NN orbi s2 MBR on                         protein   0.001        8069       1      1    0.0001    0.0003  0.020
+DIA-NN orbi s2 MBR on                         protein   0.005        8509      16      1    0.0019    0.0037  0.031
+DIA-NN orbi s2 MBR on                         protein   0.01         8779      35      1    0.0040    0.0079  0.023
+DIA-NN orbi s2 MBR on                         protein   0.02         9015      67      1    0.0074    0.0147  0.029
+DIA-NN orbi s2 MBR on                         protein   0.05         9376     169      1    0.0177    0.0354  0.046
+DIA-NN orbi s2 MBR on                         precursor_run 0.001      368263      48      1    0.0001    0.0003 -0.029
+DIA-NN orbi s2 MBR on                         precursor_run 0.005      457209     304      1    0.0007    0.0013 -0.005
+DIA-NN orbi s2 MBR on                         precursor_run 0.01       485510     564      1    0.0012    0.0023 -0.000
+DIA-NN orbi s2 MBR on                         precursor_run 0.02       485510     564      1    0.0012    0.0023 -0.000
+DIA-NN orbi s2 MBR on                         precursor_run 0.05       485510     564      1    0.0012    0.0023 -0.000
+DIA-NN orbi s2 MBR off                        precursor 0.001       81964      20      1    0.0002    0.0005 -0.023
+DIA-NN orbi s2 MBR off                        precursor 0.005       95239     110      1    0.0011    0.0023  0.012
+DIA-NN orbi s2 MBR off                        precursor 0.01       100438     216      1    0.0022    0.0043  0.023
+DIA-NN orbi s2 MBR off                        precursor 0.02       105820     409      1    0.0039    0.0077  0.031
+DIA-NN orbi s2 MBR off                        precursor 0.05       109228     575      1    0.0052    0.0105  0.042
+DIA-NN orbi s2 MBR off                        peptide   0.001       69495      20      1    0.0003    0.0006 -0.017
+DIA-NN orbi s2 MBR off                        peptide   0.005       79132     110      1    0.0014    0.0028  0.017
+DIA-NN orbi s2 MBR off                        peptide   0.01        83259     216      1    0.0026    0.0052  0.026
+DIA-NN orbi s2 MBR off                        peptide   0.02        87394     409      1    0.0047    0.0093  0.035
+DIA-NN orbi s2 MBR off                        peptide   0.05        89413     574      1    0.0064    0.0128  0.045
+DIA-NN orbi s2 MBR off                        protein   0.001        8264       2      1    0.0002    0.0005  0.033
+DIA-NN orbi s2 MBR off                        protein   0.005        8754      11      1    0.0013    0.0025  0.032
+DIA-NN orbi s2 MBR off                        protein   0.01         8944      22      1    0.0024    0.0049  0.036
+DIA-NN orbi s2 MBR off                        protein   0.02         9172      50      1    0.0054    0.0108  0.036
+DIA-NN orbi s2 MBR off                        protein   0.05         9512     146      1    0.0151    0.0302  0.047
+DIA-NN orbi s2 MBR off                        precursor_run 0.001      362725      70      1    0.0002    0.0004 -0.011
+DIA-NN orbi s2 MBR off                        precursor_run 0.005      419841     383      1    0.0009    0.0018  0.017
+DIA-NN orbi s2 MBR off                        precursor_run 0.01       441419     788      1    0.0018    0.0036  0.029
+DIA-NN orbi s2 MBR off                        precursor_run 0.02       441419     788      1    0.0018    0.0036  0.029
+DIA-NN orbi s2 MBR off                        precursor_run 0.05       441419     788      1    0.0018    0.0036  0.029
+DIA-NN swath s2 MBR on                        precursor 0.001       68370       3      1    0.0000    0.0001  0.044
+DIA-NN swath s2 MBR on                        precursor 0.005       97780      50      1    0.0005    0.0010  0.030
+DIA-NN swath s2 MBR on                        precursor 0.01       102693      99      1    0.0010    0.0019  0.043
+DIA-NN swath s2 MBR on                        precursor 0.02       105164     139      1    0.0013    0.0026  0.044
+DIA-NN swath s2 MBR on                        precursor 0.05       105830     165      1    0.0016    0.0031  0.046
+DIA-NN swath s2 MBR on                        peptide   0.001       65833       3      1    0.0001    0.0001  0.006
+DIA-NN swath s2 MBR on                        peptide   0.005       84239      50      1    0.0006    0.0012  0.033
+DIA-NN swath s2 MBR on                        peptide   0.01        87395      99      1    0.0011    0.0023  0.047
+DIA-NN swath s2 MBR on                        peptide   0.02        89356     139      1    0.0015    0.0031  0.047
+DIA-NN swath s2 MBR on                        peptide   0.05        89909     165      1    0.0018    0.0037  0.049
+DIA-NN swath s2 MBR on                        protein   0.001        7692       0      1    0.0000    0.0000  0.035
+DIA-NN swath s2 MBR on                        protein   0.005        8029       4      1    0.0005    0.0010  0.052
+DIA-NN swath s2 MBR on                        protein   0.01         8252      16      1    0.0019    0.0039  0.058
+DIA-NN swath s2 MBR on                        protein   0.02         8666      57      1    0.0065    0.0131  0.045
+DIA-NN swath s2 MBR on                        protein   0.05         9116     139      1    0.0150    0.0300  0.051
+DIA-NN swath s2 MBR on                        precursor_run 0.001      413738      26      1    0.0001    0.0001 -0.034
+DIA-NN swath s2 MBR on                        precursor_run 0.005      544777     263      1    0.0005    0.0010  0.022
+DIA-NN swath s2 MBR on                        precursor_run 0.01       585069     528      1    0.0009    0.0018  0.027
+DIA-NN swath s2 MBR on                        precursor_run 0.02       585069     528      1    0.0009    0.0018  0.027
+DIA-NN swath s2 MBR on                        precursor_run 0.05       585069     528      1    0.0009    0.0018  0.027
+DIA-NN swath s2 MBR off                       precursor 0.001       79040       8      1    0.0001    0.0002  0.030
+DIA-NN swath s2 MBR off                       precursor 0.005       99494      96      1    0.0010    0.0019  0.033
+DIA-NN swath s2 MBR off                       precursor 0.01       106155     214      1    0.0020    0.0040  0.046
+DIA-NN swath s2 MBR off                       precursor 0.02       112851     482      1    0.0043    0.0085  0.050
+DIA-NN swath s2 MBR off                       precursor 0.05       118091     818      1    0.0069    0.0138  0.058
+DIA-NN swath s2 MBR off                       peptide   0.001       70478       8      1    0.0001    0.0002  0.028
+DIA-NN swath s2 MBR off                       peptide   0.005       85365      96      1    0.0011    0.0022  0.035
+DIA-NN swath s2 MBR off                       peptide   0.01        90216     214      1    0.0024    0.0047  0.050
+DIA-NN swath s2 MBR off                       peptide   0.02        95321     482      1    0.0050    0.0101  0.054
+DIA-NN swath s2 MBR off                       peptide   0.05        98703     818      1    0.0082    0.0164  0.063
+DIA-NN swath s2 MBR off                       protein   0.001        8098       0      1    0.0000    0.0000  0.041
+DIA-NN swath s2 MBR off                       protein   0.005        8547      11      1    0.0013    0.0026  0.029
+DIA-NN swath s2 MBR off                       protein   0.01         8715      13      1    0.0015    0.0030  0.037
+DIA-NN swath s2 MBR off                       protein   0.02         8974      36      1    0.0040    0.0080  0.043
+DIA-NN swath s2 MBR off                       protein   0.05         9367     134      1    0.0141    0.0282  0.043
+DIA-NN swath s2 MBR off                       precursor_run 0.001      405323      55      1    0.0001    0.0003  0.003
+DIA-NN swath s2 MBR off                       precursor_run 0.005      481163     458      1    0.0009    0.0019  0.035
+DIA-NN swath s2 MBR off                       precursor_run 0.01       505115    1008      1    0.0020    0.0040  0.048
+DIA-NN swath s2 MBR off                       precursor_run 0.02       505115    1008      1    0.0020    0.0040  0.048
+DIA-NN swath s2 MBR off                       precursor_run 0.05       505115    1008      1    0.0020    0.0040  0.048
+wrote scores.csv (530 rows)

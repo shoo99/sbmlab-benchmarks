@@ -1,0 +1,5 @@
+search,engine,version,mbr,entrapment,n_target_groups,n_entrapment_groups,entrapment_1pep,entrapment_2pep,entrapment_3pep_plus,share_entrapment_1pep,target_1pep,share_target_1pep,n_0pep,n_no_global_pep,entrapment_1pep_razor,target_1pep_razor,share_entrapment_1pep_razor,share_target_1pep_razor,two_pep_target,two_pep_entrapment,stricter_target,stricter_entrapment
+DIA-NN orbi foreign MBR on,diann,DIA-NN 2.3.2,on,foreign,8870,30,29,1,0,0.9667,737,0.0831,0,18,29,907,0.9667,0.1023,8133,1,8133,2
+DIA-NN orbi foreign MBR off,diann,DIA-NN 2.3.2,off,foreign,9111,26,19,7,0,0.7308,651,0.0715,0,48,20,816,0.7692,0.0896,8460,7,8460,3
+DIA-NN swath foreign MBR on,diann,DIA-NN 2.3.2,on,foreign,7985,16,13,3,0,0.8125,368,0.0461,0,64,13,538,0.8125,0.0674,7617,3,7617,6
+DIA-NN swath foreign MBR off,diann,DIA-NN 2.3.2,off,foreign,8532,40,22,16,2,0.55,429,0.0503,0,109,26,585,0.65,0.0686,8103,18,8103,11
