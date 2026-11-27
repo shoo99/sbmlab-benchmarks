@@ -1,0 +1,95 @@
+search	file	status	psm_rows_qvalue_differs	psm_max_qvalue_difference	psm_other_columns_differ
+fragpipe_s1_mbr_on	A_Alpha/ion.tsv	identical			
+fragpipe_s1_mbr_on	A_Alpha/peptide.tsv	identical			
+fragpipe_s1_mbr_on	A_Alpha/protein.tsv	identical			
+fragpipe_s1_mbr_on	A_Alpha/psm.tsv	different	323	1.8e-05	False
+fragpipe_s1_mbr_on	A_Beta/ion.tsv	identical			
+fragpipe_s1_mbr_on	A_Beta/peptide.tsv	identical			
+fragpipe_s1_mbr_on	A_Beta/protein.tsv	identical			
+fragpipe_s1_mbr_on	A_Beta/psm.tsv	different	4639	1.7e-05	False
+fragpipe_s1_mbr_on	A_Gamma/ion.tsv	identical			
+fragpipe_s1_mbr_on	A_Gamma/peptide.tsv	identical			
+fragpipe_s1_mbr_on	A_Gamma/protein.tsv	identical			
+fragpipe_s1_mbr_on	A_Gamma/psm.tsv	different	3437	1.9e-05	False
+fragpipe_s1_mbr_on	B_Alpha/ion.tsv	identical			
+fragpipe_s1_mbr_on	B_Alpha/peptide.tsv	identical			
+fragpipe_s1_mbr_on	B_Alpha/protein.tsv	identical			
+fragpipe_s1_mbr_on	B_Alpha/psm.tsv	different	4371	1.8e-05	False
+fragpipe_s1_mbr_on	B_Beta/ion.tsv	identical			
+fragpipe_s1_mbr_on	B_Beta/peptide.tsv	identical			
+fragpipe_s1_mbr_on	B_Beta/protein.tsv	identical			
+fragpipe_s1_mbr_on	B_Beta/psm.tsv	different	887	1.6e-05	False
+fragpipe_s1_mbr_on	B_Gamma/ion.tsv	identical			
+fragpipe_s1_mbr_on	B_Gamma/peptide.tsv	identical			
+fragpipe_s1_mbr_on	B_Gamma/protein.tsv	identical			
+fragpipe_s1_mbr_on	B_Gamma/psm.tsv	different	1783	1.8e-05	False
+fragpipe_s1_mbr_on	MSBooster/spectraRT.tsv	different			
+fragpipe_s1_mbr_on	MSBooster/spectraRT_full.tsv	different			
+fragpipe_s1_mbr_on	combined_ion.tsv	identical			
+fragpipe_s1_mbr_on	combined_modified_peptide.tsv	identical			
+fragpipe_s1_mbr_on	combined_peptide.tsv	identical			
+fragpipe_s1_mbr_on	combined_protein.tsv	identical			
+fragpipe_s1_mbr_on	combined_site_C_57.0215.tsv	identical			
+fragpipe_s1_mbr_on	combined_site_M_15.9949.tsv	identical			
+fragpipe_s1_mbr_on	experiment_annotation.tsv	identical			
+fragpipe_s1_mbr_on	filelist_ionquant.txt	identical			
+fragpipe_s1_mbr_on	filelist_proteinprophet.txt	different			
+fragpipe_s1_mbr_on	log_2026-11-23_20-29-45.txt	missing_in_repeat			
+fragpipe_s1_mbr_on	modmasses_ionquant.txt	identical			
+fragpipe_s1_mbr_on	msbooster_params.txt	different			
+fragpipe_s1_mbr_on	reprint.int.tsv	identical			
+fragpipe_s1_mbr_on	reprint.spc.tsv	identical			
+fragpipe_s1_mbr_on	sdrf.tsv	identical			
+fragpipe_s1_mbr_off	A_Alpha/ion.tsv	identical			
+fragpipe_s1_mbr_off	A_Alpha/peptide.tsv	identical			
+fragpipe_s1_mbr_off	A_Alpha/protein.tsv	identical			
+fragpipe_s1_mbr_off	A_Alpha/psm.tsv	different	456	1.9e-05	False
+fragpipe_s1_mbr_off	A_Beta/ion.tsv	identical			
+fragpipe_s1_mbr_off	A_Beta/peptide.tsv	identical			
+fragpipe_s1_mbr_off	A_Beta/protein.tsv	identical			
+fragpipe_s1_mbr_off	A_Beta/psm.tsv	different	1165	1.9e-05	False
+fragpipe_s1_mbr_off	A_Gamma/ion.tsv	identical			
+fragpipe_s1_mbr_off	A_Gamma/peptide.tsv	identical			
+fragpipe_s1_mbr_off	A_Gamma/protein.tsv	identical			
+fragpipe_s1_mbr_off	A_Gamma/psm.tsv	different	2207	1.9e-05	False
+fragpipe_s1_mbr_off	B_Alpha/ion.tsv	identical			
+fragpipe_s1_mbr_off	B_Alpha/peptide.tsv	identical			
+fragpipe_s1_mbr_off	B_Alpha/protein.tsv	identical			
+fragpipe_s1_mbr_off	B_Alpha/psm.tsv	different	1183	1.8e-05	False
+fragpipe_s1_mbr_off	B_Beta/ion.tsv	identical			
+fragpipe_s1_mbr_off	B_Beta/peptide.tsv	identical			
+fragpipe_s1_mbr_off	B_Beta/protein.tsv	identical			
+fragpipe_s1_mbr_off	B_Beta/psm.tsv	different	1772	1.7e-05	False
+fragpipe_s1_mbr_off	B_Gamma/ion.tsv	identical			
+fragpipe_s1_mbr_off	B_Gamma/peptide.tsv	identical			
+fragpipe_s1_mbr_off	B_Gamma/protein.tsv	identical			
+fragpipe_s1_mbr_off	B_Gamma/psm.tsv	different	2319	1.8e-05	False
+fragpipe_s1_mbr_off	MSBooster/spectraRT.tsv	different			
+fragpipe_s1_mbr_off	MSBooster/spectraRT_full.tsv	different			
+fragpipe_s1_mbr_off	combined_ion.tsv	identical			
+fragpipe_s1_mbr_off	combined_modified_peptide.tsv	identical			
+fragpipe_s1_mbr_off	combined_peptide.tsv	identical			
+fragpipe_s1_mbr_off	combined_protein.tsv	identical			
+fragpipe_s1_mbr_off	combined_site_C_57.0215.tsv	identical			
+fragpipe_s1_mbr_off	combined_site_M_15.9949.tsv	identical			
+fragpipe_s1_mbr_off	experiment_annotation.tsv	identical			
+fragpipe_s1_mbr_off	filelist_ionquant.txt	identical			
+fragpipe_s1_mbr_off	filelist_proteinprophet.txt	different			
+fragpipe_s1_mbr_off	log_2026-11-23_20-57-07.txt	missing_in_repeat			
+fragpipe_s1_mbr_off	modmasses_ionquant.txt	identical			
+fragpipe_s1_mbr_off	msbooster_params.txt	different			
+fragpipe_s1_mbr_off	reprint.int.tsv	identical			
+fragpipe_s1_mbr_off	reprint.spc.tsv	identical			
+fragpipe_s1_mbr_off	sdrf.tsv	identical			
+maxquant_s1_mbr_off	#runningTimes.txt	different			
+maxquant_s1_mbr_off	Oxidation (M)Sites.txt	identical			
+maxquant_s1_mbr_off	evidence.txt	identical			
+maxquant_s1_mbr_off	modificationSpecificPeptides.txt	identical			
+maxquant_s1_mbr_off	msms.txt	identical			
+maxquant_s1_mbr_off	msmsScans.txt	identical			
+maxquant_s1_mbr_off	mzRange.txt	identical			
+maxquant_s1_mbr_off	parameters.txt	different			
+maxquant_s1_mbr_off	peptides.txt	identical			
+maxquant_s1_mbr_off	proteinGroups.txt	identical			
+maxquant_s1_mbr_off	sdrf.tsv	identical			
+maxquant_s1_mbr_off	summary.txt	identical			

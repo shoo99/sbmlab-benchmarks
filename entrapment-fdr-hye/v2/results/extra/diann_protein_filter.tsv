@@ -1,0 +1,17 @@
+instrument	design	mbr	all_target	all_entrapment	no_global_precursor_target	no_global_precursor_entrapment	both_filters_target	both_filters_entrapment	source
+orbi	foreign	off	9111	26	45	3	9066	23	/mnt/g/entrapment-hye/v2/orbi/foreign_mbr_on/report-first-pass.parquet
+orbi	foreign	on	8870	30	18	0	8852	30	/mnt/g/entrapment-hye/v2/orbi/foreign_mbr_on/report.parquet
+orbi	s1	off	9028	25	63	3	8965	22	/mnt/g/entrapment-hye/v2/orbi/s1_mbr_on/report-first-pass.parquet
+orbi	s1	on	8785	34	25	1	8760	33	/mnt/g/entrapment-hye/v2/orbi/s1_mbr_on/report.parquet
+orbi	s2	off	8944	22	49	3	8895	19	/mnt/g/entrapment-hye/v2/orbi/s2_mbr_on/report-first-pass.parquet
+orbi	s2	on	8779	35	24	0	8755	35	/mnt/g/entrapment-hye/v2/orbi/s2_mbr_on/report.parquet
+orbi	s3	off	9033	20	71	3	8962	17	/mnt/g/entrapment-hye/v2/orbi/s3_mbr_on/report-first-pass.parquet
+orbi	s3	on	8744	23	23	1	8721	22	/mnt/g/entrapment-hye/v2/orbi/s3_mbr_on/report.parquet
+swath	foreign	off	8532	40	103	6	8429	34	/mnt/g/entrapment-hye/v2/swath/foreign_mbr_on/report-first-pass.parquet
+swath	foreign	on	7985	16	64	0	7921	16	/mnt/g/entrapment-hye/v2/swath/foreign_mbr_on/report.parquet
+swath	s1	off	8586	28	112	3	8474	25	/mnt/g/entrapment-hye/v2/swath/s1_mbr_on/report-first-pass.parquet
+swath	s1	on	7974	23	54	0	7920	23	/mnt/g/entrapment-hye/v2/swath/s1_mbr_on/report.parquet
+swath	s2	off	8715	13	69	1	8646	12	/mnt/g/entrapment-hye/v2/swath/s2_mbr_on/report-first-pass.parquet
+swath	s2	on	8252	16	50	0	8202	16	/mnt/g/entrapment-hye/v2/swath/s2_mbr_on/report.parquet
+swath	s3	off	8758	24	73	3	8685	21	/mnt/g/entrapment-hye/v2/swath/s3_mbr_on/report-first-pass.parquet
+swath	s3	on	8415	27	41	0	8374	27	/mnt/g/entrapment-hye/v2/swath/s3_mbr_on/report.parquet

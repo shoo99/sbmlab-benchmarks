@@ -1,0 +1,9 @@
+design	mbr	union_protein_tsv	combined_protein_tsv	equal	source
+foreign	on	7913	7913	True	/home/sysoft/dda-clean/fp/fp_foreign_mbr_on
+foreign	off	7913	7913	True	/home/sysoft/dda-clean/fp/fp_foreign_mbr_off
+s1	on	7860	7860	True	/home/sysoft/entrapment-hye/v2/fp/fp_s1_mbr_on
+s1	off	7860	7860	True	/home/sysoft/entrapment-hye/v2/fp/fp_s1_mbr_off
+s2	on	7831	7831	True	/home/sysoft/entrapment-hye/v2/fp/fp_s2_mbr_on
+s2	off	7831	7831	True	/home/sysoft/entrapment-hye/v2/fp/fp_s2_mbr_off
+s3	on	7807	7807	True	/home/sysoft/entrapment-hye/v2/fp/fp_s3_mbr_on
+s3	off	7807	7807	True	/home/sysoft/entrapment-hye/v2/fp/fp_s3_mbr_off
