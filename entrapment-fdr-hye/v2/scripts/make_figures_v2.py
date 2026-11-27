@@ -192,7 +192,7 @@ box(ax, 0.53, 0.0, 0.215, 0.98, "Counted at 1%",
      "entrapment = all", "proteins ENTRAP_;", "shared = target"])
 box(ax, 0.78, 0.0, 0.22, 0.98, "Estimated FDP",
     ["lower bound", "  N_E / (N_T + N_E)", "combined", "  N_E(1+1/r)/(N_T+N_E)", "paired (shuffled only)", "", "per list, Wen et al.:",
-     "lower > 1%: failure", "upper <= 1%: control", "otherwise inconclusive", "", "95% Poisson interval", "of the lower bound"])
+     "lower > 1%: failure", "upper <= 1%: control", "otherwise inconclusive", "", "95% Poisson intervals", "per seed and pooled"])
 arrow(ax, 0.235, 0.75, 0.27, 0.75)
 arrow(ax, 0.235, 0.23, 0.27, 0.23)
 arrow(ax, 0.495, 0.5, 0.53, 0.5)
