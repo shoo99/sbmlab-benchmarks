@@ -1,0 +1,9 @@
+search	filter_runs	philosopher_protein_line	combined_protein_rows
+fp_s1_mbr_off	6	Converged to 0.99 % FDR with 7861 Proteins" decoy=79 threshold=0.983	7860
+fp_s1_mbr_off_repeat	6	Converged to 0.99 % FDR with 7861 Proteins" decoy=79 threshold=0.983	7860
+fp_s1_mbr_on	6	Converged to 0.99 % FDR with 7861 Proteins" decoy=79 threshold=0.983	7860
+fp_s1_mbr_on_repeat	6	Converged to 0.99 % FDR with 7861 Proteins" decoy=79 threshold=0.983	7860
+fp_s2_mbr_off	6	Converged to 0.98 % FDR with 7833 Proteins" decoy=79 threshold=0.9856	7831
+fp_s2_mbr_on	6	Converged to 0.98 % FDR with 7833 Proteins" decoy=79 threshold=0.9856	7831
+fp_s3_mbr_off	6	Converged to 1.00 % FDR with 7808 Proteins" decoy=79 threshold=0.9815	7807
+fp_s3_mbr_on	6	Converged to 1.00 % FDR with 7808 Proteins" decoy=79 threshold=0.9815	7807
