@@ -1,4 +1,30 @@
 search,engine,version,mbr,level,threshold,n_target,n_entrapment,n_baseline_target,r
+FragPipe foreign MBR on,fragpipe,FragPipe 24.0,on,precursor,reported,80897,60,81863,0.4065
+FragPipe foreign MBR on,fragpipe,FragPipe 24.0,on,peptide,reported,65494,57,66309,0.4065
+FragPipe foreign MBR on,fragpipe,FragPipe 24.0,on,protein,reported,7861,52,7937,0.4596
+FragPipe foreign MBR on,fragpipe,FragPipe 24.0,on,precursor_run,reported,401401,232,405673,0.4065
+FragPipe foreign MBR on,fragpipe,FragPipe 24.0,on,precursor_run_mbr,reported,78139,88,78731,0.4065
+MaxQuant foreign MBR on,maxquant,MaxQuant 2.8.1.0,on,precursor,reported,48882,39,51041,0.4065
+MaxQuant foreign MBR on,maxquant,MaxQuant 2.8.1.0,on,peptide,reported,40399,35,42240,0.4065
+MaxQuant foreign MBR on,maxquant,MaxQuant 2.8.1.0,on,protein,0.001,4764,3,4771,0.4596
+MaxQuant foreign MBR on,maxquant,MaxQuant 2.8.1.0,on,protein,0.005,5245,11,5324,0.4596
+MaxQuant foreign MBR on,maxquant,MaxQuant 2.8.1.0,on,protein,0.01,5454,24,5628,0.4596
+MaxQuant foreign MBR on,maxquant,MaxQuant 2.8.1.0,on,protein,0.02,5454,24,5628,0.4596
+MaxQuant foreign MBR on,maxquant,MaxQuant 2.8.1.0,on,protein,0.05,5454,24,5628,0.4596
+MaxQuant foreign MBR on,maxquant,MaxQuant 2.8.1.0,on,precursor_run,reported,240498,157,249508,0.4065
+MaxQuant foreign MBR on,maxquant,MaxQuant 2.8.1.0,on,precursor_run_mbr,reported,53857,44,54551,0.4065
+FragPipe foreign MBR off,fragpipe,FragPipe 24.0,off,precursor,reported,80897,60,81863,0.4065
+FragPipe foreign MBR off,fragpipe,FragPipe 24.0,off,peptide,reported,65494,57,66309,0.4065
+FragPipe foreign MBR off,fragpipe,FragPipe 24.0,off,protein,reported,7861,52,7937,0.4596
+FragPipe foreign MBR off,fragpipe,FragPipe 24.0,off,precursor_run,reported,323262,144,326942,0.4065
+MaxQuant foreign MBR off,maxquant,MaxQuant 2.8.1.0,off,precursor,reported,48882,39,51041,0.4065
+MaxQuant foreign MBR off,maxquant,MaxQuant 2.8.1.0,off,peptide,reported,40399,35,42240,0.4065
+MaxQuant foreign MBR off,maxquant,MaxQuant 2.8.1.0,off,protein,0.001,4764,3,4771,0.4596
+MaxQuant foreign MBR off,maxquant,MaxQuant 2.8.1.0,off,protein,0.005,5245,11,5324,0.4596
+MaxQuant foreign MBR off,maxquant,MaxQuant 2.8.1.0,off,protein,0.01,5454,24,5628,0.4596
+MaxQuant foreign MBR off,maxquant,MaxQuant 2.8.1.0,off,protein,0.02,5454,24,5628,0.4596
+MaxQuant foreign MBR off,maxquant,MaxQuant 2.8.1.0,off,protein,0.05,5454,24,5628,0.4596
+MaxQuant foreign MBR off,maxquant,MaxQuant 2.8.1.0,off,precursor_run,reported,186641,113,194957,0.4065
 DIA-NN orbi foreign MBR on,diann,DIA-NN 2.3.2,on,precursor,0.001,81109,20,80126,0.4065
 DIA-NN orbi foreign MBR on,diann,DIA-NN 2.3.2,on,precursor,0.005,96676,80,96311,0.4065
 DIA-NN orbi foreign MBR on,diann,DIA-NN 2.3.2,on,precursor,0.01,101839,129,102336,0.4065

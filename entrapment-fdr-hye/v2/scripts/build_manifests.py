@@ -6,7 +6,7 @@ HDR = "search\tengine\tversion\tmbr\tresult\tbaseline\tentrapment\n"
 DIANN = [('on', 'report.parquet'), ('off', 'report-first-pass.parquet')]
 def rows(n):
     info = f"{G}/db/{n}/entrapment_info.json"; L = []
-    if n != 'foreign':
+    if True:  # 11-30: the prefixed foreign DB was searched with FragPipe and MaxQuant too (run_v2_foreign.sh)
         for m in ('on', 'off'):
             L.append((f"FragPipe {n} MBR {m}", "fragpipe", "FragPipe 24.0", m, f"{F}/fp_{n}_mbr_{m}", f"/home/sysoft/dda-clean/fp/fp_target_only_mbr_{m}", info))
             L.append((f"MaxQuant {n} MBR {m}", "maxquant", "MaxQuant 2.8.1.0", m, f"{G}/mq/mq_{n}_mbr_{m}/raw/combined/txt", f"/mnt/g/dda-clean/mq/mq_target_only_mbr_{m}/raw/combined/txt", info))

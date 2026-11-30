@@ -1,4 +1,30 @@
 search                                        level     q         targets  entrap      r fdp_lower  fdp_comb   lost
+FragPipe foreign MBR on                       precursor reported    80897      60  0.406    0.0007    0.0026  0.012
+FragPipe foreign MBR on                       peptide   reported    65494      57  0.406    0.0009    0.0030  0.012
+FragPipe foreign MBR on                       protein   reported     7861      52   0.46    0.0066    0.0209  0.010
+FragPipe foreign MBR on                       precursor_run reported   401401     232  0.406    0.0006    0.0020  0.011
+FragPipe foreign MBR on                       precursor_run_mbr reported    78139      88  0.406    0.0011    0.0039  0.007
+MaxQuant foreign MBR on                       precursor reported    48882      39  0.406    0.0008    0.0028  0.042
+MaxQuant foreign MBR on                       peptide   reported    40399      35  0.406    0.0009    0.0030  0.044
+MaxQuant foreign MBR on                       protein   0.001        4764       3   0.46    0.0006    0.0020  0.002
+MaxQuant foreign MBR on                       protein   0.005        5245      11   0.46    0.0021    0.0066  0.015
+MaxQuant foreign MBR on                       protein   0.01         5454      24   0.46    0.0044    0.0139  0.031
+MaxQuant foreign MBR on                       protein   0.02         5454      24   0.46    0.0044    0.0139  0.031
+MaxQuant foreign MBR on                       protein   0.05         5454      24   0.46    0.0044    0.0139  0.031
+MaxQuant foreign MBR on                       precursor_run reported   240498     157  0.406    0.0006    0.0023  0.036
+MaxQuant foreign MBR on                       precursor_run_mbr reported    53857      44  0.406    0.0008    0.0028  0.013
+FragPipe foreign MBR off                      precursor reported    80897      60  0.406    0.0007    0.0026  0.012
+FragPipe foreign MBR off                      peptide   reported    65494      57  0.406    0.0009    0.0030  0.012
+FragPipe foreign MBR off                      protein   reported     7861      52   0.46    0.0066    0.0209  0.010
+FragPipe foreign MBR off                      precursor_run reported   323262     144  0.406    0.0004    0.0015  0.011
+MaxQuant foreign MBR off                      precursor reported    48882      39  0.406    0.0008    0.0028  0.042
+MaxQuant foreign MBR off                      peptide   reported    40399      35  0.406    0.0009    0.0030  0.044
+MaxQuant foreign MBR off                      protein   0.001        4764       3   0.46    0.0006    0.0020  0.002
+MaxQuant foreign MBR off                      protein   0.005        5245      11   0.46    0.0021    0.0066  0.015
+MaxQuant foreign MBR off                      protein   0.01         5454      24   0.46    0.0044    0.0139  0.031
+MaxQuant foreign MBR off                      protein   0.02         5454      24   0.46    0.0044    0.0139  0.031
+MaxQuant foreign MBR off                      protein   0.05         5454      24   0.46    0.0044    0.0139  0.031
+MaxQuant foreign MBR off                      precursor_run reported   186641     113  0.406    0.0006    0.0021  0.043
 DIA-NN orbi foreign MBR on                    precursor 0.001       76862      14  0.406    0.0002    0.0006  0.010
 DIA-NN orbi foreign MBR on                    precursor 0.005       94397      55  0.406    0.0006    0.0020 -0.008
 DIA-NN orbi foreign MBR on                    precursor 0.01        98933      97  0.406    0.0010    0.0034 -0.002
@@ -79,4 +105,4 @@ DIA-NN swath foreign MBR off                  precursor_run 0.005      447900   
 DIA-NN swath foreign MBR off                  precursor_run 0.01       479476     772  0.406    0.0016    0.0056  0.097
 DIA-NN swath foreign MBR off                  precursor_run 0.02       479476     772  0.406    0.0016    0.0056  0.097
 DIA-NN swath foreign MBR off                  precursor_run 0.05       479476     772  0.406    0.0016    0.0056  0.097
-wrote scores.csv (400 rows)
+wrote scores.csv (530 rows)

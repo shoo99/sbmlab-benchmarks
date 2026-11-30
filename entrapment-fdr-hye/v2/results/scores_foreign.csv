@@ -1,4 +1,134 @@
 folder,dataset,tool,version,setting,subset,metric,value,n
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",FragPipe foreign MBR on,FragPipe 24.0,MBR on; as reported,precursor,n_target,80897,80957
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",FragPipe foreign MBR on,FragPipe 24.0,MBR on; as reported,precursor,n_entrapment,60,80957
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",FragPipe foreign MBR on,FragPipe 24.0,MBR on; as reported,precursor,fdp_lower,0.00074,80957
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",FragPipe foreign MBR on,FragPipe 24.0,MBR on; as reported,precursor,fdp_combined,0.00256,80957
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",FragPipe foreign MBR on,FragPipe 24.0,MBR on; as reported,precursor,share_targets_lost,0.0118,80957
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",FragPipe foreign MBR on,FragPipe 24.0,MBR on; as reported,peptide,n_target,65494,65551
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",FragPipe foreign MBR on,FragPipe 24.0,MBR on; as reported,peptide,n_entrapment,57,65551
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",FragPipe foreign MBR on,FragPipe 24.0,MBR on; as reported,peptide,fdp_lower,0.00087,65551
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",FragPipe foreign MBR on,FragPipe 24.0,MBR on; as reported,peptide,fdp_combined,0.00301,65551
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",FragPipe foreign MBR on,FragPipe 24.0,MBR on; as reported,peptide,share_targets_lost,0.0123,65551
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",FragPipe foreign MBR on,FragPipe 24.0,MBR on; as reported,protein,n_target,7861,7913
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",FragPipe foreign MBR on,FragPipe 24.0,MBR on; as reported,protein,n_entrapment,52,7913
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",FragPipe foreign MBR on,FragPipe 24.0,MBR on; as reported,protein,fdp_lower,0.00657,7913
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",FragPipe foreign MBR on,FragPipe 24.0,MBR on; as reported,protein,fdp_combined,0.02087,7913
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",FragPipe foreign MBR on,FragPipe 24.0,MBR on; as reported,protein,share_targets_lost,0.0096,7913
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",FragPipe foreign MBR on,FragPipe 24.0,MBR on; as reported,precursor_run,n_target,401401,401633
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",FragPipe foreign MBR on,FragPipe 24.0,MBR on; as reported,precursor_run,n_entrapment,232,401633
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",FragPipe foreign MBR on,FragPipe 24.0,MBR on; as reported,precursor_run,fdp_lower,0.00058,401633
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",FragPipe foreign MBR on,FragPipe 24.0,MBR on; as reported,precursor_run,fdp_combined,0.002,401633
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",FragPipe foreign MBR on,FragPipe 24.0,MBR on; as reported,precursor_run,share_targets_lost,0.0105,401633
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",FragPipe foreign MBR on,FragPipe 24.0,MBR on; as reported,precursor_run_mbr,n_target,78139,78227
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",FragPipe foreign MBR on,FragPipe 24.0,MBR on; as reported,precursor_run_mbr,n_entrapment,88,78227
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",FragPipe foreign MBR on,FragPipe 24.0,MBR on; as reported,precursor_run_mbr,fdp_lower,0.00112,78227
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",FragPipe foreign MBR on,FragPipe 24.0,MBR on; as reported,precursor_run_mbr,fdp_combined,0.00389,78227
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",FragPipe foreign MBR on,FragPipe 24.0,MBR on; as reported,precursor_run_mbr,share_targets_lost,0.0075,78227
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; as reported,precursor,n_target,48882,48921
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; as reported,precursor,n_entrapment,39,48921
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; as reported,precursor,fdp_lower,0.0008,48921
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; as reported,precursor,fdp_combined,0.00276,48921
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; as reported,precursor,share_targets_lost,0.0423,48921
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; as reported,peptide,n_target,40399,40434
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; as reported,peptide,n_entrapment,35,40434
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; as reported,peptide,fdp_lower,0.00087,40434
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; as reported,peptide,fdp_combined,0.003,40434
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; as reported,peptide,share_targets_lost,0.0436,40434
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.001,protein,n_target,4764,4767
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.001,protein,n_entrapment,3,4767
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.001,protein,fdp_lower,0.00063,4767
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.001,protein,fdp_combined,0.002,4767
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.001,protein,share_targets_lost,0.0015,4767
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.005,protein,n_target,5245,5256
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.005,protein,n_entrapment,11,5256
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.005,protein,fdp_lower,0.00209,5256
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.005,protein,fdp_combined,0.00665,5256
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.005,protein,share_targets_lost,0.0148,5256
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.01,protein,n_target,5454,5478
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.01,protein,n_entrapment,24,5478
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.01,protein,fdp_lower,0.00438,5478
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.01,protein,fdp_combined,0.01391,5478
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.01,protein,share_targets_lost,0.0309,5478
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.02,protein,n_target,5454,5478
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.02,protein,n_entrapment,24,5478
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.02,protein,fdp_lower,0.00438,5478
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.02,protein,fdp_combined,0.01391,5478
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.02,protein,share_targets_lost,0.0309,5478
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.05,protein,n_target,5454,5478
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.05,protein,n_entrapment,24,5478
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.05,protein,fdp_lower,0.00438,5478
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.05,protein,fdp_combined,0.01391,5478
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; q <= 0.05,protein,share_targets_lost,0.0309,5478
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; as reported,precursor_run,n_target,240498,240655
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; as reported,precursor_run,n_entrapment,157,240655
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; as reported,precursor_run,fdp_lower,0.00065,240655
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; as reported,precursor_run,fdp_combined,0.00226,240655
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; as reported,precursor_run,share_targets_lost,0.0361,240655
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; as reported,precursor_run_mbr,n_target,53857,53901
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; as reported,precursor_run_mbr,n_entrapment,44,53901
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; as reported,precursor_run_mbr,fdp_lower,0.00082,53901
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; as reported,precursor_run_mbr,fdp_combined,0.00282,53901
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",MaxQuant foreign MBR on,MaxQuant 2.8.1.0,MBR on; as reported,precursor_run_mbr,share_targets_lost,0.0127,53901
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",FragPipe foreign MBR off,FragPipe 24.0,MBR off; as reported,precursor,n_target,80897,80957
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",FragPipe foreign MBR off,FragPipe 24.0,MBR off; as reported,precursor,n_entrapment,60,80957
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",FragPipe foreign MBR off,FragPipe 24.0,MBR off; as reported,precursor,fdp_lower,0.00074,80957
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",FragPipe foreign MBR off,FragPipe 24.0,MBR off; as reported,precursor,fdp_combined,0.00256,80957
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",FragPipe foreign MBR off,FragPipe 24.0,MBR off; as reported,precursor,share_targets_lost,0.0118,80957
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",FragPipe foreign MBR off,FragPipe 24.0,MBR off; as reported,peptide,n_target,65494,65551
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",FragPipe foreign MBR off,FragPipe 24.0,MBR off; as reported,peptide,n_entrapment,57,65551
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",FragPipe foreign MBR off,FragPipe 24.0,MBR off; as reported,peptide,fdp_lower,0.00087,65551
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",FragPipe foreign MBR off,FragPipe 24.0,MBR off; as reported,peptide,fdp_combined,0.00301,65551
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",FragPipe foreign MBR off,FragPipe 24.0,MBR off; as reported,peptide,share_targets_lost,0.0123,65551
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",FragPipe foreign MBR off,FragPipe 24.0,MBR off; as reported,protein,n_target,7861,7913
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",FragPipe foreign MBR off,FragPipe 24.0,MBR off; as reported,protein,n_entrapment,52,7913
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",FragPipe foreign MBR off,FragPipe 24.0,MBR off; as reported,protein,fdp_lower,0.00657,7913
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",FragPipe foreign MBR off,FragPipe 24.0,MBR off; as reported,protein,fdp_combined,0.02087,7913
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",FragPipe foreign MBR off,FragPipe 24.0,MBR off; as reported,protein,share_targets_lost,0.0096,7913
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",FragPipe foreign MBR off,FragPipe 24.0,MBR off; as reported,precursor_run,n_target,323262,323406
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",FragPipe foreign MBR off,FragPipe 24.0,MBR off; as reported,precursor_run,n_entrapment,144,323406
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",FragPipe foreign MBR off,FragPipe 24.0,MBR off; as reported,precursor_run,fdp_lower,0.00045,323406
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",FragPipe foreign MBR off,FragPipe 24.0,MBR off; as reported,precursor_run,fdp_combined,0.00154,323406
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",FragPipe foreign MBR off,FragPipe 24.0,MBR off; as reported,precursor_run,share_targets_lost,0.0113,323406
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",MaxQuant foreign MBR off,MaxQuant 2.8.1.0,MBR off; as reported,precursor,n_target,48882,48921
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",MaxQuant foreign MBR off,MaxQuant 2.8.1.0,MBR off; as reported,precursor,n_entrapment,39,48921
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",MaxQuant foreign MBR off,MaxQuant 2.8.1.0,MBR off; as reported,precursor,fdp_lower,0.0008,48921
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",MaxQuant foreign MBR off,MaxQuant 2.8.1.0,MBR off; as reported,precursor,fdp_combined,0.00276,48921
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",MaxQuant foreign MBR off,MaxQuant 2.8.1.0,MBR off; as reported,precursor,share_targets_lost,0.0423,48921
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",MaxQuant foreign MBR off,MaxQuant 2.8.1.0,MBR off; as reported,peptide,n_target,40399,40434
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",MaxQuant foreign MBR off,MaxQuant 2.8.1.0,MBR off; as reported,peptide,n_entrapment,35,40434
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",MaxQuant foreign MBR off,MaxQuant 2.8.1.0,MBR off; as reported,peptide,fdp_lower,0.00087,40434
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",MaxQuant foreign MBR off,MaxQuant 2.8.1.0,MBR off; as reported,peptide,fdp_combined,0.003,40434
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",MaxQuant foreign MBR off,MaxQuant 2.8.1.0,MBR off; as reported,peptide,share_targets_lost,0.0436,40434
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.001,protein,n_target,4764,4767
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.001,protein,n_entrapment,3,4767
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.001,protein,fdp_lower,0.00063,4767
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.001,protein,fdp_combined,0.002,4767
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.001,protein,share_targets_lost,0.0015,4767
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.005,protein,n_target,5245,5256
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.005,protein,n_entrapment,11,5256
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.005,protein,fdp_lower,0.00209,5256
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.005,protein,fdp_combined,0.00665,5256
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.005,protein,share_targets_lost,0.0148,5256
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.01,protein,n_target,5454,5478
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.01,protein,n_entrapment,24,5478
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.01,protein,fdp_lower,0.00438,5478
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.01,protein,fdp_combined,0.01391,5478
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.01,protein,share_targets_lost,0.0309,5478
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.02,protein,n_target,5454,5478
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.02,protein,n_entrapment,24,5478
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.02,protein,fdp_lower,0.00438,5478
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.02,protein,fdp_combined,0.01391,5478
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.02,protein,share_targets_lost,0.0309,5478
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.05,protein,n_target,5454,5478
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.05,protein,n_entrapment,24,5478
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.05,protein,fdp_lower,0.00438,5478
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.05,protein,fdp_combined,0.01391,5478
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4596",MaxQuant foreign MBR off,MaxQuant 2.8.1.0,MBR off; q <= 0.05,protein,share_targets_lost,0.0309,5478
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",MaxQuant foreign MBR off,MaxQuant 2.8.1.0,MBR off; as reported,precursor_run,n_target,186641,186754
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",MaxQuant foreign MBR off,MaxQuant 2.8.1.0,MBR off; as reported,precursor_run,n_entrapment,113,186754
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",MaxQuant foreign MBR off,MaxQuant 2.8.1.0,MBR off; as reported,precursor_run,fdp_lower,0.00061,186754
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",MaxQuant foreign MBR off,MaxQuant 2.8.1.0,MBR off; as reported,precursor_run,fdp_combined,0.00209,186754
+entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",MaxQuant foreign MBR off,MaxQuant 2.8.1.0,MBR off; as reported,precursor_run,share_targets_lost,0.0427,186754
 entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",DIA-NN orbi foreign MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,precursor,n_target,76862,76876
 entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",DIA-NN orbi foreign MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,precursor,n_entrapment,14,76876
 entrapment-fdr-hye,"PXD028735 HYE (6 runs), target + entrapment database, r = 0.4065",DIA-NN orbi foreign MBR on,DIA-NN 2.3.2,MBR on; q <= 0.001,precursor,fdp_lower,0.00018,76876
