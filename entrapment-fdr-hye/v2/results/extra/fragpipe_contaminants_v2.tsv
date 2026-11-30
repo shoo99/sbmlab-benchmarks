@@ -1,0 +1,19 @@
+label	level	n_target	n_entrapment	n_target_no_contam	n_entrapment_no_contam	lower	lower_no_contam
+s1 MBR off	precursor	79924	81	79836	81	0.1012%	0.1014%
+s1 MBR off	peptide	64660	77	64604	77	0.1189%	0.1190%
+s1 MBR off	protein	7790	70	7786	70	0.8906%	0.8910%
+s1 MBR on	precursor	79924	81	79836	81	0.1012%	0.1014%
+s1 MBR on	peptide	64660	77	64604	77	0.1189%	0.1190%
+s1 MBR on	protein	7790	70	7786	70	0.8906%	0.8910%
+s2 MBR off	precursor	80024	76	79937	76	0.0949%	0.0950%
+s2 MBR off	peptide	64756	74	64701	74	0.1141%	0.1142%
+s2 MBR off	protein	7764	67	7761	67	0.8556%	0.8559%
+s2 MBR on	precursor	80024	76	79937	76	0.0949%	0.0950%
+s2 MBR on	peptide	64756	74	64701	74	0.1141%	0.1142%
+s2 MBR on	protein	7764	67	7761	67	0.8556%	0.8559%
+s3 MBR off	precursor	80016	60	79928	60	0.0749%	0.0750%
+s3 MBR off	peptide	64735	59	64679	59	0.0911%	0.0911%
+s3 MBR off	protein	7753	54	7749	54	0.6917%	0.6920%
+s3 MBR on	precursor	80016	60	79928	60	0.0749%	0.0750%
+s3 MBR on	peptide	64735	59	64679	59	0.0911%	0.0911%
+s3 MBR on	protein	7753	54	7749	54	0.6917%	0.6920%
