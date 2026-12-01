@@ -1,0 +1,7 @@
+FragPipe s1 MBR on repeat                            T  7790 E  70  E by peptides 1/2/3+  64  5  1  (91% single)  T single  1092 (14.0%)
+FragPipe s1 MBR off repeat                           T  7790 E  70  E by peptides 1/2/3+  64  5  1  (91% single)  T single  1092 (14.0%)
+MaxQuant s1 MBR off repeat                           T  5385 E  54  E by peptides 1/2/3+  42  9  3  (78% single)  T single   594 (11.0%)
+DIA-NN orbi s1 MBR on repeat                         T  8785 E  34  E by peptides 1/2/3+  32  2  0  (94% single)  T single   765 (8.7%)
+DIA-NN orbi s1 MBR off repeat (first pass)           T  9028 E  25  E by peptides 1/2/3+  22  2  1  (88% single)  T single   657 (7.3%)
+DIA-NN orbi s1 MBR off fresh search                  T  9028 E  25  E by peptides 1/2/3+  22  2  1  (88% single)  T single   657 (7.3%)
+wrote single_peptide_s1_repeat.csv: 6 rows

@@ -33,12 +33,16 @@ def acc(header):
     return parts[1] if len(parts) > 2 else header.split()[0]
 
 
+DIANN_Q = "Global"   # --diann-q lib: Lib.Q.Value / Lib.PG.Q.Value instead of Global.*
+
+
 def peptides_diann(path, q=0.01):
     import pandas as pd
-    d = pd.read_parquet(path, columns=["Stripped.Sequence", "Protein.Ids", "Global.Q.Value", "PEP", "Decoy"]) \
+    qc = f"{DIANN_Q}.Q.Value"
+    d = pd.read_parquet(path, columns=["Stripped.Sequence", "Protein.Ids", qc, "PEP", "Decoy"]) \
         if str(path).endswith(".parquet") else pd.read_csv(path, sep="\t")
     d = d[d["Decoy"].astype(str).isin(["0", "0.0", "False"])]
-    g = d.groupby("Stripped.Sequence").agg(q=("Global.Q.Value", "min"), pep=("PEP", "min"), prot=("Protein.Ids", "first"))
+    g = d.groupby("Stripped.Sequence").agg(q=(qc, "min"), pep=("PEP", "min"), prot=("Protein.Ids", "first"))
     g = g[g.q <= q]
     return {s: (-float(r.pep), split_proteins(r.prot)) for s, r in g.iterrows()}
 
@@ -69,10 +73,11 @@ def peptides_fragpipe(folder):
 
 def proteins_diann(path, q=0.01):
     import pandas as pd
-    d = pd.read_parquet(path, columns=["Protein.Group", "Global.PG.Q.Value", "PG.PEP", "Decoy"]) \
+    qc = f"{DIANN_Q}.PG.Q.Value"
+    d = pd.read_parquet(path, columns=["Protein.Group", qc, "PG.PEP", "Decoy"]) \
         if str(path).endswith(".parquet") else pd.read_csv(path, sep="\t")
     d = d[d["Decoy"].astype(str).isin(["0", "0.0", "False"])]
-    g = d.groupby("Protein.Group").agg(q=("Global.PG.Q.Value", "min"), pep=("PG.PEP", "min"))
+    g = d.groupby("Protein.Group").agg(q=(qc, "min"), pep=("PG.PEP", "min"))
     g = g[g.q <= q]
     return {pg: (-float(r.pep), split_proteins(pg)) for pg, r in g.iterrows()}
 
@@ -180,14 +185,17 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("target"); ap.add_argument("entrapment"); ap.add_argument("manifest")
     ap.add_argument("--out", default=str(Path(__file__).resolve().parent / "paired.csv"))
+    ap.add_argument("--diann-q", choices=["global", "lib"], default="global")
     a = ap.parse_args()
+    global DIANN_Q
+    DIANN_Q = "Lib" if a.diann_q == "lib" else "Global"
     target_seq = {acc(h): s for h, s in read_fasta(a.target)}
     entrap_seq = {acc(h): s for h, s in read_fasta(a.entrapment)}
     base = Path(a.manifest).resolve().parent
     rows = []
     for s in rows_tsv(a.manifest):
         info = json.loads((base / s["entrapment"]).read_text())
-        if info.get("mode") != "shuffle":
+        if not str(info.get("mode", "")).startswith("shuffle"):
             continue
         for level, r, c in (("peptide", info["r_peptides"], paired_counts(READ[s["engine"]](base / s["result"]), target_seq, entrap_seq)),
                             ("protein", info["r_proteins"], paired_counts_protein(READ_PROT[s["engine"]](base / s["result"])))):

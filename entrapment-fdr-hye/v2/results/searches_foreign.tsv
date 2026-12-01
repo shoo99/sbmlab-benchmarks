@@ -1,0 +1,9 @@
+search	engine	version	mbr	result	baseline	entrapment
+FragPipe foreign MBR on	fragpipe	FragPipe 24.0	on	/home/sysoft/entrapment-hye/v2/fp/fp_foreign_mbr_on	/home/sysoft/dda-clean/fp/fp_target_only_mbr_on	/mnt/g/entrapment-hye/v2/db/foreign/entrapment_info.json
+MaxQuant foreign MBR on	maxquant	MaxQuant 2.8.1.0	on	/mnt/g/entrapment-hye/v2/mq/mq_foreign_mbr_on/raw/combined/txt	/mnt/g/dda-clean/mq/mq_target_only_mbr_on/raw/combined/txt	/mnt/g/entrapment-hye/v2/db/foreign/entrapment_info.json
+FragPipe foreign MBR off	fragpipe	FragPipe 24.0	off	/home/sysoft/entrapment-hye/v2/fp/fp_foreign_mbr_off	/home/sysoft/dda-clean/fp/fp_target_only_mbr_off	/mnt/g/entrapment-hye/v2/db/foreign/entrapment_info.json
+MaxQuant foreign MBR off	maxquant	MaxQuant 2.8.1.0	off	/mnt/g/entrapment-hye/v2/mq/mq_foreign_mbr_off/raw/combined/txt	/mnt/g/dda-clean/mq/mq_target_only_mbr_off/raw/combined/txt	/mnt/g/entrapment-hye/v2/db/foreign/entrapment_info.json
+DIA-NN orbi foreign MBR on	diann	DIA-NN 2.3.2	on	/mnt/g/entrapment-hye/v2/orbi/foreign_mbr_on/report.parquet	/mnt/g/entrapment-hye/v2/orbi/target_mbr_on/report.parquet	/mnt/g/entrapment-hye/v2/db/foreign/entrapment_info.json
+DIA-NN orbi foreign MBR off	diann	DIA-NN 2.3.2	off	/mnt/g/entrapment-hye/v2/orbi/foreign_mbr_on/report-first-pass.parquet	/mnt/g/entrapment-hye/v2/orbi/target_mbr_on/report-first-pass.parquet	/mnt/g/entrapment-hye/v2/db/foreign/entrapment_info.json
+DIA-NN swath foreign MBR on	diann	DIA-NN 2.3.2	on	/mnt/g/entrapment-hye/v2/swath/foreign_mbr_on/report.parquet	/mnt/g/entrapment-hye/v2/swath/target_mbr_on/report.parquet	/mnt/g/entrapment-hye/v2/db/foreign/entrapment_info.json
+DIA-NN swath foreign MBR off	diann	DIA-NN 2.3.2	off	/mnt/g/entrapment-hye/v2/swath/foreign_mbr_on/report-first-pass.parquet	/mnt/g/entrapment-hye/v2/swath/target_mbr_on/report-first-pass.parquet	/mnt/g/entrapment-hye/v2/db/foreign/entrapment_info.json

@@ -1,0 +1,108 @@
+search                                        level     q         targets  entrap      r fdp_lower  fdp_comb   lost
+FragPipe s3 MBR on                            precursor reported    80016      60      1    0.0008    0.0015  0.023
+FragPipe s3 MBR on                            peptide   reported    64735      59      1    0.0009    0.0018  0.024
+FragPipe s3 MBR on                            protein   reported     7753      54      1    0.0069    0.0138  0.023
+FragPipe s3 MBR on                            precursor_run reported   399787     275      1    0.0007    0.0014  0.015
+FragPipe s3 MBR on                            precursor_run_mbr reported    80161      62      1    0.0008    0.0015 -0.018
+MaxQuant s3 MBR on                            precursor reported    47546      61      1    0.0013    0.0026  0.069
+MaxQuant s3 MBR on                            peptide   reported    39137      60      1    0.0015    0.0031  0.073
+MaxQuant s3 MBR on                            protein   0.001        4832       4      1    0.0008    0.0016 -0.013
+MaxQuant s3 MBR on                            protein   0.005        5204      18      1    0.0034    0.0069  0.022
+MaxQuant s3 MBR on                            protein   0.01         5411      40      1    0.0073    0.0147  0.039
+MaxQuant s3 MBR on                            protein   0.02         5411      40      1    0.0073    0.0147  0.039
+MaxQuant s3 MBR on                            protein   0.05         5411      40      1    0.0073    0.0147  0.039
+MaxQuant s3 MBR on                            precursor_run reported   234307     232      1    0.0010    0.0020  0.061
+MaxQuant s3 MBR on                            precursor_run_mbr reported    53907      85      1    0.0016    0.0032  0.012
+FragPipe s3 MBR off                           precursor reported    80016      60      1    0.0008    0.0015  0.023
+FragPipe s3 MBR off                           peptide   reported    64735      59      1    0.0009    0.0018  0.024
+FragPipe s3 MBR off                           protein   reported     7753      54      1    0.0069    0.0138  0.023
+FragPipe s3 MBR off                           precursor_run reported   319626     213      1    0.0007    0.0013  0.022
+MaxQuant s3 MBR off                           precursor reported    47545      61      1    0.0013    0.0026  0.069
+MaxQuant s3 MBR off                           peptide   reported    39137      60      1    0.0015    0.0031  0.073
+MaxQuant s3 MBR off                           protein   0.001        4832       4      1    0.0008    0.0016 -0.013
+MaxQuant s3 MBR off                           protein   0.005        5204      18      1    0.0034    0.0069  0.022
+MaxQuant s3 MBR off                           protein   0.01         5411      40      1    0.0073    0.0147  0.039
+MaxQuant s3 MBR off                           protein   0.02         5411      40      1    0.0073    0.0147  0.039
+MaxQuant s3 MBR off                           protein   0.05         5411      40      1    0.0073    0.0147  0.039
+MaxQuant s3 MBR off                           precursor_run reported   180400     147      1    0.0008    0.0016  0.075
+DIA-NN orbi s3 MBR on                         precursor 0.001       74757      12      1    0.0002    0.0003  0.037
+DIA-NN orbi s3 MBR on                         precursor 0.005       93064      52      1    0.0006    0.0011  0.006
+DIA-NN orbi s3 MBR on                         precursor 0.01        97198     106      1    0.0011    0.0022  0.016
+DIA-NN orbi s3 MBR on                         precursor 0.02        98958     124      1    0.0013    0.0025  0.019
+DIA-NN orbi s3 MBR on                         precursor 0.05       100218     149      1    0.0015    0.0030  0.020
+DIA-NN orbi s3 MBR on                         peptide   0.001       64036      12      1    0.0002    0.0004  0.032
+DIA-NN orbi s3 MBR on                         peptide   0.005       77694      52      1    0.0007    0.0013  0.006
+DIA-NN orbi s3 MBR on                         peptide   0.01        80795     106      1    0.0013    0.0026  0.017
+DIA-NN orbi s3 MBR on                         peptide   0.02        82205     124      1    0.0015    0.0030  0.020
+DIA-NN orbi s3 MBR on                         peptide   0.05        83225     148      1    0.0018    0.0036  0.022
+DIA-NN orbi s3 MBR on                         protein   0.001        7972       3      1    0.0004    0.0008  0.032
+DIA-NN orbi s3 MBR on                         protein   0.005        8516      10      1    0.0012    0.0024  0.031
+DIA-NN orbi s3 MBR on                         protein   0.01         8744      23      1    0.0026    0.0053  0.026
+DIA-NN orbi s3 MBR on                         protein   0.02         9039      48      1    0.0053    0.0106  0.027
+DIA-NN orbi s3 MBR on                         protein   0.05         9426     134      1    0.0140    0.0280  0.041
+DIA-NN orbi s3 MBR on                         precursor_run 0.001      363281      45      1    0.0001    0.0003 -0.015
+DIA-NN orbi s3 MBR on                         precursor_run 0.005      454509     274      1    0.0006    0.0012  0.001
+DIA-NN orbi s3 MBR on                         precursor_run 0.01       485178     465      1    0.0010    0.0019  0.001
+DIA-NN orbi s3 MBR on                         precursor_run 0.02       485178     465      1    0.0010    0.0019  0.001
+DIA-NN orbi s3 MBR on                         precursor_run 0.05       485178     465      1    0.0010    0.0019  0.001
+DIA-NN orbi s3 MBR off                        precursor 0.001       80047      19      1    0.0002    0.0005  0.001
+DIA-NN orbi s3 MBR off                        precursor 0.005       94700      95      1    0.0010    0.0020  0.018
+DIA-NN orbi s3 MBR off                        precursor 0.01       100700     181      1    0.0018    0.0036  0.021
+DIA-NN orbi s3 MBR off                        precursor 0.02       106360     353      1    0.0033    0.0066  0.026
+DIA-NN orbi s3 MBR off                        precursor 0.05       110035     511      1    0.0046    0.0092  0.035
+DIA-NN orbi s3 MBR off                        peptide   0.001       68064      19      1    0.0003    0.0006  0.004
+DIA-NN orbi s3 MBR off                        peptide   0.005       79087      95      1    0.0012    0.0024  0.017
+DIA-NN orbi s3 MBR off                        peptide   0.01        83650     180      1    0.0022    0.0043  0.022
+DIA-NN orbi s3 MBR off                        peptide   0.02        88031     352      1    0.0040    0.0080  0.027
+DIA-NN orbi s3 MBR off                        peptide   0.05        90181     510      1    0.0056    0.0112  0.037
+DIA-NN orbi s3 MBR off                        protein   0.001        8379       2      1    0.0002    0.0005  0.020
+DIA-NN orbi s3 MBR off                        protein   0.005        8842      12      1    0.0014    0.0027  0.022
+DIA-NN orbi s3 MBR off                        protein   0.01         9033      20      1    0.0022    0.0044  0.026
+DIA-NN orbi s3 MBR off                        protein   0.02         9241      44      1    0.0047    0.0095  0.028
+DIA-NN orbi s3 MBR off                        protein   0.05         9588     118      1    0.0122    0.0243  0.039
+DIA-NN orbi s3 MBR off                        precursor_run 0.001      361005      63      1    0.0002    0.0003 -0.006
+DIA-NN orbi s3 MBR off                        precursor_run 0.005      422026     345      1    0.0008    0.0016  0.012
+DIA-NN orbi s3 MBR off                        precursor_run 0.01       443963     703      1    0.0016    0.0032  0.024
+DIA-NN orbi s3 MBR off                        precursor_run 0.02       443963     703      1    0.0016    0.0032  0.024
+DIA-NN orbi s3 MBR off                        precursor_run 0.05       443963     703      1    0.0016    0.0032  0.024
+DIA-NN swath s3 MBR on                        precursor 0.001       67065       8      1    0.0001    0.0002  0.062
+DIA-NN swath s3 MBR on                        precursor 0.005       99062      67      1    0.0007    0.0014  0.017
+DIA-NN swath s3 MBR on                        precursor 0.01       104573     122      1    0.0012    0.0023  0.025
+DIA-NN swath s3 MBR on                        precursor 0.02       106548     159      1    0.0015    0.0030  0.031
+DIA-NN swath s3 MBR on                        precursor 0.05       107212     185      1    0.0017    0.0034  0.034
+DIA-NN swath s3 MBR on                        peptide   0.001       64256       8      1    0.0001    0.0003  0.029
+DIA-NN swath s3 MBR on                        peptide   0.005       85186      67      1    0.0008    0.0016  0.022
+DIA-NN swath s3 MBR on                        peptide   0.01        88508     122      1    0.0014    0.0027  0.035
+DIA-NN swath s3 MBR on                        peptide   0.02        90115     159      1    0.0018    0.0035  0.039
+DIA-NN swath s3 MBR on                        peptide   0.05        90610     185      1    0.0020    0.0041  0.042
+DIA-NN swath s3 MBR on                        protein   0.001        7561       0      1    0.0000    0.0000  0.051
+DIA-NN swath s3 MBR on                        protein   0.005        8085       7      1    0.0009    0.0017  0.046
+DIA-NN swath s3 MBR on                        protein   0.01         8415      27      1    0.0032    0.0064  0.039
+DIA-NN swath s3 MBR on                        protein   0.02         8824      68      1    0.0076    0.0153  0.028
+DIA-NN swath s3 MBR on                        protein   0.05         9227     151      1    0.0161    0.0322  0.040
+DIA-NN swath s3 MBR on                        precursor_run 0.001      409000      26      1    0.0001    0.0001 -0.022
+DIA-NN swath s3 MBR on                        precursor_run 0.005      561628     329      1    0.0006    0.0012 -0.008
+DIA-NN swath s3 MBR on                        precursor_run 0.01       597397     612      1    0.0010    0.0021  0.006
+DIA-NN swath s3 MBR on                        precursor_run 0.02       597397     612      1    0.0010    0.0021  0.006
+DIA-NN swath s3 MBR on                        precursor_run 0.05       597397     612      1    0.0010    0.0021  0.006
+DIA-NN swath s3 MBR off                       precursor 0.001       81645      22      1    0.0003    0.0005 -0.002
+DIA-NN swath s3 MBR off                       precursor 0.005      100739     105      1    0.0010    0.0021  0.021
+DIA-NN swath s3 MBR off                       precursor 0.01       107553     228      1    0.0021    0.0042  0.034
+DIA-NN swath s3 MBR off                       precursor 0.02       113452     474      1    0.0042    0.0083  0.045
+DIA-NN swath s3 MBR off                       precursor 0.05       118354     797      1    0.0067    0.0134  0.056
+DIA-NN swath s3 MBR off                       peptide   0.001       72188      22      1    0.0003    0.0006  0.005
+DIA-NN swath s3 MBR off                       peptide   0.005       85897     105      1    0.0012    0.0024  0.029
+DIA-NN swath s3 MBR off                       peptide   0.01        90930     228      1    0.0025    0.0050  0.042
+DIA-NN swath s3 MBR off                       peptide   0.02        95307     474      1    0.0050    0.0099  0.054
+DIA-NN swath s3 MBR off                       peptide   0.05        98340     797      1    0.0080    0.0161  0.066
+DIA-NN swath s3 MBR off                       protein   0.001        8189       5      1    0.0006    0.0012  0.030
+DIA-NN swath s3 MBR off                       protein   0.005        8590      16      1    0.0019    0.0037  0.025
+DIA-NN swath s3 MBR off                       protein   0.01         8758      24      1    0.0027    0.0055  0.033
+DIA-NN swath s3 MBR off                       protein   0.02         9087      54      1    0.0059    0.0118  0.030
+DIA-NN swath s3 MBR off                       protein   0.05         9481     169      1    0.0175    0.0350  0.031
+DIA-NN swath s3 MBR off                       precursor_run 0.001      417454      67      1    0.0002    0.0003 -0.027
+DIA-NN swath s3 MBR off                       precursor_run 0.005      487642     489      1    0.0010    0.0020  0.022
+DIA-NN swath s3 MBR off                       precursor_run 0.01       509645    1010      1    0.0020    0.0040  0.040
+DIA-NN swath s3 MBR off                       precursor_run 0.02       509645    1010      1    0.0020    0.0040  0.040
+DIA-NN swath s3 MBR off                       precursor_run 0.05       509645    1010      1    0.0020    0.0040  0.040
+wrote scores.csv (530 rows)

@@ -1,0 +1,7 @@
+label	engine	n_target	n_target_met_removed	n_entrapment	n_entrapment_met_removed
+s1 MBR off	maxquant	38574	643	92	2
+s1 MBR off	fragpipe	64660	943	77	0
+s2 MBR off	maxquant	38783	633	71	0
+s2 MBR off	fragpipe	64756	939	74	0
+s3 MBR off	maxquant	39137	644	60	1
+s3 MBR off	fragpipe	64735	939	59	0

@@ -1,0 +1,9 @@
+FragPipe foreign MBR on                              T  7861 E  52  E by peptides 1/2/3+  47  5  0  (90% single)  T single  1099 (14.0%)
+MaxQuant foreign MBR on                              T  5454 E  24  E by peptides 1/2/3+  19  5  0  (79% single)  T single   573 (10.5%)
+FragPipe foreign MBR off                             T  7861 E  52  E by peptides 1/2/3+  47  5  0  (90% single)  T single  1099 (14.0%)
+MaxQuant foreign MBR off                             T  5454 E  24  E by peptides 1/2/3+  19  5  0  (79% single)  T single   573 (10.5%)
+DIA-NN orbi foreign MBR on                           T  8870 E  30  E by peptides 1/2/3+  29  1  0  (97% single)  T single   737 (8.3%)
+DIA-NN orbi foreign MBR off                          T  9111 E  26  E by peptides 1/2/3+  19  7  0  (73% single)  T single   651 (7.1%)
+DIA-NN swath foreign MBR on                          T  7985 E  16  E by peptides 1/2/3+  13  3  0  (81% single)  T single   368 (4.6%)
+DIA-NN swath foreign MBR off                         T  8532 E  40  E by peptides 1/2/3+  22 16  2  (55% single)  T single   429 (5.0%)
+wrote single_peptide_foreign.csv: 8 rows

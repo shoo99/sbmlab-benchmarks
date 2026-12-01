@@ -1,0 +1,107 @@
+search,engine,version,mbr,level,threshold,n_target,n_entrapment,n_baseline_target,r
+FragPipe foreign MBR on,fragpipe,FragPipe 24.0,on,precursor,reported,80897,60,81863,0.4065
+FragPipe foreign MBR on,fragpipe,FragPipe 24.0,on,peptide,reported,65494,57,66309,0.4065
+FragPipe foreign MBR on,fragpipe,FragPipe 24.0,on,protein,reported,7861,52,7937,0.4596
+FragPipe foreign MBR on,fragpipe,FragPipe 24.0,on,precursor_run,reported,401401,232,405673,0.4065
+FragPipe foreign MBR on,fragpipe,FragPipe 24.0,on,precursor_run_mbr,reported,78139,88,78731,0.4065
+MaxQuant foreign MBR on,maxquant,MaxQuant 2.8.1.0,on,precursor,reported,48882,39,51041,0.4065
+MaxQuant foreign MBR on,maxquant,MaxQuant 2.8.1.0,on,peptide,reported,40399,35,42240,0.4065
+MaxQuant foreign MBR on,maxquant,MaxQuant 2.8.1.0,on,protein,0.001,4764,3,4771,0.4596
+MaxQuant foreign MBR on,maxquant,MaxQuant 2.8.1.0,on,protein,0.005,5245,11,5324,0.4596
+MaxQuant foreign MBR on,maxquant,MaxQuant 2.8.1.0,on,protein,0.01,5454,24,5628,0.4596
+MaxQuant foreign MBR on,maxquant,MaxQuant 2.8.1.0,on,protein,0.02,5454,24,5628,0.4596
+MaxQuant foreign MBR on,maxquant,MaxQuant 2.8.1.0,on,protein,0.05,5454,24,5628,0.4596
+MaxQuant foreign MBR on,maxquant,MaxQuant 2.8.1.0,on,precursor_run,reported,240498,157,249508,0.4065
+MaxQuant foreign MBR on,maxquant,MaxQuant 2.8.1.0,on,precursor_run_mbr,reported,53857,44,54551,0.4065
+FragPipe foreign MBR off,fragpipe,FragPipe 24.0,off,precursor,reported,80897,60,81863,0.4065
+FragPipe foreign MBR off,fragpipe,FragPipe 24.0,off,peptide,reported,65494,57,66309,0.4065
+FragPipe foreign MBR off,fragpipe,FragPipe 24.0,off,protein,reported,7861,52,7937,0.4596
+FragPipe foreign MBR off,fragpipe,FragPipe 24.0,off,precursor_run,reported,323262,144,326942,0.4065
+MaxQuant foreign MBR off,maxquant,MaxQuant 2.8.1.0,off,precursor,reported,48882,39,51041,0.4065
+MaxQuant foreign MBR off,maxquant,MaxQuant 2.8.1.0,off,peptide,reported,40399,35,42240,0.4065
+MaxQuant foreign MBR off,maxquant,MaxQuant 2.8.1.0,off,protein,0.001,4764,3,4771,0.4596
+MaxQuant foreign MBR off,maxquant,MaxQuant 2.8.1.0,off,protein,0.005,5245,11,5324,0.4596
+MaxQuant foreign MBR off,maxquant,MaxQuant 2.8.1.0,off,protein,0.01,5454,24,5628,0.4596
+MaxQuant foreign MBR off,maxquant,MaxQuant 2.8.1.0,off,protein,0.02,5454,24,5628,0.4596
+MaxQuant foreign MBR off,maxquant,MaxQuant 2.8.1.0,off,protein,0.05,5454,24,5628,0.4596
+MaxQuant foreign MBR off,maxquant,MaxQuant 2.8.1.0,off,precursor_run,reported,186641,113,194957,0.4065
+DIA-NN orbi foreign MBR on,diann,DIA-NN 2.3.2,on,precursor,0.001,81109,20,80126,0.4065
+DIA-NN orbi foreign MBR on,diann,DIA-NN 2.3.2,on,precursor,0.005,96676,80,96311,0.4065
+DIA-NN orbi foreign MBR on,diann,DIA-NN 2.3.2,on,precursor,0.01,101839,129,102336,0.4065
+DIA-NN orbi foreign MBR on,diann,DIA-NN 2.3.2,on,precursor,0.02,101839,129,102336,0.4065
+DIA-NN orbi foreign MBR on,diann,DIA-NN 2.3.2,on,precursor,0.05,101839,129,102336,0.4065
+DIA-NN orbi foreign MBR on,diann,DIA-NN 2.3.2,on,peptide,0.001,68840,20,68306,0.4065
+DIA-NN orbi foreign MBR on,diann,DIA-NN 2.3.2,on,peptide,0.005,80628,80,80383,0.4065
+DIA-NN orbi foreign MBR on,diann,DIA-NN 2.3.2,on,peptide,0.01,84610,129,85074,0.4065
+DIA-NN orbi foreign MBR on,diann,DIA-NN 2.3.2,on,peptide,0.02,84610,129,85074,0.4065
+DIA-NN orbi foreign MBR on,diann,DIA-NN 2.3.2,on,peptide,0.05,84610,129,85074,0.4065
+DIA-NN orbi foreign MBR on,diann,DIA-NN 2.3.2,on,protein,0.001,8402,3,8540,0.4596
+DIA-NN orbi foreign MBR on,diann,DIA-NN 2.3.2,on,protein,0.005,8807,12,8998,0.4596
+DIA-NN orbi foreign MBR on,diann,DIA-NN 2.3.2,on,protein,0.01,9030,22,9197,0.4596
+DIA-NN orbi foreign MBR on,diann,DIA-NN 2.3.2,on,protein,0.02,9202,41,9392,0.4596
+DIA-NN orbi foreign MBR on,diann,DIA-NN 2.3.2,on,protein,0.05,9468,93,9704,0.4596
+DIA-NN orbi foreign MBR on,diann,DIA-NN 2.3.2,on,precursor_run,0.001,372861,64,357953,0.4065
+DIA-NN orbi foreign MBR on,diann,DIA-NN 2.3.2,on,precursor_run,0.005,460049,246,454804,0.4065
+DIA-NN orbi foreign MBR on,diann,DIA-NN 2.3.2,on,precursor_run,0.01,492539,422,485502,0.4065
+DIA-NN orbi foreign MBR on,diann,DIA-NN 2.3.2,on,precursor_run,0.02,492539,422,485502,0.4065
+DIA-NN orbi foreign MBR on,diann,DIA-NN 2.3.2,on,precursor_run,0.05,492539,422,485502,0.4065
+DIA-NN orbi foreign MBR off,diann,DIA-NN 2.3.2,off,precursor,0.001,113131,430,115287,0.4065
+DIA-NN orbi foreign MBR off,diann,DIA-NN 2.3.2,off,precursor,0.005,113131,430,115287,0.4065
+DIA-NN orbi foreign MBR off,diann,DIA-NN 2.3.2,off,precursor,0.01,113131,430,115287,0.4065
+DIA-NN orbi foreign MBR off,diann,DIA-NN 2.3.2,off,precursor,0.02,113131,430,115287,0.4065
+DIA-NN orbi foreign MBR off,diann,DIA-NN 2.3.2,off,precursor,0.05,113131,430,115287,0.4065
+DIA-NN orbi foreign MBR off,diann,DIA-NN 2.3.2,off,peptide,0.001,91754,427,93723,0.4065
+DIA-NN orbi foreign MBR off,diann,DIA-NN 2.3.2,off,peptide,0.005,91754,427,93723,0.4065
+DIA-NN orbi foreign MBR off,diann,DIA-NN 2.3.2,off,peptide,0.01,91754,427,93723,0.4065
+DIA-NN orbi foreign MBR off,diann,DIA-NN 2.3.2,off,peptide,0.02,91754,427,93723,0.4065
+DIA-NN orbi foreign MBR off,diann,DIA-NN 2.3.2,off,peptide,0.05,91754,427,93723,0.4065
+DIA-NN orbi foreign MBR off,diann,DIA-NN 2.3.2,off,protein,0.001,10607,399,11109,0.4596
+DIA-NN orbi foreign MBR off,diann,DIA-NN 2.3.2,off,protein,0.005,10607,399,11109,0.4596
+DIA-NN orbi foreign MBR off,diann,DIA-NN 2.3.2,off,protein,0.01,10607,399,11109,0.4596
+DIA-NN orbi foreign MBR off,diann,DIA-NN 2.3.2,off,protein,0.02,10607,399,11109,0.4596
+DIA-NN orbi foreign MBR off,diann,DIA-NN 2.3.2,off,protein,0.05,10607,399,11109,0.4596
+DIA-NN orbi foreign MBR off,diann,DIA-NN 2.3.2,off,precursor_run,0.001,365708,77,358886,0.4065
+DIA-NN orbi foreign MBR off,diann,DIA-NN 2.3.2,off,precursor_run,0.005,427426,334,427238,0.4065
+DIA-NN orbi foreign MBR off,diann,DIA-NN 2.3.2,off,precursor_run,0.01,451117,632,454798,0.4065
+DIA-NN orbi foreign MBR off,diann,DIA-NN 2.3.2,off,precursor_run,0.02,451117,632,454798,0.4065
+DIA-NN orbi foreign MBR off,diann,DIA-NN 2.3.2,off,precursor_run,0.05,451117,632,454798,0.4065
+DIA-NN swath foreign MBR on,diann,DIA-NN 2.3.2,on,precursor,0.001,70710,13,81479,0.4065
+DIA-NN swath foreign MBR on,diann,DIA-NN 2.3.2,on,precursor,0.005,94069,85,102836,0.4065
+DIA-NN swath foreign MBR on,diann,DIA-NN 2.3.2,on,precursor,0.01,101942,148,110934,0.4065
+DIA-NN swath foreign MBR on,diann,DIA-NN 2.3.2,on,precursor,0.02,101942,148,110934,0.4065
+DIA-NN swath foreign MBR on,diann,DIA-NN 2.3.2,on,precursor,0.05,101942,148,110934,0.4065
+DIA-NN swath foreign MBR on,diann,DIA-NN 2.3.2,on,peptide,0.001,64542,12,72490,0.4065
+DIA-NN swath foreign MBR on,diann,DIA-NN 2.3.2,on,peptide,0.005,81751,84,88437,0.4065
+DIA-NN swath foreign MBR on,diann,DIA-NN 2.3.2,on,peptide,0.01,87613,147,94586,0.4065
+DIA-NN swath foreign MBR on,diann,DIA-NN 2.3.2,on,peptide,0.02,87613,147,94586,0.4065
+DIA-NN swath foreign MBR on,diann,DIA-NN 2.3.2,on,peptide,0.05,87613,147,94586,0.4065
+DIA-NN swath foreign MBR on,diann,DIA-NN 2.3.2,on,protein,0.001,7880,5,8429,0.4596
+DIA-NN swath foreign MBR on,diann,DIA-NN 2.3.2,on,protein,0.005,8215,19,8759,0.4596
+DIA-NN swath foreign MBR on,diann,DIA-NN 2.3.2,on,protein,0.01,8388,30,8964,0.4596
+DIA-NN swath foreign MBR on,diann,DIA-NN 2.3.2,on,protein,0.02,8554,43,9222,0.4596
+DIA-NN swath foreign MBR on,diann,DIA-NN 2.3.2,on,protein,0.05,8803,99,9496,0.4596
+DIA-NN swath foreign MBR on,diann,DIA-NN 2.3.2,on,precursor_run,0.001,352230,40,400098,0.4065
+DIA-NN swath foreign MBR on,diann,DIA-NN 2.3.2,on,precursor_run,0.005,505425,244,557179,0.4065
+DIA-NN swath foreign MBR on,diann,DIA-NN 2.3.2,on,precursor_run,0.01,549005,472,601238,0.4065
+DIA-NN swath foreign MBR on,diann,DIA-NN 2.3.2,on,precursor_run,0.02,549005,472,601238,0.4065
+DIA-NN swath foreign MBR on,diann,DIA-NN 2.3.2,on,precursor_run,0.05,549005,472,601238,0.4065
+DIA-NN swath foreign MBR off,diann,DIA-NN 2.3.2,off,precursor,0.001,117692,597,127209,0.4065
+DIA-NN swath foreign MBR off,diann,DIA-NN 2.3.2,off,precursor,0.005,117692,597,127209,0.4065
+DIA-NN swath foreign MBR off,diann,DIA-NN 2.3.2,off,precursor,0.01,117692,597,127209,0.4065
+DIA-NN swath foreign MBR off,diann,DIA-NN 2.3.2,off,precursor,0.02,117692,597,127209,0.4065
+DIA-NN swath foreign MBR off,diann,DIA-NN 2.3.2,off,precursor,0.05,117692,597,127209,0.4065
+DIA-NN swath foreign MBR off,diann,DIA-NN 2.3.2,off,peptide,0.001,97960,594,105472,0.4065
+DIA-NN swath foreign MBR off,diann,DIA-NN 2.3.2,off,peptide,0.005,97960,594,105472,0.4065
+DIA-NN swath foreign MBR off,diann,DIA-NN 2.3.2,off,peptide,0.01,97960,594,105472,0.4065
+DIA-NN swath foreign MBR off,diann,DIA-NN 2.3.2,off,peptide,0.02,97960,594,105472,0.4065
+DIA-NN swath foreign MBR off,diann,DIA-NN 2.3.2,off,peptide,0.05,97960,594,105472,0.4065
+DIA-NN swath foreign MBR off,diann,DIA-NN 2.3.2,off,protein,0.001,10356,554,11510,0.4596
+DIA-NN swath foreign MBR off,diann,DIA-NN 2.3.2,off,protein,0.005,10356,554,11510,0.4596
+DIA-NN swath foreign MBR off,diann,DIA-NN 2.3.2,off,protein,0.01,10356,554,11510,0.4596
+DIA-NN swath foreign MBR off,diann,DIA-NN 2.3.2,off,protein,0.02,10356,554,11510,0.4596
+DIA-NN swath foreign MBR off,diann,DIA-NN 2.3.2,off,protein,0.05,10356,554,11510,0.4596
+DIA-NN swath foreign MBR off,diann,DIA-NN 2.3.2,off,precursor_run,0.001,360638,75,406331,0.4065
+DIA-NN swath foreign MBR off,diann,DIA-NN 2.3.2,off,precursor_run,0.005,447900,374,498469,0.4065
+DIA-NN swath foreign MBR off,diann,DIA-NN 2.3.2,off,precursor_run,0.01,479476,772,530696,0.4065
+DIA-NN swath foreign MBR off,diann,DIA-NN 2.3.2,off,precursor_run,0.02,479476,772,530696,0.4065
+DIA-NN swath foreign MBR off,diann,DIA-NN 2.3.2,off,precursor_run,0.05,479476,772,530696,0.4065

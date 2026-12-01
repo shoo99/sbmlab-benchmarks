@@ -1,0 +1,10 @@
+set	side	proteins_with_peptide	indistinguishable_sets	components
+s1	target	31602	31263	24351
+s1	entrapment	31602	31263	24350
+s1	r (E/T)	1.0000	1.0000	1.0000
+s2	target	31602	31263	24351
+s2	entrapment	31602	31263	24350
+s2	r (E/T)	1.0000	1.0000	1.0000
+s3	target	31602	31263	24351
+s3	entrapment	31602	31263	24350
+s3	r (E/T)	1.0000	1.0000	1.0000

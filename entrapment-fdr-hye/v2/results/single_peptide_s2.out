@@ -1,0 +1,9 @@
+FragPipe s2 MBR on                                   T  7764 E  67  E by peptides 1/2/3+  62  4  1  (93% single)  T single  1060 (13.7%)
+MaxQuant s2 MBR on                                   T  5349 E  45  E by peptides 1/2/3+  30 14  1  (67% single)  T single   542 (10.1%)
+FragPipe s2 MBR off                                  T  7764 E  67  E by peptides 1/2/3+  62  4  1  (93% single)  T single  1060 (13.7%)
+MaxQuant s2 MBR off                                  T  5349 E  45  E by peptides 1/2/3+  30 14  1  (67% single)  T single   542 (10.1%)
+DIA-NN orbi s2 MBR on                                T  8779 E  35  E by peptides 1/2/3+  34  1  0  (97% single)  T single   819 (9.3%)
+DIA-NN orbi s2 MBR off                               T  8944 E  22  E by peptides 1/2/3+  16  6  0  (73% single)  T single   662 (7.4%)
+DIA-NN swath s2 MBR on                               T  8252 E  16  E by peptides 1/2/3+  15  1  0  (94% single)  T single   398 (4.8%)
+DIA-NN swath s2 MBR off                              T  8715 E  13  E by peptides 1/2/3+   6  7  0  (46% single)  T single   434 (5.0%)
+wrote single_peptide_s2.csv: 8 rows

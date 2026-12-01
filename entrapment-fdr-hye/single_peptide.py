@@ -28,6 +28,17 @@ Output columns (one row per search):
                                          "at least two peptides" would remove
   n_0pep                                 groups with no peptide passing the filters above (0 expected)
   n_no_global_pep                        DIA-NN only: groups at 1% with no precursor at Global.Q.Value <= 0.01
+  entrapment_1pep_razor, target_1pep_razor, share_*_razor
+                                         the same with razor + unique peptides only (shared peptides counted once,
+                                         for the group they are assigned to): maxquant "Razor + unique peptides";
+                                         fragpipe distinct peptide.tsv sequences whose "Protein" (razor protein) is
+                                         the group's protein; diann proteotypic peptides of the group
+  two_pep_target, two_pep_entrapment     groups with at least two peptides (all peptides, as above)
+  stricter_target, stricter_entrapment   the engine's own protein ranking cut so that it keeps as many target groups
+                                         as the two-peptide rule (maxquant Q-value then Score; fragpipe 1 - Protein
+                                         Probability, best over experiments; diann Global.PG.Q.Value then PG.PEP).
+                                         Groups tied with the last one taken are included, so stricter_target can
+                                         exceed two_pep_target where many groups share one value.
 Usage: python3 single_peptide.py <searches.tsv> [<searches.tsv> ...] [--out single_peptide.csv]
        (manifests as for extract.py; the search outputs are not in the repository). DIA-NN .parquet needs pandas.
 """
@@ -51,16 +62,27 @@ def groups_maxquant(folder):
             continue
         if r.get("Q-value") not in (None, "") and float(r["Q-value"]) > Q:
             continue
-        out[r["Protein IDs"]] = (split_proteins(r["Protein IDs"]), int(r["Peptides"]))
+        nr = r.get("Razor + unique peptides")
+        q = r.get("Q-value")
+        rank = (float(q) if q not in (None, "") else 0.0, -float(r["Score"]) if r.get("Score") not in (None, "") else 0.0)
+        out[r["Protein IDs"]] = (split_proteins(r["Protein IDs"]), int(r["Peptides"]), int(nr) if nr not in (None, "") else None, rank)
     return out, ""
 
 
 def groups_fragpipe(folder):
     folder = Path(folder)
-    prots = {}
+    prots, rank = {}, {}
     for f in sorted(folder.rglob("protein.tsv")):
         for r in rows_tsv(f):
             prots.setdefault(r["Protein"], [r["Protein"]] + split_proteins(r.get("Indistinguishable Proteins", "")))
+            pp = r.get("Protein Probability")
+            if pp not in (None, ""):
+                rank[r["Protein"]] = min(rank.get(r["Protein"], (1.0,)), (1.0 - float(pp),))
+    # razor + unique: distinct peptide sequences whose razor protein ("Protein" of peptide.tsv) is the group's protein
+    razor = {}
+    for f in sorted(folder.rglob("peptide.tsv")):
+        for r in rows_tsv(f):
+            razor.setdefault(r["Protein"], set()).add(r["Peptide"])
     combined = folder / "combined_protein.tsv"
     if combined.exists():
         npep = {r["Protein"]: int(r["Combined Total Peptides"]) for r in rows_tsv(combined)}
@@ -74,13 +96,14 @@ def groups_fragpipe(folder):
     missing = [k for k in prots if k not in npep]
     if missing:
         sys.exit(f"{folder}: {len(missing)} protein groups without a peptide count, e.g. {missing[0]}")
-    return {k: (v, npep[k]) for k, v in prots.items()}, ""
+    return {k: (v, npep[k], len(razor[k]) if razor else None, rank.get(k, (0.0,))) for k, v in prots.items()}, ""
 
 
 def groups_diann(path):
     import pandas as pd
     path = Path(path)
-    cols = ["Protein.Group", "Stripped.Sequence", "Q.Value", "Global.Q.Value", "PG.Q.Value", "Global.PG.Q.Value", "Decoy"]
+    cols = ["Protein.Group", "Stripped.Sequence", "Q.Value", "Global.Q.Value", "PG.Q.Value", "Global.PG.Q.Value", "PG.PEP",
+            "Proteotypic", "Decoy"]
     d = pd.read_parquet(path) if path.suffix == ".parquet" else pd.read_csv(path, sep="\t")
     d = d[[c for c in cols if c in d.columns]]
     if "Decoy" in d.columns:
@@ -94,25 +117,63 @@ def groups_diann(path):
         no_global = sum(g not in with_global for g in groups)
     else:
         no_global = ""
-    return {g: (split_proteins(g), int(npep.get(g, 0))) for g in groups}, no_global
+    # DIA-NN assigns every precursor to one group, so its count is already razor-like; razor + unique here = the
+    # proteotypic peptides of the group (unique to it in the database), when the report has that column
+    if "Proteotypic" in d.columns:
+        nuniq = d[(d["Q.Value"] <= Q) & (d["Proteotypic"].astype(str).isin(["1", "1.0", "True"]))] \
+            .groupby("Protein.Group")["Stripped.Sequence"].nunique()
+    else:
+        nuniq = None
+    pep = d["PG.PEP"].groupby(d["Protein.Group"]).min() if "PG.PEP" in d.columns else None
+    return {g: (split_proteins(g), int(npep.get(g, 0)), int(nuniq.get(g, 0)) if nuniq is not None else None,
+                (float(pgq[g]), float(pep[g]) if pep is not None else 0.0)) for g in groups}, no_global
 
 
 READ = {"diann": groups_diann, "maxquant": groups_maxquant, "fragpipe": groups_fragpipe}
 COLUMNS = ["search", "engine", "version", "mbr", "entrapment", "n_target_groups", "n_entrapment_groups",
            "entrapment_1pep", "entrapment_2pep", "entrapment_3pep_plus", "share_entrapment_1pep", "target_1pep",
-           "share_target_1pep", "n_0pep", "n_no_global_pep"]
+           "share_target_1pep", "n_0pep", "n_no_global_pep",
+           "entrapment_1pep_razor", "target_1pep_razor", "share_entrapment_1pep_razor", "share_target_1pep_razor",
+           "two_pep_target", "two_pep_entrapment", "stricter_target", "stricter_entrapment"]
 
 
 def summarise(groups, no_global=""):
     t = {1: 0, 2: 0, 3: 0, 0: 0}
     e = {1: 0, 2: 0, 3: 0, 0: 0}
-    for prots, n in groups.values():
+    tr = er = 0                     # one razor + unique peptide
+    ranked = []
+    for prots, n, nr, rank in groups.values():
         c = protein_class(prots)
         if c not in ("target", "entrapment"):
             continue
         (t if c == "target" else e)[min(n, 3)] += 1
+        if nr is not None and nr <= 1:
+            tr += c == "target"
+            er += c == "entrapment"
+        ranked.append((rank, c, n))
     nt, ne = sum(t.values()), sum(e.values())
-    return {"n_target_groups": nt, "n_entrapment_groups": ne, "entrapment_1pep": e[1], "entrapment_2pep": e[2],
+    has_razor = any(nr is not None for _, _, nr, _ in groups.values())
+    # a two-peptide rule (all peptides, as the columns above) against a stricter cut on the engine's own protein
+    # ranking (q-value, then score) that keeps the same number of target groups: walk down the ranking until that
+    # many target groups are in; groups tied with the last one are taken in too
+    two_t = sum(1 for rank, c, n in ranked if c == "target" and n >= 2)
+    two_e = sum(1 for rank, c, n in ranked if c == "entrapment" and n >= 2)
+    ranked.sort(key=lambda x: x[0])
+    st = se = 0
+    i = 0
+    while i < len(ranked) and st < two_t:
+        j = i
+        while j < len(ranked) and ranked[j][0] == ranked[i][0]:
+            st += ranked[j][1] == "target"
+            se += ranked[j][1] == "entrapment"
+            j += 1
+        i = j
+    out = {
+        "entrapment_1pep_razor": er if has_razor else "", "target_1pep_razor": tr if has_razor else "",
+        "share_entrapment_1pep_razor": (round(er / ne, 4) if ne else 0.0) if has_razor else "",
+        "share_target_1pep_razor": (round(tr / nt, 4) if nt else 0.0) if has_razor else "",
+        "two_pep_target": two_t, "two_pep_entrapment": two_e, "stricter_target": st, "stricter_entrapment": se}
+    return {**out, "n_target_groups": nt, "n_entrapment_groups": ne, "entrapment_1pep": e[1], "entrapment_2pep": e[2],
             "entrapment_3pep_plus": e[3], "share_entrapment_1pep": round(e[1] / ne, 4) if ne else 0.0,
             "target_1pep": t[1], "share_target_1pep": round(t[1] / nt, 4) if nt else 0.0, "n_0pep": t[0] + e[0],
             "n_no_global_pep": no_global}

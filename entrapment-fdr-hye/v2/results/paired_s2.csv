@@ -1,0 +1,17 @@
+search,engine,mbr,level,r,n_target,n_entrapment,n_E_ge_s_gt_T,n_E_gt_T_ge_s,n_ties,n_unpaired,fdp_paired,fdp_paired_ties,fdp_lower,fdp_combined
+FragPipe s2 MBR on,fragpipe,on,peptide,1.0,64756,74,52,4,0,0,0.00207,0.00207,0.00114,0.00228
+FragPipe s2 MBR on,fragpipe,on,protein,1.0,7764,67,33,0,1,0,0.01277,0.01303,0.00856,0.01711
+MaxQuant s2 MBR on,maxquant,on,peptide,1.0,38783,71,59,0,0,0,0.00335,0.00335,0.00183,0.00365
+MaxQuant s2 MBR on,maxquant,on,protein,1.0,5349,45,28,1,0,0,0.0139,0.0139,0.00834,0.01669
+FragPipe s2 MBR off,fragpipe,off,peptide,1.0,64756,74,52,4,0,0,0.00207,0.00207,0.00114,0.00228
+FragPipe s2 MBR off,fragpipe,off,protein,1.0,7764,67,33,0,1,0,0.01277,0.01303,0.00856,0.01711
+MaxQuant s2 MBR off,maxquant,off,peptide,1.0,38783,71,59,0,0,0,0.00335,0.00335,0.00183,0.00365
+MaxQuant s2 MBR off,maxquant,off,protein,1.0,5349,45,28,1,0,0,0.0139,0.0139,0.00834,0.01669
+DIA-NN orbi s2 MBR on,diann,on,peptide,1.0,80444,115,90,1,0,0,0.00257,0.00257,0.00143,0.00286
+DIA-NN orbi s2 MBR on,diann,on,protein,1.0,8779,35,19,0,0,0,0.00613,0.00613,0.00397,0.00794
+DIA-NN orbi s2 MBR off,diann,off,peptide,1.0,83259,216,165,3,0,0,0.00464,0.00464,0.00259,0.00518
+DIA-NN orbi s2 MBR off,diann,off,protein,1.0,8944,22,9,0,0,0,0.00346,0.00346,0.00245,0.00491
+DIA-NN swath s2 MBR on,diann,on,peptide,1.0,87395,99,76,1,0,0,0.00202,0.00202,0.00113,0.00226
+DIA-NN swath s2 MBR on,diann,on,protein,1.0,8252,16,4,0,0,0,0.00242,0.00242,0.00194,0.00387
+DIA-NN swath s2 MBR off,diann,off,peptide,1.0,90216,214,166,3,0,0,0.00427,0.00427,0.00237,0.00473
+DIA-NN swath s2 MBR off,diann,off,protein,1.0,8715,13,5,0,0,0,0.00206,0.00206,0.00149,0.00298

@@ -138,7 +138,9 @@ with tempfile.TemporaryDirectory() as tmp:
                                     "Type", "Match time difference"],
               [["R1", f"_{p}_", 2, ";".join(pr), *flag(k), "MULTI-MSMS", ""] for k, p, pr, q in planted]
               + [["R2", f"_{p}_", 2, ";".join(pr), *flag(k), mbr_types[i % 2], "0.01"] for i, (k, p, pr, q) in enumerate(planted[:100])]
-              + [["R3", f"_{p}_", 2, ";".join(pr), *flag(k), "MULTI-MATCH-NOVERIFY", "0.01"] for k, p, pr, q in planted[:5]])
+              + [["R3", f"_{p}_", 2, ";".join(pr), *flag(k), "MULTI-MATCH-NOVERIFY", "0.01"] for k, p, pr, q in planted[:5]]
+              # MULTI-MATCH rows for precursors that have MS/MS in the same run: not transfers
+              + [["R1", f"_{p}_", 2, ";".join(pr), *flag(k), "MULTI-MATCH", "0.02"] for k, p, pr, q in planted[:30]])
     mq_mbr = (sum(k == "target" for k, *_ in planted[:100]), sum(k == "entrapment" for k, *_ in planted[:100]))
     write_tsv(mq / "peptides.txt", ["Sequence", "Proteins", "Decoy", "Potential contaminant"],
               [[p, ";".join(pr), "+" if k == "decoy" else "", "+" if k == "contaminant" else ""] for k, p, pr, q in planted])
@@ -197,7 +199,7 @@ with tempfile.TemporaryDirectory() as tmp:
     w = (n_t_all + mq_mbr[0], n_e_all + mq_mbr[1])
     check(f"MaxQuant per-run precursors: MS/MS + MBR = {w}, NOVERIFY left out", (int(c["n_target"]), int(c["n_entrapment"])) == w)
     c = get("MaxQuant synthetic", "precursor_run_mbr", "reported")
-    check(f"MaxQuant transfers (empty Type and MULTI-MATCH): {mq_mbr}", (int(c["n_target"]), int(c["n_entrapment"])) == mq_mbr)
+    check(f"MaxQuant transfers (empty Type and MULTI-MATCH, not where the run has MS/MS): {mq_mbr}", (int(c["n_target"]), int(c["n_entrapment"])) == mq_mbr)
     c = get("FragPipe synthetic", "precursor_run", "reported")
     w = tuple(a + b for a, b in zip((n_t_all, n_e_all), kinds_by(("MBR", "MBC"))))
     check(f"FragPipe per-run ions: MS/MS + MBR + MBC = {w}, unmatched left out", (int(c["n_target"]), int(c["n_entrapment"])) == w)
