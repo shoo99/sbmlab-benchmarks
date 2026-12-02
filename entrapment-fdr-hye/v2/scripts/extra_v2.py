@@ -301,6 +301,11 @@ pe = sum(int(r["n_entrapment"]) for r in M2O.values()); pn = sum(int(r["n_entrap
 a, b = poisson_ci(pe)
 emit("m2o.fragpipe.pooled.protein.lower", f"{pct(pe / pn)} ({pe} / {pn})", "v2/results/counts_m2o.csv", "seeds 5 to 7 summed")
 emit("m2o.fragpipe.pooled.protein.lower_ci95", lower_ci(pe, pn), "v2/results/counts_m2o.csv", "Garwood")
+rp = float(next(iter(M2O.values()))["r"])
+emit("m2o.fragpipe.pooled.protein.combined", pct(pe * (1 + 1 / rp) / pn), "v2/results/counts_m2o.csv", "pooled N_E(1+1/r)/pooled N")
+emit("m2o.fragpipe.pooled.protein.combined_upper95", pct(b * (1 + 1 / rp) / pn), "v2/results/counts_m2o.csv", "upper Garwood limit")
+pnum = sum(int(r["n_entrapment"]) + int(r["n_E_ge_s_gt_T"]) + 2 * int(r["n_E_gt_T_ge_s"]) for r in M2P.values())
+emit("m2o.fragpipe.pooled.protein.paired", pct(pnum / pn), "v2/results/paired_m2o.csv", "pooled numerator / pooled N")
 x2 = sum((int(r["n_entrapment"]) - (int(r["n_entrapment"]) + int(r["n_target"])) * pe / pn) ** 2
          / ((int(r["n_entrapment"]) + int(r["n_target"])) * pe / pn * (1 - pe / pn)) for r in M2O.values())
 emit("m2o.fragpipe.chi2_seeds", f"{x2:.2f}", "v2/results/counts_m2o.csv", "Pearson chi-square, 3 seeds, 2 df")
