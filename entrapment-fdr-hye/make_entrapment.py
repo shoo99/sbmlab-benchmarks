@@ -15,7 +15,7 @@ Output (next to this script unless --out is given):
   <out>/target_plus_entrapment.fasta   targets followed by the entrapment proteins: the search database
   <out>/entrapment_info.json       mode, counts, r (protein and peptide), seed
 Usage: python3 make_entrapment.py <target.fasta> foreign <foreign.fasta> [--out DIR]
-       python3 make_entrapment.py <target.fasta> shuffle <k> [--out DIR] [--seed N]
+       python3 make_entrapment.py <target.fasta> shuffle <k> [--out DIR] [--seed N] [--prefix-names]
 Standard library only.
 """
 import argparse
@@ -61,11 +61,17 @@ def peptides(seq):
     return {p.replace("I", "L") for p in tryptic(seq) if MIN_LEN <= len(p) <= MAX_LEN}
 
 
-def entrap_header(h):
-    """sp|P12345|NAME_HUMAN desc -> sp|ENTRAP_P12345|NAME_HUMAN desc; other headers: ENTRAP_<first word> ..."""
+def entrap_header(h, names=False):
+    """sp|P12345|NAME_HUMAN desc -> sp|ENTRAP_P12345|NAME_HUMAN desc; other headers: ENTRAP_<first word> ...
+    With names=True (--prefix-names, added 2026-12-01) the entry name and gene are prefixed too, as in the FDRBench and
+    Arabidopsis v2 databases: sp|ENTRAP_P12345|ENTRAP_NAME_HUMAN desc GN=ENTRAP_ABC. Sequences are not affected."""
     m = re.match(r"^(sp|tr)\|([^|]+)\|(.*)$", h)
     if m:
-        return f"{m.group(1)}|{PREFIX}{m.group(2)}|{m.group(3)}"
+        rest = m.group(3)
+        if names:
+            rest = PREFIX + rest
+            rest = re.sub(r" GN=(\S+)", lambda g: " GN=" + PREFIX + g.group(1), rest)
+        return f"{m.group(1)}|{PREFIX}{m.group(2)}|{rest}"
     return PREFIX + h
 
 
@@ -105,6 +111,7 @@ def main():
     ap.add_argument("arg", help="foreign FASTA, or number of shuffled copies k")
     ap.add_argument("--out", default=str(Path(__file__).resolve().parent))
     ap.add_argument("--seed", type=int, default=5)
+    ap.add_argument("--prefix-names", action="store_true", help="prefix entry name and gene (GN=) as well as accession")
     a = ap.parse_args()
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
@@ -118,7 +125,7 @@ def main():
             if peptides(s) & target_peps:
                 dropped += 1
                 continue
-            entrap.append((entrap_header(h), s))
+            entrap.append((entrap_header(h, a.prefix_names), s))
     else:
         k = int(a.arg)
         rng = random.Random(a.seed)
@@ -128,7 +135,7 @@ def main():
                 if new is None:
                     dropped += 1
                     continue
-                hh = entrap_header(h)
+                hh = entrap_header(h, a.prefix_names)
                 if k > 1:
                     hh = hh.replace(PREFIX, f"{PREFIX}{copy}_", 1)
                 entrap.append((hh, new))
@@ -136,7 +143,7 @@ def main():
     for _, s in entrap:
         entrap_peps |= peptides(s)
     shared = len(entrap_peps & target_peps)
-    info = {"mode": a.mode, "source": a.arg if a.mode == "foreign" else f"{a.arg} shuffled copies", "seed": a.seed,
+    info = {"mode": a.mode, "source": a.arg if a.mode == "foreign" else f"{a.arg} shuffled copies", "seed": a.seed, "prefix_names": a.prefix_names,
             "target_proteins": len(targets), "entrapment_proteins": len(entrap), "dropped_proteins": dropped,
             "target_peptides": len(target_peps), "entrapment_peptides": len(entrap_peps),
             "shared_peptides": shared,

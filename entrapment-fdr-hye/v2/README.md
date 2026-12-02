@@ -64,3 +64,24 @@ Checks that came out of v2:
 - `results/extra/`: small intermediate files written from the search outputs by `prepare_extra_v2.py` (library sizes,
   per-run MBR lists with distinct precursors, DIA-NN protein-group filters, repeats, identified entrapment peptides,
   single-peptide counts with a razor + unique two-peptide rule), read by `extra_v2.py`.
+
+## Many-to-one follow-up (2026-12-01, `scripts/run_m2o.sh`)
+
+The v1 many-to-one shuffled database (`make_entrapment.py shuffle 1`, seed 5) gave FragPipe a protein-group lower bound of
+1.10%, above the three FDRBench seeds (0.89, 0.86, 0.69%). That database differed from FDRBench in three ways at once:
+several twins per shared target peptide, a slightly larger r, and entrapment entries that kept the entry name and gene
+of their target (only the accession had `ENTRAP_`). To separate names and seed noise, FragPipe 24.0 was re-run, MBR off
+(FragPipe protein-group counts are identical with MBR on and off), with the same workflow, verified mzML files, threads
+and RAM, against `make_entrapment.py <target> shuffle 1 --prefix-names --seed 5|6|7`. `--prefix-names` (new) prefixes
+the entry name and gene as well; it does not change the sequences, so seed 5 has the same sequences as the v1 database.
+
+- `db/entrapment_info_m2o_p{5,6,7}.json`, `db/md5_m2o_p{5,6,7}.txt`: r and md5 of the regenerated FASTA files (not bundled;
+  regenerate with the command above and check the md5). r is 1.0425 (peptides) and 0.9926 (proteins) for all three.
+- `results/counts_m2o.csv` (extract.py), `results/paired_m2o.csv` (paired.py, run per seed with that seed's FASTA),
+  `results/searches_m2o.tsv` (the manifest; result paths relative to the working folder).
+- Protein groups: seed 5 86/7,785 (1.10%; identical to the v1 unprefixed search at every level), seed 6 86/7,791
+  (1.10%), seed 7 89/7,830 (1.14%); pooled 261/23,406 = 1.12% (Garwood 0.98 to 1.26%). Values with sources:
+  `extra_v2.py`, keys `m2o.*`.
+
+`scripts/extra_v2.py` and `scripts/numbers_v2.py` were also brought up to the versions used for the manuscript (dispersion
+widening of pooled intervals, DDA Arabidopsis prefixed/unprefixed comparison, the many-to-one follow-up).

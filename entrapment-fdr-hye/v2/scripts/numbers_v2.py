@@ -235,6 +235,14 @@ for (inst, eng, mbr, level), d in sorted(SUMMARY.items()):
             x2 += (obs - exp) ** 2 / exp if exp else 0.0
     emit(f"{tag}.chi2_seeds", f"{x2:.2f}", src, "Pearson chi-square, entrapment vs target by seed, 2 df")
     emit(f"{tag}.chi2_seeds_p", f"{math.exp(-x2 / 2):.2f}", src, "p = exp(-chi2/2) (2 df)")
+    # quasi-Poisson widening: dispersion phi = max(1, chi2/df); limits moved away from N_E by sqrt(phi)
+    phi = max(1.0, x2 / 2)
+    k = math.sqrt(phi)
+    a_od, b_od = max(0.0, ne - k * (ne - a)), ne + k * (b - ne)
+    emit(f"{tag}.dispersion", f"{phi:.2f}", src, "max(1, chi2_seeds / 2)")
+    emit(f"{tag}.lower_ci95_od", f"{pct(a_od / n)} to {pct(b_od / n)}", src,
+         "Garwood limits widened by sqrt(dispersion) around N_E")
+    emit(f"{tag}.combined_upper95_od", pct(2 * b_od / n), src, "widened upper limit times (1+1/r)/N, r = 1")
 
 # ---- lists classified as controlled whose combined upper 95% limit exceeds 1%
 for key, cu in sorted(UPPER.items()):
