@@ -173,17 +173,17 @@ def arrow(ax, x0, y0, x1, y1):
     ax.annotate("", xy=(x1, y1), xytext=(x0, y0), arrowprops=dict(arrowstyle="-|>", color=MUTED, lw=1))
 
 
-fig, ax = plt.subplots(figsize=(7.6, 3.9))
+fig, ax = plt.subplots(figsize=(7.6, 4.4))
 ax.set_axis_off()
 ax.set_xlim(-0.01, 1.01)
 ax.set_ylim(-0.01, 1.0)
-box(ax, 0.0, 0.52, 0.235, 0.46, "Sample",
+box(ax, 0.0, 0.58, 0.235, 0.40, "Sample",
     ["PRIDE PXD028735:", "human / yeast / E. coli", "mixtures A and B,", "3 preparations each", "", "6 Orbitrap DDA runs",
      "6 TripleTOF 6600+ SWATH", "6 Orbitrap DIA runs"])
-box(ax, 0.0, 0.0, 0.235, 0.46, "Database",
+box(ax, 0.0, 0.0, 0.235, 0.55, "Database",
     [f"{info_s['target_proteins']:,} targets plus", "shuffled (FDRBench):", f"  3 seeds, r = {info_s['r_peptides']:.3f},",
-     "  one twin per peptide", f"or Arabidopsis {info_f['entrapment_proteins']:,}:", f"  r = {info_f['r_peptides']:.2f} (pep),",
-     f"  {info_f['r_proteins']:.2f} (prot)", "names, genes ENTRAP_"])
+     "  one twin per peptide", "or shuffled (many-to-one):", "  several twins per", "  shared peptide;", "  FragPipe: 3 seeds",
+     f"or Arabidopsis {info_f['entrapment_proteins']:,}:", f"  r = {info_f['r_peptides']:.2f} (pep),", f"  {info_f['r_proteins']:.2f} (prot)"])
 box(ax, 0.27, 0.0, 0.225, 0.98, "Searches",
     ["MaxQuant 2.8.1", "  Orbitrap DDA", "FragPipe 24.0", "  Orbitrap DDA", "DIA-NN 2.3.2", "  SWATH", "  Orbitrap DIA", "",
      "MBR off and on;", "target-only baselines;", "repeats: FragPipe on/off,", "MaxQuant off, DIA-NN on"])
@@ -193,8 +193,8 @@ box(ax, 0.53, 0.0, 0.215, 0.98, "Counted at 1%",
 box(ax, 0.78, 0.0, 0.22, 0.98, "Estimated FDP",
     ["lower bound", "  N_E / (N_T + N_E)", "combined", "  N_E(1+1/r)/(N_T+N_E)", "paired (shuffled only)", "", "per list, Wen et al.:",
      "lower > 1%: failure", "upper <= 1%: control", "otherwise inconclusive", "", "95% Poisson intervals", "per seed and pooled"])
-arrow(ax, 0.235, 0.75, 0.27, 0.75)
-arrow(ax, 0.235, 0.23, 0.27, 0.23)
+arrow(ax, 0.235, 0.78, 0.27, 0.78)
+arrow(ax, 0.235, 0.33, 0.27, 0.33)
 arrow(ax, 0.495, 0.5, 0.53, 0.5)
 arrow(ax, 0.745, 0.5, 0.78, 0.5)
 fig.savefig(OUT / "fig1_design_v2.png", bbox_inches="tight", facecolor=SURF)
