@@ -1,0 +1,13 @@
+search,engine,version,mbr,level,threshold,n_target,n_entrapment,n_baseline_target,r
+"FragPipe LFQ-MBR, MBR off (many-to-one prefixed, seed 5)",fragpipe,FragPipe 24.0,off,precursor,reported,79805,100,81863,1.0425
+"FragPipe LFQ-MBR, MBR off (many-to-one prefixed, seed 5)",fragpipe,FragPipe 24.0,off,peptide,reported,64574,95,66309,1.0425
+"FragPipe LFQ-MBR, MBR off (many-to-one prefixed, seed 5)",fragpipe,FragPipe 24.0,off,protein,reported,7699,86,7937,0.9926
+"FragPipe LFQ-MBR, MBR off (many-to-one prefixed, seed 5)",fragpipe,FragPipe 24.0,off,precursor_run,reported,318946,278,326942,1.0425
+"FragPipe LFQ-MBR, MBR off (many-to-one prefixed, seed 6)",fragpipe,FragPipe 24.0,off,precursor,reported,79698,102,81863,1.0425
+"FragPipe LFQ-MBR, MBR off (many-to-one prefixed, seed 6)",fragpipe,FragPipe 24.0,off,peptide,reported,64501,97,66309,1.0425
+"FragPipe LFQ-MBR, MBR off (many-to-one prefixed, seed 6)",fragpipe,FragPipe 24.0,off,protein,reported,7705,86,7937,0.9926
+"FragPipe LFQ-MBR, MBR off (many-to-one prefixed, seed 6)",fragpipe,FragPipe 24.0,off,precursor_run,reported,318732,308,326942,1.0425
+"FragPipe LFQ-MBR, MBR off (many-to-one prefixed, seed 7)",fragpipe,FragPipe 24.0,off,precursor,reported,79768,115,81863,1.0425
+"FragPipe LFQ-MBR, MBR off (many-to-one prefixed, seed 7)",fragpipe,FragPipe 24.0,off,peptide,reported,64551,108,66309,1.0425
+"FragPipe LFQ-MBR, MBR off (many-to-one prefixed, seed 7)",fragpipe,FragPipe 24.0,off,protein,reported,7741,89,7937,0.9926
+"FragPipe LFQ-MBR, MBR off (many-to-one prefixed, seed 7)",fragpipe,FragPipe 24.0,off,precursor_run,reported,318836,361,326942,1.0425

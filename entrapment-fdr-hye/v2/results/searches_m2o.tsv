@@ -1,0 +1,4 @@
+search	engine	version	mbr	result	baseline	entrapment
+FragPipe LFQ-MBR, MBR off (many-to-one prefixed, seed 5)	fragpipe	FragPipe 24.0	off	../../m2o/fp/fp_m2o_p5_mbr_off	/home/sysoft/entrapment-hye/searches_fp/fp_target_only_mbr_off	/home/sysoft/entrapment-hye/m2o/p5/entrapment_info.json
+FragPipe LFQ-MBR, MBR off (many-to-one prefixed, seed 6)	fragpipe	FragPipe 24.0	off	../../m2o/fp/fp_m2o_p6_mbr_off	/home/sysoft/entrapment-hye/searches_fp/fp_target_only_mbr_off	/home/sysoft/entrapment-hye/m2o/p6/entrapment_info.json
+FragPipe LFQ-MBR, MBR off (many-to-one prefixed, seed 7)	fragpipe	FragPipe 24.0	off	../../m2o/fp/fp_m2o_p7_mbr_off	/home/sysoft/entrapment-hye/searches_fp/fp_target_only_mbr_off	/home/sysoft/entrapment-hye/m2o/p7/entrapment_info.json

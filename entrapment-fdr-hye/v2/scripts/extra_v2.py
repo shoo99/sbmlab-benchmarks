@@ -275,6 +275,48 @@ for r in rows(REPO / "counts.csv"):
     if r["engine"] == "fragpipe" and r["level"] == "precursor_run" and r["mbr"] == "off" and "shuffled" not in r["search"]:
         nt, ne = int(r["n_target"]), int(r["n_entrapment"])
         emit("v1.fragpipe.foreign.perrun_off.lower_ci95", lower_ci(ne, nt + ne), r["_src"], "Garwood")
+# 12-01: FragPipe follow-up of the many-to-one design (v2/scripts/run_m2o.sh): make_entrapment.py shuffle 1 --prefix-names,
+# seeds 5 (same sequences as the v1 many-to-one database), 6 and 7; MBR off. Protein groups as reported.
+M2O = {r["search"][-2]: r for r in rows(RES / "counts_m2o.csv") if r["level"] == "protein"}
+M2P = {r["search"][-2]: r for r in rows(RES / "paired_m2o.csv") if r["level"] == "protein"}
+v1fp = {r["level"]: r for r in rows(REPO / "counts.csv") if r["search"] == "FragPipe LFQ-MBR, MBR off (shuffled entrapment)"}
+m2all = {}
+for r in rows(RES / "counts_m2o.csv"):
+    m2all.setdefault(r["search"][-2], {})[r["level"]] = r
+same = sum(m2all["5"][lv][c] == v1fp[lv][c] for lv in ("precursor", "peptide", "protein", "precursor_run")
+           for c in ("n_target", "n_entrapment"))
+emit("m2o.p5_vs_v1_unprefixed.values_identical", f"{same} of 8", "v2/results/counts_m2o.csv, counts.csv",
+     "N_T and N_E, precursor, peptide, protein, per run: prefixed names (seed 5) against the v1 unprefixed search")
+for s, r in sorted(M2O.items()):
+    nt, ne, rr = int(r["n_target"]), int(r["n_entrapment"]), float(r["r"])
+    a, b = poisson_ci(ne)
+    tag = f"m2o.fragpipe.seed{s}.protein"
+    emit(f"{tag}.N_E", ne, r["_src"]); emit(f"{tag}.N", nt + ne, r["_src"], "N_T + N_E")
+    emit(f"{tag}.lower", pct(ne / (nt + ne)), r["_src"], "N_E/(N_T+N_E)")
+    emit(f"{tag}.lower_ci95", lower_ci(ne, nt + ne), r["_src"], "Garwood")
+    emit(f"{tag}.combined", pct(ne * (1 + 1 / rr) / (nt + ne)), r["_src"], "N_E(1+1/r)/(N_T+N_E)")
+    emit(f"{tag}.combined_upper95", pct(b * (1 + 1 / rr) / (nt + ne)), r["_src"], "upper Garwood limit")
+    emit(f"{tag}.paired", pct(float(M2P[s]["fdp_paired"])), M2P[s]["_src"], "paired.py")
+pe = sum(int(r["n_entrapment"]) for r in M2O.values()); pn = sum(int(r["n_entrapment"]) + int(r["n_target"]) for r in M2O.values())
+a, b = poisson_ci(pe)
+emit("m2o.fragpipe.pooled.protein.lower", f"{pct(pe / pn)} ({pe} / {pn})", "v2/results/counts_m2o.csv", "seeds 5 to 7 summed")
+emit("m2o.fragpipe.pooled.protein.lower_ci95", lower_ci(pe, pn), "v2/results/counts_m2o.csv", "Garwood")
+x2 = sum((int(r["n_entrapment"]) - (int(r["n_entrapment"]) + int(r["n_target"])) * pe / pn) ** 2
+         / ((int(r["n_entrapment"]) + int(r["n_target"])) * pe / pn * (1 - pe / pn)) for r in M2O.values())
+emit("m2o.fragpipe.chi2_seeds", f"{x2:.2f}", "v2/results/counts_m2o.csv", "Pearson chi-square, 3 seeds, 2 df")
+emit("m2o.fragpipe.chi2_seeds_p", f"{math.exp(-x2 / 2):.2f}", "v2/results/counts_m2o.csv", "p = exp(-chi2/2) (2 df)")
+v2n = {s: next(x for x in rows(RES / f"counts_{s}.csv") if x["search"] == f"FragPipe {s} MBR off" and x["level"] == "protein")
+       for s in ("s1", "s2", "s3")}
+fe = sum(int(x["n_entrapment"]) for x in v2n.values()); fn = sum(int(x["n_entrapment"]) + int(x["n_target"]) for x in v2n.values())
+emit("m2o.fragpipe.pooled_vs_fdrbench_pooled.fisher_p", f"{fisher_two_sided(pe, pn, fe, fn):.4f}",
+     "v2/results/counts_m2o.csv, v2/results/counts_s1-s3.csv", "two-sided Fisher exact; seeds share spectra, so not independent")
+ps = [fisher_two_sided(int(r["n_entrapment"]), int(r["n_entrapment"]) + int(r["n_target"]), int(x["n_entrapment"]),
+                       int(x["n_entrapment"]) + int(x["n_target"])) for r in M2O.values() for x in v2n.values()]
+emit("m2o.fragpipe.seed_vs_seed.fisher_p_range", f"{min(ps):.3f} to {max(ps):.2f}", "v2/results/counts_m2o.csv, v2/results/counts_s1-s3.csv",
+     "each many-to-one seed against each FDRBench seed, two-sided Fisher exact")
+# what the larger peptide r of the many-to-one design (1.0425 against 1.000) would explain if false hits scaled with it
+emit("m2o.fragpipe.fdrbench_pooled_scaled_by_r", pct(fe * 1.0425 / fn), "v2/results/counts_s1-s3.csv",
+     "pooled FDRBench lower bound times 1.0425")
 # Arabidopsis protein r sensitivity: the combined estimate with the peptide r instead of the protein r
 for d_file, keys in ((RES / "counts_foreign.csv", None), (REPO / "counts.csv", ("MaxQuant, MBR off", "FragPipe LFQ-MBR, MBR off"))):
     for r in rows(d_file):
@@ -290,7 +332,7 @@ v1map = {("swath", "on"): "DIA-NN library-free, MBR on", ("swath", "off"): "DIA-
          ("orbi", "on"): "DIA-NN Orbitrap DIA, MBR on", ("orbi", "off"): "DIA-NN Orbitrap DIA, MBR off"}
 nd = ndiff = nb = nbdiff = 0
 for r in rows(RES / "counts_foreign.csv"):
-    if r["threshold"] != "0.01":
+    if r["threshold"] != "0.01" or r["engine"] != "diann":
         continue
     inst = r["search"].split()[1]
     o = V1[(v1map[(inst, r["mbr"])], r["level"], "0.01")]
@@ -303,6 +345,23 @@ emit("v1v2.diann_foreign.values_compared", nd, "counts.csv, counts_orbitrap_dia.
 emit("v1v2.diann_foreign.values_different", ndiff, "counts.csv, counts_orbitrap_dia.csv, v2/results/counts_foreign.csv")
 emit("v1v2.diann_baselines.values_compared", nb, "same files", "target-only baseline counts (n_baseline_target)")
 emit("v1v2.diann_baselines.values_different", nbdiff, "same files")
+# 11-30: MaxQuant and FragPipe re-searched against the prefixed Arabidopsis database; compare with the v1 unprefixed searches.
+# Levels precursor, peptide, protein (experiment-wide) and precursor_run (per run); MBR transfers are compared in mbrx.* below
+# (v1 counts.csv used the earlier transfer definition, so its precursor_run_mbr rows are not comparable).
+ddamap = {("maxquant", "on"): "MaxQuant, MBR on", ("maxquant", "off"): "MaxQuant, MBR off",
+          ("fragpipe", "on"): "FragPipe LFQ-MBR, MBR on", ("fragpipe", "off"): "FragPipe LFQ-MBR, MBR off"}
+ndd = nddiff = 0
+for r in rows(RES / "counts_foreign.csv"):
+    if r["engine"] not in ("maxquant", "fragpipe") or r["level"] not in ("precursor", "peptide", "protein", "precursor_run"):
+        continue
+    o = V1.get((ddamap[(r["engine"], r["mbr"])], r["level"], r["threshold"]))
+    if o is None:
+        continue
+    for col in ("n_target", "n_entrapment", "n_baseline_target"):
+        ndd += 1
+        nddiff += o[col] != r[col]
+emit("v1v2.dda_foreign.values_compared", ndd, "counts.csv, v2/results/counts_foreign.csv", "N_T, N_E and target-only N_T; precursor, peptide, protein, per run; MaxQuant and FragPipe, MBR on/off")
+emit("v1v2.dda_foreign.values_different", nddiff, "counts.csv, v2/results/counts_foreign.csv")
 
 
 # ---- damaged first downloads (commit 80d0c29^)
