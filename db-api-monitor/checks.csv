@@ -77,3 +77,16 @@ date_utc,runner,db,status,seconds,release,release_status,example_ok
 2026-12-03T00:56Z,github-actions ubuntu-24.04,KEGG,200,1.253,,200,1
 2026-12-03T00:56Z,github-actions ubuntu-24.04,GEO,200,0.081,,,1
 2026-12-03T00:56Z,github-actions ubuntu-24.04,PRIDE,200,0.930,,,1
+2026-12-09T15:19Z,github-actions ubuntu-24.04,UniProt,200,0.867,2026_04,header,1
+2026-12-09T15:19Z,github-actions ubuntu-24.04,Ensembl,200,1.711,116,200,1
+2026-12-09T15:19Z,github-actions ubuntu-24.04,NCBI Gene,200,0.164,,,1
+2026-12-09T15:19Z,github-actions ubuntu-24.04,ClinVar,200,0.156,,,1
+2026-12-09T15:19Z,github-actions ubuntu-24.04,RCSB PDB,200,0.206,,,1
+2026-12-09T15:19Z,github-actions ubuntu-24.04,AlphaFold DB,200,0.316,6,body,1
+2026-12-09T15:19Z,github-actions ubuntu-24.04,InterPro,200,0.724,111.0,200,1
+2026-12-09T15:19Z,github-actions ubuntu-24.04,QuickGO,200,0.533,,,1
+2026-12-09T15:19Z,github-actions ubuntu-24.04,STRING,200,0.270,12.5,200,1
+2026-12-09T15:19Z,github-actions ubuntu-24.04,Reactome,200,0.992,98,200,1
+2026-12-09T15:19Z,github-actions ubuntu-24.04,KEGG,200,1.358,,200,1
+2026-12-09T15:19Z,github-actions ubuntu-24.04,GEO,200,0.116,,,1
+2026-12-09T15:19Z,github-actions ubuntu-24.04,PRIDE,200,1.191,,,1

@@ -1,24 +1,24 @@
-== weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-03 (6 runs)
+== weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)
    database      runs  uptime  example  median s   p95 s  release (changes)
-   UniProt          6   1.000    1.000      0.80   16.74  2026_04 (1)
-   Ensembl          6   0.500    0.500      9.56   12.24  116 (0)
-   NCBI Gene        6   1.000    1.000      0.05    0.15  not reported
-   ClinVar          6   1.000    1.000      0.10    0.42  not reported
-   RCSB PDB         6   1.000    1.000      0.08    0.18  not reported
-   AlphaFold DB     6   1.000    1.000      0.33    0.49  6 (0)
-   InterPro         6   1.000    1.000      0.58    1.16  111.0 (1)
-   QuickGO          6   1.000    1.000      0.38    0.76  not reported
-   STRING           6   1.000    1.000      0.31    0.38  12.5 (0)
-   Reactome         6   1.000    1.000      0.78    1.01  98 (0)
-   KEGG             6   1.000    1.000      1.16    1.35  not reported
-   GEO              6   1.000    1.000      0.10    1.62  not reported
-   PRIDE            6   1.000    1.000      1.05   24.74  not reported
+   UniProt          7   1.000    1.000      0.82   16.74  2026_04 (1)
+   Ensembl          7   0.571    0.571      5.64   12.24  116 (0)
+   NCBI Gene        7   1.000    1.000      0.05    0.16  not reported
+   ClinVar          7   1.000    1.000      0.10    0.42  not reported
+   RCSB PDB         7   1.000    1.000      0.09    0.21  not reported
+   AlphaFold DB     7   1.000    1.000      0.32    0.49  6 (0)
+   InterPro         7   1.000    1.000      0.62    1.16  111.0 (1)
+   QuickGO          7   1.000    1.000      0.41    0.76  not reported
+   STRING           7   1.000    1.000      0.28    0.38  12.5 (0)
+   Reactome         7   1.000    1.000      0.79    1.01  98 (0)
+   KEGG             7   1.000    1.000      1.17    1.36  not reported
+   GEO              7   1.000    1.000      0.12    1.62  not reported
+   PRIDE            7   1.000    1.000      1.09   24.74  not reported
    release changes: UniProt 2026_03 -> 2026_04 (2026-11-11); InterPro 110.0 -> 111.0 (2026-11-11)
    documented example broken (HTTP 200 but changed content): none
    failed calls: Ensembl 2026-11-04 error:timeout; Ensembl 2026-11-04 503; Ensembl 2026-11-11 500
    version request failed: none
    version request needed a retry: none
-   release source answered but no release read: KEGG 2026-11-04 (200); KEGG 2026-11-11 (200); KEGG 2026-11-18 (200); KEGG 2026-11-25 (200); KEGG 2026-12-03 (200)
+   release source answered but no release read: KEGG 2026-11-04 (200); KEGG 2026-11-11 (200); KEGG 2026-11-18 (200); KEGG 2026-11-25 (200); KEGG 2026-12-03 (200); KEGG 2026-12-09 (200)
 
 == bioinfo-db-check reference: 2026-10-13 ~23:00 KST, home network in Seoul, 2 rounds x 5 calls
    database      calls  uptime  median s   p95 s
