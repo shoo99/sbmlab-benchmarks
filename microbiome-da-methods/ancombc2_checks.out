@@ -1,0 +1,49 @@
+
+== ANCOM-BC2 package defaults (holm, prv_cut 0.10), null
+                     p05                   tested        diff_groupB calls 
+                   0.324                  187.200                    3.800 
+       diff_groupB false        diff_groupB power          diff_groupB fdp 
+                   3.800                      NaN                    1.000 
+diff_robust_groupB calls diff_robust_groupB false diff_robust_groupB power 
+                   0.000                    0.000                      NaN 
+  diff_robust_groupB fdp 
+                   0.000 
+reps with any raw call: 20 of 20 
+
+== ANCOM-BC2 package defaults (holm, prv_cut 0.10), planted
+                     p05                   tested        diff_groupB calls 
+                   0.331                  184.850                    6.050 
+       diff_groupB false        diff_groupB power          diff_groupB fdp 
+                   2.800                    0.217                    0.427 
+diff_robust_groupB calls diff_robust_groupB false diff_robust_groupB power 
+                   0.150                    0.000                    0.010 
+  diff_robust_groupB fdp 
+                   0.000 
+
+== ANCOM-BC2 study settings (BH, prv_cut 0), null
+                     p05                   tested        diff_groupB calls 
+                   0.324                  187.200                   23.500 
+       diff_groupB false        diff_groupB power          diff_groupB fdp 
+                  23.500                      NaN                    1.000 
+diff_robust_groupB calls diff_robust_groupB false diff_robust_groupB power 
+                   0.000                    0.000                      NaN 
+  diff_robust_groupB fdp 
+                   0.000 
+reps with any raw call: 20 of 20 
+
+== ANCOM-BC2 study settings (BH, prv_cut 0), planted
+                     p05                   tested        diff_groupB calls 
+                   0.331                  184.850                   36.400 
+       diff_groupB false        diff_groupB power          diff_groupB fdp 
+                  28.000                    0.560                    0.748 
+diff_robust_groupB calls diff_robust_groupB false diff_robust_groupB power 
+                   0.250                    0.000                    0.017 
+  diff_robust_groupB fdp 
+                   0.000 
+calls per rep: 23.5 
+non-zero samples (of 40), called OTUs: median 9  quartiles 6 13 
+non-zero samples (of 40), all tested OTUs: median 11  quartiles 6 23 
+share of calls among OTUs in <= 8 samples: 0.152  vs > 20 samples: 0.037 
+calls with nz <= 8: 230 of 470 
+
+ANCOMBC 2.14.0 | R 4 5.3 
