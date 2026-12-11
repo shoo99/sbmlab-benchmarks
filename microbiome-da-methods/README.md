@@ -1,6 +1,6 @@
 # Microbiome differential abundance methods scored on planted changes (2026-11-03)
 
-Tracking issue: [#18](https://github.com/shoo99/sbmlab-benchmarks/issues/18). No post yet.
+Tracking issue: [#18](https://github.com/shoo99/sbmlab-benchmarks/issues/18). Post: [Microbiome differential abundance, measured](https://sbmlab.com/blog/microbiome-differential-abundance-ancombc2-maaslin2-deseq2-measured-2026) ([한국어](https://sbmlab.com/blog/microbiome-differential-abundance-ancombc2-maaslin2-deseq2-measured-2026-ko)).
 
 Nearing et al. (2022, *Nat Commun* 13:342) found that differential abundance (DA) methods disagree widely on the same microbiome data. Here the answer is known: real 16S counts, split at random, with changes planted on the absolute scale.
 
@@ -9,7 +9,7 @@ Nearing et al. (2022, *Nat Commun* 13:342) found that differential abundance (DA
 - **Changes planted.** No method finds many changes at this depth and sample size: 15 OTUs changed 4-fold, about 2,000 reads per sample, 20 vs 20.
   - DESeq2 finds the most (33%) at an FDP of 0.11.
   - The others find 2–10%.
-- **A dominant OTU blooms.** All other OTUs are pushed down in relative terms. Wilcoxon on CLR then makes 6.7 false calls per repetition (FDP 0.35). MaAsLin2, LinDA and Wilcoxon on relative abundance rise to FDP 0.13–0.14. None of the methods that make calls stays at 0.05.
+- **A dominant OTU blooms.** All other OTUs are pushed down in relative terms. Wilcoxon on CLR then makes 6.7 false calls per repetition (FDP 0.35). MaAsLin2, LinDA and Wilcoxon on relative abundance rise to FDP 0.13–0.14. Only ALDEx2 and ANCOM-BC2 + SS, with under one call per repetition, keep an FDP of 0.
 
 ## Data
 
@@ -83,7 +83,7 @@ CI (job `microbiome`) builds the same environment from the lock file and re-runs
 | Wilcoxon CLR | 0.055 | 0 | 0 |
 | Wilcoxon TSS | 0.052 | 0.05 | 0.05 |
 
-**Planted and bloom.** Power is the share of changed OTUs called in the right direction. FDP is (false + wrong-direction calls) / calls, with a target of 0.05. Calls are per repetition. Each cell reads power / FDP / calls.
+**Planted and bloom.** Power is the share of changed OTUs called in the right direction; in the bloom scenario the bloomed OTU is one of 16 changed OTUs. FDP is (false + wrong-direction calls) / calls within each repetition, 0 for a repetition without calls, averaged over the 20 repetitions (an estimate of the FDR), with a target of 0.05. It is lower than total false calls / total calls when false calls cluster in a few repetitions. Calls are per repetition. Each cell reads power / FDP / calls.
 
 | Method | Planted | Bloom |
 |---|---|---|
@@ -101,13 +101,22 @@ All numbers are in `da_study.out` and `scores.csv`.
 What the numbers say:
 
 - **ANCOM-BC2's q-values are not usable on their own here.** Under the null, a third of OTUs have p < 0.05.
-  - The calls come from sparse OTUs. In a diagnostic null split, OTU t1 had two non-zero counts in each group of 20 (9 and 1 vs 7 and 133), yet ANCOM-BC2 estimated a log fold change of 1.94 with a standard error of 0.22.
+  - Sparse OTUs are called most often: 15% of OTUs present in 8 or fewer of the 40 samples vs 4% of those present in more than 20; 230 of the 470 null calls are OTUs present in 8 samples or fewer (`ancombc2_checks.R`).
+  - With the package defaults (Holm, `prv_cut = 0.10`) the p-values are unchanged, calls drop to 3.8 per repetition, and every one of the 20 null repetitions still has at least one call (Holm should allow at most 1 in 20). With planted changes the defaults give power 0.22 at FDP 0.43 (`ancombc2_checks.R`).
   - The package's pseudo-count sensitivity check (`diff_robust`) catches these, but it also removes nearly all true changes: power 0.02–0.03.
 - **ALDEx2 is safe but nearly blind** at this depth: no false calls, and 2–5% of the changes found.
 - **DESeq2 has the most usable power**, at about twice the target FDP. It made at least one false call in 30% of the null repetitions.
 - **MaAsLin2 and LinDA are close to their targets without a bloom**, but they find under 10% of the changes.
-- **A bloom breaks the relative-abundance and CLR approaches.** With one OTU rising 8-fold, every other OTU loses about half its share, and some of those losses are called as decreases. Wilcoxon on CLR suffers most: its FDP goes from 0.05 to 0.35. Power rises for several methods in the bloom scenario. Likely reasons, not checked separately: the bloomed OTU is easy to find, and the compositional shift exaggerates the planted decreases.
+- **A bloom breaks the relative-abundance and CLR approaches.** With one OTU rising 8-fold, every other OTU loses about half its share, and some of those losses are called as decreases. Wilcoxon on CLR suffers most: its FDP goes from 0.05 to 0.35. Power rises for several methods in the bloom scenario, but the scenarios are not paired (fresh samples and OTUs, seeds 2000+ vs 3000+), and the bloomed OTU counts as a changed OTU and is easy to find (worth up to 1/16 = 0.06 of power). Whether the compositional shift also exaggerates the planted decreases was not checked.
 - **Agreement between methods** (the issue's third score) is not informative here: most methods make one to six calls per repetition. The visible disagreement is ANCOM-BC2's raw calls against everyone else.
+
+## Follow-up checks (2026-12-11)
+
+`ancombc2_checks.R` re-runs ANCOM-BC2 on the same simulated data sets (same seeds) with its package defaults and with the study settings, and counts how sparse its null calls are. Output: `ancombc2_checks.out`. The study-settings rows reproduce `da_study.out` exactly.
+
+```bash
+OPENBLAS_NUM_THREADS=1 ./env/bin/Rscript ancombc2_checks.R > ancombc2_checks.out
+```
 
 ## Traps
 
