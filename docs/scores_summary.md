@@ -316,7 +316,7 @@ Area: microbiome · Scored against: theoretical genomic-DNA composition from the
 
 ## [microbiome-da-methods](../microbiome-da-methods)
 
-Area: microbiome · Scored against: planted absolute changes (15 OTUs 4-fold; plus an 8-fold bloom of the top OTU) and null random splits · [issue #18](https://github.com/shoo99/sbmlab-benchmarks/issues/18) (no post yet)
+Area: microbiome · Scored against: planted absolute changes (15 OTUs 4-fold; plus an 8-fold bloom of the top OTU) and null random splits · [post](https://sbmlab.com/blog/microbiome-differential-abundance-ancombc2-maaslin2-deseq2-measured-2026)
 
 **smokers left throat, 20 + 20 samples, 20 repetitions (null)**
 
