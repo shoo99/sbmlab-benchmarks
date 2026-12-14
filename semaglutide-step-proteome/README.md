@@ -1,6 +1,6 @@
 # Semaglutide and the serum proteome: re-analysing the STEP 1/2 summary statistics (2026-12-14)
 
-Post: no post yet.
+Post: [What Wegovy changes in blood beyond weight](https://sbmlab.com/blog/semaglutide-wegovy-blood-proteome-step-trials-reanalysis-2026) ([한국어](https://sbmlab.com/blog/semaglutide-wegovy-blood-proteome-step-trials-reanalysis-2026-ko)).
 
 What does semaglutide 2.4 mg (Wegovy) change in blood beyond weight? Maretty et al. (*Nat Med* 2025, doi:10.1038/s41591-024-03355-2, open access, CC BY 4.0) measured 7,289 SomaScan v4.1 aptamers in serum at baseline and week 68 in STEP 1 (no diabetes, n = 1,133 analysed) and STEP 2 (type 2 diabetes, n = 395 in the 2.4 mg vs placebo comparison). Sample-level data are available from Novo Nordisk only on application, but the paper publishes per-aptamer effects, standard errors, Holm-adjusted p values and q values for every aptamer, with and without adjustment for weight and HbA1c change. This folder re-reads that table; it cannot refit any model.
 
