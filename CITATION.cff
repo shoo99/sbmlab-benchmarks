@@ -25,3 +25,13 @@ references:
     doi: "10.21203/rs.3.rs-11370244/v1"
     year: 2026
     notes: "Preprint, not peer reviewed"
+  - type: article
+    title: "Entrapment evaluation of protein-level FDR and match-between-runs in MaxQuant, FragPipe and DIA-NN: how entrapment design, seeds and counting units shape the result"
+    authors:
+      - family-names: "Kang"
+        given-names: "Byeongsoo"
+        orcid: "https://orcid.org/0009-0007-2324-2351"
+    journal: "Research Square"
+    doi: "10.21203/rs.3.rs-12053112/v1"
+    year: 2026
+    notes: "Preprint, not peer reviewed (entrapment-fdr-hye)"

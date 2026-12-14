@@ -116,6 +116,10 @@ The proteomics folders above are written up as a preprint:
 
 Kang, B. (2026). Scoring the downstream chain of small-n label-free proteomics against known ratios: search engine, match-between-runs, imputation, differential testing and enrichment background on a public three-species benchmark. *Research Square* (preprint, not peer reviewed). https://doi.org/10.21203/rs.3.rs-11370244/v1
 
+The entrapment study (`entrapment-fdr-hye`) is a separate preprint:
+
+Kang, B. (2026). Entrapment evaluation of protein-level FDR and match-between-runs in MaxQuant, FragPipe and DIA-NN: how entrapment design, seeds and counting units shape the result. *Research Square* (preprint, not peer reviewed). https://doi.org/10.21203/rs.3.rs-12053112/v1
+
 
 | Folder | What it adds |
 |---|---|
@@ -181,3 +185,7 @@ This DOI always points to the latest version (v1.0.11: https://doi.org/10.5281/z
 If you use the proteomics benchmark results, please cite the preprint as well:
 
 Kang, B. (2026). Scoring the downstream chain of small-n label-free proteomics against known ratios: search engine, match-between-runs, imputation, differential testing and enrichment background on a public three-species benchmark. *Research Square* (preprint, not peer reviewed). https://doi.org/10.21203/rs.3.rs-11370244/v1
+
+The entrapment study (`entrapment-fdr-hye`) is a separate preprint:
+
+Kang, B. (2026). Entrapment evaluation of protein-level FDR and match-between-runs in MaxQuant, FragPipe and DIA-NN: how entrapment design, seeds and counting units shape the result. *Research Square* (preprint, not peer reviewed). https://doi.org/10.21203/rs.3.rs-12053112/v1

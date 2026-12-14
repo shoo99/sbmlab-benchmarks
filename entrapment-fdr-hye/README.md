@@ -1,6 +1,6 @@
 # True FDR of MaxQuant, FragPipe and DIA-NN measured with an entrapment database (2026-11-04)
 
-Tracking issue: [#5](https://github.com/shoo99/sbmlab-benchmarks/issues/5). Post: [Is 1% FDR Really 1%?](https://sbmlab.com/blog/entrapment-fdr-maxquant-fragpipe-diann-1-percent-measured-2026).
+Tracking issue: [#5](https://github.com/shoo99/sbmlab-benchmarks/issues/5). Post: [Is 1% FDR Really 1%?](https://sbmlab.com/blog/entrapment-fdr-maxquant-fragpipe-diann-1-percent-measured-2026). Preprint: Kang, B. (2026). Entrapment evaluation of protein-level FDR and match-between-runs in MaxQuant, FragPipe and DIA-NN: how entrapment design, seeds and counting units shape the result. *Research Square* (preprint, not peer reviewed). https://doi.org/10.21203/rs.3.rs-12053112/v1
 
 At a nominal 1% FDR, how many identifications are actually false? This folder answers it at the precursor, peptide and protein level, with MBR off and on. The method: search the PXD028735 HYE runs against the human / yeast / *E. coli* database **plus proteins that cannot be in the sample**. Any hit on those entrapment proteins is known to be false.
 
