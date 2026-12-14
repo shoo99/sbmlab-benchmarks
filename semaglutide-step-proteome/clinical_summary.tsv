@@ -1,0 +1,46 @@
+STUDYID	TRT01P	TOPICCD	mu	sigma	n	ymin	ymax
+NN9536-4373	Placebo	BODY_WEIGHT	-2.63499	6.49731	430	-3.25084	-2.01914
+NN9536-4373	Placebo	HBA1C_BLOOD	-2.88669	4.71258	427	-3.33494	-2.43843
+NN9536-4373	Placebo	WAIST_CIRCUMFERENCE	-3.64475	5.93239	430	-4.20706	-3.08245
+NN9536-4373	Sema 2.4 mg	BODY_WEIGHT	-15.5213	10.0457	867	-16.1909	-14.8517
+NN9536-4373	Sema 2.4 mg	HBA1C_BLOOD	-8.29917	4.99656	864	-8.63281	-7.96554
+NN9536-4373	Sema 2.4 mg	WAIST_CIRCUMFERENCE	-12.2693	8.31295	866	-12.8237	-11.7148
+NN9536-4374	Placebo	BODY_WEIGHT	-3.20103	5.28237	208	-3.92313	-2.47894
+NN9536-4374	Placebo	HBA1C_BLOOD	-4.44927	14.4288	208	-6.42166	-2.47687
+NN9536-4374	Placebo	WAIST_CIRCUMFERENCE	-3.42967	5.07804	208	-4.12383	-2.73551
+NN9536-4374	Sema 2.4 mg	BODY_WEIGHT	-10.6931	7.56691	221	-11.6962	-9.6899
+NN9536-4374	Sema 2.4 mg	HBA1C_BLOOD	-21.3766	12.4167	220	-23.0265	-19.7267
+NN9536-4374	Sema 2.4 mg	WAIST_CIRCUMFERENCE	-9.01701	6.62936	221	-9.89587	-8.13815
+							
+							
+Clinical response in patients with somalogic data							
+							
+							
+							
+							
+							
+							
+							
+							
+							
+							
+							
+							
+							
+							
+							
+							
+							
+							
+							
+							
+							
+							
+							
+							
+							
+							
+							
+							
+Error bars represent 95% confidence intervals.							
+eot, end of treatment; Sema, semaglutide 							

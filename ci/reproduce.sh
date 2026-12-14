@@ -120,6 +120,9 @@ if [ "$GROUP" = python ] || [ "$GROUP" = all ]; then
   same_file go-release-drift/scores.csv
   run_ok go-release-drift "MPLBACKEND=Agg python3 figure.py"
   run_ok go-release-drift "python3 test/test_go_ora.py"       # OBO/GAF readers, propagation, hypergeometric tail, BH
+  check_out semaglutide-step-proteome "python3 analyze.py" analyze.out
+  same_file semaglutide-step-proteome/results.json
+  run_ok semaglutide-step-proteome "MPLBACKEND=Agg python3 figure.py"
   run_ok common "python3 tests/test_known_ratio.py"
   run_ok entrapment-fdr-hye "python3 test/test_synthetic.py"    # entrapment database, extraction and FDP estimates
   run_ok entrapment-fdr-hye "python3 test/test_paired.py"       # paired estimate (shuffled entrapment), three engines
