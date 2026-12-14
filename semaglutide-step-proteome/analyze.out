@@ -1,0 +1,68 @@
+aptamers 7289, unique UniProt entries 6402
+
+== 1. aptamers changed (semaglutide vs placebo)
+   STEP 1 unadjusted                      Holm<0.05   495   q<0.05  1718 (up 781, down 937)
+   STEP 2 unadjusted                      Holm<0.05   277   q<0.05  1025 (up 474, down 551)
+   STEP 1 adjusted for weight + HbA1c     Holm<0.05    47   q<0.05   153 (up 37, down 116)
+   STEP 2 adjusted for weight + HbA1c     Holm<0.05    15   q<0.05    21 (up 17, down 4)
+
+== 2. replication: STEP 1 q<0.05 aptamers in STEP 2
+   1718 hits; same direction in STEP 2 82.9%; also q<0.05 there 40.1%; Spearman of effects: all 0.45, hits 0.78
+
+== 3. STEP 1 q<0.05 aptamers: adjusted effect / unadjusted effect
+   n 1718, median ratio 0.16
+   sign flips (< 0)              36.1%
+   0 to < 0.5 (mostly gone)      38.2%
+   0.5 to < 0.8                  13.4%
+   >= 0.8 (mostly kept)          12.2%
+
+== 4. named proteins (effect in baseline s.d.; q value) STEP 1 | STEP 1 adjusted | STEP 2 | STEP 2 adjusted
+   -- appetite / fat
+   LEP     -0.70 (8.8e-35) | +0.11 (3.0e-01) | -0.21 (6.5e-03) | +0.19 (4.8e-01)   [2 aptamer(s)]
+   ADIPOQ  +0.38 (2.7e-19) | -0.18 (3.8e-03) | +0.28 (5.5e-05) | -0.14 (6.7e-01)   [1 aptamer(s)]
+   GHRL    +0.39 (3.0e-19) | +0.03 (7.0e-01) | +0.37 (1.2e-05) | +0.01 (9.3e-01)   [3 aptamer(s)]
+   INS     -0.25 (7.8e-06) | +0.12 (3.8e-01) | -0.05 (4.5e-01) | +0.27 (4.9e-01)   [1 aptamer(s)]
+   GDF15   +0.08 (8.6e-02) | -0.14 (1.3e-01) | -0.16 (6.2e-02) | -0.21 (5.3e-01)   [1 aptamer(s)]
+   -- exocrine pancreas
+   PRSS1   +0.92 (1.5e-62) | +0.69 (3.3e-22) | +0.82 (4.1e-22) | +0.59 (2.3e-06)   [1 aptamer(s)]
+   PNLIP   +0.97 (1.7e-52) | +0.80 (2.0e-21) | +0.75 (9.4e-17) | +0.67 (4.0e-07)   [1 aptamer(s)]
+   CPA1    +1.31 (3.6e-52) | +1.02 (5.1e-19) | +1.27 (4.4e-30) | +1.11 (1.7e-13)   [2 aptamer(s)]
+   CELA2A  +0.79 (2.5e-33) | +0.63 (4.0e-12) | +0.65 (7.7e-11) | +0.60 (2.3e-04)   [1 aptamer(s)]
+   AMY2A   +0.52 (3.1e-26) | +0.32 (2.6e-05) | +0.60 (8.9e-13) | +0.25 (4.9e-01)   [1 aptamer(s)]
+   -- liver / metabolism
+   SHBG    +0.49 (1.3e-26) | -0.09 (3.6e-01) | +0.47 (2.1e-13) | -0.05 (8.5e-01)   [2 aptamer(s)]
+   IGFBP1  +0.27 (3.6e-07) | -0.29 (3.2e-05) | -0.03 (5.0e-01) | -0.33 (5.6e-02)   [2 aptamer(s)]
+   IGFBP2  +0.78 (8.4e-43) | -0.07 (5.5e-01) | +0.64 (3.5e-16) | +0.05 (8.8e-01)   [4 aptamer(s)]
+   GPT     -0.17 (3.5e-03) | +0.06 (6.3e-01) | -0.09 (2.7e-01) | +0.19 (6.5e-01)   [2 aptamer(s)]
+   PCSK9   -0.14 (2.8e-02) | -0.03 (7.4e-01) | +0.13 (2.1e-01) | +0.23 (6.5e-01)   [2 aptamer(s)]
+   -- inflammation
+   CRP     -0.65 (1.8e-23) | -0.04 (7.0e-01) | -0.54 (2.1e-08) | -0.18 (7.3e-01)   [1 aptamer(s)]
+   SAA1    -0.28 (9.8e-07) | +0.08 (5.6e-01) | -0.12 (2.3e-01) | -0.22 (6.7e-01)   [2 aptamer(s)]
+   IL6     +0.10 (6.5e-02) | +0.17 (1.6e-01) | +0.02 (5.1e-01) | -0.08 (8.4e-01)   [2 aptamer(s)]
+   -- muscle
+   MSTN    -0.11 (8.9e-03) | +0.05 (6.1e-01) | +0.02 (4.7e-01) | +0.14 (5.6e-01)   [2 aptamer(s)]
+   FST     -0.12 (7.3e-02) | +0.00 (8.0e-01) | -0.02 (4.5e-01) | -0.06 (8.3e-01)   [1 aptamer(s)]
+   CKM     -0.13 (2.0e-02) | +0.07 (5.8e-01) | +0.16 (1.6e-01) | +0.31 (4.9e-01)   [1 aptamer(s)]
+   MB      -0.19 (1.2e-03) | -0.05 (6.8e-01) | +0.08 (3.2e-01) | -0.01 (9.3e-01)   [1 aptamer(s)]
+   -- heart / kidney
+   NPPB    -0.24 (6.3e-05) | -0.38 (1.2e-05) | -0.03 (4.7e-01) | -0.15 (7.2e-01)   [3 aptamer(s)]
+   CST3    -0.00 (4.8e-01) | -0.02 (7.6e-01) | +0.16 (2.2e-02) | -0.06 (8.5e-01)   [1 aptamer(s)]
+   B2M     -0.09 (8.0e-02) | -0.12 (4.0e-01) | +0.05 (3.8e-01) | -0.18 (5.5e-01)   [2 aptamer(s)]
+
+== 5. q<0.05 after adjustment in BOTH trials, same direction: 16 aptamers
+   PNLIPRP1   +1.22 / +1.03  (unadjusted STEP 1 +1.52)  Inactive pancreatic lipase-related protein 1
+   CPB1       +1.01 / +0.96  (unadjusted STEP 1 +1.12)  Carboxypeptidase B
+   PRSS3      +0.91 / +0.93  (unadjusted STEP 1 +0.98)  Trypsin-3
+   CPB1       +0.77 / +0.85  (unadjusted STEP 1 +0.98)  Carboxypeptidase B
+   PRSS2      +0.75 / +0.84  (unadjusted STEP 1 +0.88)  Trypsin-2
+   CTRB1      +1.05 / +0.95  (unadjusted STEP 1 +1.17)  Chymotrypsinogen B
+   CTRB2      +0.62 / +0.80  (unadjusted STEP 1 +0.67)  Chymotrypsinogen B2
+   PRSS1      +0.69 / +0.59  (unadjusted STEP 1 +0.92)  Trypsin-1
+   PNLIP      +0.80 / +0.67  (unadjusted STEP 1 +0.97)  Pancreatic triacylglycerol lipase
+   CPA1       +1.02 / +1.11  (unadjusted STEP 1 +1.31)  Carboxypeptidase A1
+   CELA2A     +0.63 / +0.60  (unadjusted STEP 1 +0.79)  Chymotrypsin-like elastase family member 2A
+   GRN        +0.40 / +0.44  (unadjusted STEP 1 +0.50)  Granulins
+   IGFBP1     -0.36 / -0.38  (unadjusted STEP 1 +0.25)  Insulin-like growth factor-binding protein 1
+   PNLIPRP2   +0.35 / +0.40  (unadjusted STEP 1 +0.40)  Pancreatic lipase-related protein 2
+   KIRREL2    +0.23 / +0.44  (unadjusted STEP 1 +0.46)  Kin of IRRE-like protein 2
+   CLPS       +0.28 / +0.40  (unadjusted STEP 1 +0.39)  Colipase
