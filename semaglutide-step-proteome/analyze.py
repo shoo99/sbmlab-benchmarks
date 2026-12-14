@@ -53,11 +53,22 @@ cats = {"sign flips (< 0)": r < 0, "0 to < 0.5 (mostly gone)": (r >= 0) & (r < 0
         ">= 0.8 (mostly kept)": r >= 0.8}
 res["attenuation_s1"] = {"n": int(len(r)), "median_ratio": round(float(r.median()), 3),
                          "share": {k: round(float(v.mean()), 4) for k, v in cats.items()}}
-print(f"   n {len(r)}, median ratio {r.median():.2f}")
+adj_abs = d.s1adj_effect_size[s1hit].abs()
+sig_flip = s1hit & (d.s1adj_effect_size / d.s1_effect_size < 0) & (d.s1adj_qvalue < 0.05)
+res["attenuation_s1"].update({"median_abs_adjusted_effect": round(float(adj_abs.median()), 3),
+                              "median_abs_unadjusted_effect": round(float(d.s1_effect_size[s1hit].abs().median()), 3),
+                              "n_kept_80": int((r >= 0.8).sum()), "n_sign_flip_q05_after_adjustment": int(sig_flip.sum()),
+                              "sign_flip_q05_genes": sorted(set(d.EntrezGeneSymbol[sig_flip].astype(str)))})
+print(f"   n {len(r)}, median ratio {r.median():.2f}; median |effect| unadjusted {d.s1_effect_size[s1hit].abs().median():.3f}, "
+      f"adjusted {adj_abs.median():.3f}; kept >= 0.8: {(r >= 0.8).sum()} aptamers")
+print(f"   sign flipped AND q < 0.05 after adjustment: {sig_flip.sum()} aptamers: {', '.join(sorted(set(d.EntrezGeneSymbol[sig_flip].astype(str))))}")
 for k, v in cats.items():
     print(f"   {k:28s} {100 * v.mean():5.1f}%")
 
-# 4. named proteins: for genes with several aptamers, the aptamer with the smallest STEP 1 unadjusted p is shown
+# 4. named proteins: for genes with several aptamers, the aptamer with the smallest STEP 1 unadjusted p is shown, except
+#    where that aptamer's target is a different molecule (GHRL: the smallest-p aptamer targets obestatin, so ghrelin's own
+#    aptamer seq.8447.11 is used)
+OVERRIDE = {"GHRL": "seq.8447.11"}
 PANEL = [("appetite / fat", ["LEP", "ADIPOQ", "GHRL", "INS", "GDF15"]),
          ("exocrine pancreas", ["PRSS1", "PNLIP", "CPA1", "CELA2A", "AMY2A"]),
          ("liver / metabolism", ["SHBG", "IGFBP1", "IGFBP2", "GPT", "PCSK9"]),
@@ -72,7 +83,7 @@ for cat, genes in PANEL:
         x = d[g == gene]
         if x.empty:
             print(f"   {gene:7s} not on the panel"); continue
-        row = x.loc[x.s1_pvalue.idxmin()]
+        row = x[x.ANALYTEID == OVERRIDE[gene]].iloc[0] if gene in OVERRIDE else x.loc[x.s1_pvalue.idxmin()]
         rec = {"category": cat, "gene": gene, "aptamer": row.ANALYTEID, "n_aptamers": int(len(x)), "target": row.TargetFullName}
         cells = []
         for t in ("s1", "s1adj", "s2", "s2adj"):

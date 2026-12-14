@@ -42,7 +42,28 @@
    "0 to < 0.5 (mostly gone)": 0.3824,
    "0.5 to < 0.8": 0.1339,
    ">= 0.8 (mostly kept)": 0.1222
-  }
+  },
+  "median_abs_adjusted_effect": 0.06,
+  "median_abs_unadjusted_effect": 0.163,
+  "n_kept_80": 210,
+  "n_sign_flip_q05_after_adjustment": 17,
+  "sign_flip_q05_genes": [
+   "ADIPOQ",
+   "ATP1B2",
+   "DSG2",
+   "FLRT2",
+   "IGFBP1",
+   "LEPR",
+   "LILRA5",
+   "LTBP4",
+   "NRP1",
+   "PLXNA1",
+   "ROR1",
+   "SERPIND1",
+   "SPINK7",
+   "TMEM132C",
+   "VOPP1"
+  ]
  },
  "panel": [
   {
@@ -78,17 +99,17 @@
   {
    "category": "appetite / fat",
    "gene": "GHRL",
-   "aptamer": "seq.23581.131",
+   "aptamer": "seq.8447.11",
    "n_aptamers": 3,
-   "target": "Obestatin",
-   "s1_effect": 0.391,
-   "s1_q": 3.05e-19,
-   "s1adj_effect": 0.03,
-   "s1adj_q": 0.7,
-   "s2_effect": 0.374,
-   "s2_q": 1.2e-05,
-   "s2adj_effect": 0.012,
-   "s2adj_q": 0.931
+   "target": "Appetite-regulating hormone",
+   "s1_effect": 0.393,
+   "s1_q": 9.06e-16,
+   "s1adj_effect": 0.139,
+   "s1adj_q": 0.219,
+   "s2_effect": 0.272,
+   "s2_q": 0.00449,
+   "s2adj_effect": -0.008,
+   "s2adj_q": 0.933
   },
   {
    "category": "appetite / fat",

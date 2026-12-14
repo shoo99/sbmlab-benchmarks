@@ -10,7 +10,8 @@ aptamers 7289, unique UniProt entries 6402
    1718 hits; same direction in STEP 2 82.9%; also q<0.05 there 40.1%; Spearman of effects: all 0.45, hits 0.78
 
 == 3. STEP 1 q<0.05 aptamers: adjusted effect / unadjusted effect
-   n 1718, median ratio 0.16
+   n 1718, median ratio 0.16; median |effect| unadjusted 0.163, adjusted 0.060; kept >= 0.8: 210 aptamers
+   sign flipped AND q < 0.05 after adjustment: 17 aptamers: ADIPOQ, ATP1B2, DSG2, FLRT2, IGFBP1, LEPR, LILRA5, LTBP4, NRP1, PLXNA1, ROR1, SERPIND1, SPINK7, TMEM132C, VOPP1
    sign flips (< 0)              36.1%
    0 to < 0.5 (mostly gone)      38.2%
    0.5 to < 0.8                  13.4%
@@ -20,7 +21,7 @@ aptamers 7289, unique UniProt entries 6402
    -- appetite / fat
    LEP     -0.70 (8.8e-35) | +0.11 (3.0e-01) | -0.21 (6.5e-03) | +0.19 (4.8e-01)   [2 aptamer(s)]
    ADIPOQ  +0.38 (2.7e-19) | -0.18 (3.8e-03) | +0.28 (5.5e-05) | -0.14 (6.7e-01)   [1 aptamer(s)]
-   GHRL    +0.39 (3.0e-19) | +0.03 (7.0e-01) | +0.37 (1.2e-05) | +0.01 (9.3e-01)   [3 aptamer(s)]
+   GHRL    +0.39 (9.1e-16) | +0.14 (2.2e-01) | +0.27 (4.5e-03) | -0.01 (9.3e-01)   [3 aptamer(s)]
    INS     -0.25 (7.8e-06) | +0.12 (3.8e-01) | -0.05 (4.5e-01) | +0.27 (4.9e-01)   [1 aptamer(s)]
    GDF15   +0.08 (8.6e-02) | -0.14 (1.3e-01) | -0.16 (6.2e-02) | -0.21 (5.3e-01)   [1 aptamer(s)]
    -- exocrine pancreas

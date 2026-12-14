@@ -34,7 +34,8 @@ a.legend(fontsize=7, frameon=False, loc="upper left")
 rows = []
 for gene in SHOW:
     x = d[g == gene]
-    rows.append((gene, x.loc[x.s1_pvalue.idxmin()]))
+    pick = x[x.ANALYTEID == "seq.8447.11"].iloc[0] if gene == "GHRL" else x.loc[x.s1_pvalue.idxmin()]   # same rule as analyze.py
+    rows.append((gene, pick))
 y = range(len(rows))
 h = 0.2
 for k, (col, lab, colr) in enumerate((("s1_effect_size", "STEP 1", "#2a78d6"), ("s1adj_effect_size", "STEP 1 adjusted", "#9ec2ef"),
