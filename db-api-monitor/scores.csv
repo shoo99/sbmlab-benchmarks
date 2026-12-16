@@ -1,62 +1,62 @@
 folder,dataset,tool,version,setting,subset,metric,value,n
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",UniProt,release 2026_04,"one call per run, weekly",main endpoint (human SOD1 example),uptime_share,1.0,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",UniProt,release 2026_04,"one call per run, weekly",main endpoint (human SOD1 example),example_ok_share,1.0,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",UniProt,release 2026_04,"one call per run, weekly",main endpoint (human SOD1 example),median_seconds,0.819,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",UniProt,release 2026_04,"one call per run, weekly",main endpoint (human SOD1 example),p95_seconds,16.738,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",UniProt,release 2026_04,"one call per run, weekly",main endpoint (human SOD1 example),release_changes,1,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",Ensembl,release 116,"one call per run, weekly",main endpoint (human SOD1 example),uptime_share,0.5714,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",Ensembl,release 116,"one call per run, weekly",main endpoint (human SOD1 example),example_ok_share,0.5714,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",Ensembl,release 116,"one call per run, weekly",main endpoint (human SOD1 example),median_seconds,5.636,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",Ensembl,release 116,"one call per run, weekly",main endpoint (human SOD1 example),p95_seconds,12.244,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",Ensembl,release 116,"one call per run, weekly",main endpoint (human SOD1 example),release_changes,0,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",NCBI Gene,not reported,"one call per run, weekly",main endpoint (human SOD1 example),uptime_share,1.0,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",NCBI Gene,not reported,"one call per run, weekly",main endpoint (human SOD1 example),example_ok_share,1.0,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",NCBI Gene,not reported,"one call per run, weekly",main endpoint (human SOD1 example),median_seconds,0.053,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",NCBI Gene,not reported,"one call per run, weekly",main endpoint (human SOD1 example),p95_seconds,0.164,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",ClinVar,not reported,"one call per run, weekly",main endpoint (human SOD1 example),uptime_share,1.0,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",ClinVar,not reported,"one call per run, weekly",main endpoint (human SOD1 example),example_ok_share,1.0,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",ClinVar,not reported,"one call per run, weekly",main endpoint (human SOD1 example),median_seconds,0.099,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",ClinVar,not reported,"one call per run, weekly",main endpoint (human SOD1 example),p95_seconds,0.418,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",RCSB PDB,not reported,"one call per run, weekly",main endpoint (human SOD1 example),uptime_share,1.0,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",RCSB PDB,not reported,"one call per run, weekly",main endpoint (human SOD1 example),example_ok_share,1.0,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",RCSB PDB,not reported,"one call per run, weekly",main endpoint (human SOD1 example),median_seconds,0.094,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",RCSB PDB,not reported,"one call per run, weekly",main endpoint (human SOD1 example),p95_seconds,0.206,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",AlphaFold DB,release 6,"one call per run, weekly",main endpoint (human SOD1 example),uptime_share,1.0,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",AlphaFold DB,release 6,"one call per run, weekly",main endpoint (human SOD1 example),example_ok_share,1.0,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",AlphaFold DB,release 6,"one call per run, weekly",main endpoint (human SOD1 example),median_seconds,0.316,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",AlphaFold DB,release 6,"one call per run, weekly",main endpoint (human SOD1 example),p95_seconds,0.491,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",AlphaFold DB,release 6,"one call per run, weekly",main endpoint (human SOD1 example),release_changes,0,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",InterPro,release 111.0,"one call per run, weekly",main endpoint (human SOD1 example),uptime_share,1.0,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",InterPro,release 111.0,"one call per run, weekly",main endpoint (human SOD1 example),example_ok_share,1.0,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",InterPro,release 111.0,"one call per run, weekly",main endpoint (human SOD1 example),median_seconds,0.616,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",InterPro,release 111.0,"one call per run, weekly",main endpoint (human SOD1 example),p95_seconds,1.162,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",InterPro,release 111.0,"one call per run, weekly",main endpoint (human SOD1 example),release_changes,1,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",QuickGO,not reported,"one call per run, weekly",main endpoint (human SOD1 example),uptime_share,1.0,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",QuickGO,not reported,"one call per run, weekly",main endpoint (human SOD1 example),example_ok_share,1.0,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",QuickGO,not reported,"one call per run, weekly",main endpoint (human SOD1 example),median_seconds,0.415,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",QuickGO,not reported,"one call per run, weekly",main endpoint (human SOD1 example),p95_seconds,0.755,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",STRING,release 12.5,"one call per run, weekly",main endpoint (human SOD1 example),uptime_share,1.0,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",STRING,release 12.5,"one call per run, weekly",main endpoint (human SOD1 example),example_ok_share,1.0,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",STRING,release 12.5,"one call per run, weekly",main endpoint (human SOD1 example),median_seconds,0.285,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",STRING,release 12.5,"one call per run, weekly",main endpoint (human SOD1 example),p95_seconds,0.378,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",STRING,release 12.5,"one call per run, weekly",main endpoint (human SOD1 example),release_changes,0,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",Reactome,release 98,"one call per run, weekly",main endpoint (human SOD1 example),uptime_share,1.0,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",Reactome,release 98,"one call per run, weekly",main endpoint (human SOD1 example),example_ok_share,1.0,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",Reactome,release 98,"one call per run, weekly",main endpoint (human SOD1 example),median_seconds,0.794,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",Reactome,release 98,"one call per run, weekly",main endpoint (human SOD1 example),p95_seconds,1.008,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",Reactome,release 98,"one call per run, weekly",main endpoint (human SOD1 example),release_changes,0,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",KEGG,not reported,"one call per run, weekly",main endpoint (human SOD1 example),uptime_share,1.0,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",KEGG,not reported,"one call per run, weekly",main endpoint (human SOD1 example),example_ok_share,1.0,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",KEGG,not reported,"one call per run, weekly",main endpoint (human SOD1 example),median_seconds,1.174,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",KEGG,not reported,"one call per run, weekly",main endpoint (human SOD1 example),p95_seconds,1.358,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",GEO,not reported,"one call per run, weekly",main endpoint (human SOD1 example),uptime_share,1.0,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",GEO,not reported,"one call per run, weekly",main endpoint (human SOD1 example),example_ok_share,1.0,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",GEO,not reported,"one call per run, weekly",main endpoint (human SOD1 example),median_seconds,0.116,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",GEO,not reported,"one call per run, weekly",main endpoint (human SOD1 example),p95_seconds,1.622,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",PRIDE,not reported,"one call per run, weekly",main endpoint (human SOD1 example),uptime_share,1.0,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",PRIDE,not reported,"one call per run, weekly",main endpoint (human SOD1 example),example_ok_share,1.0,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",PRIDE,not reported,"one call per run, weekly",main endpoint (human SOD1 example),median_seconds,1.086,7
-db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-09 (7 runs)",PRIDE,not reported,"one call per run, weekly",main endpoint (human SOD1 example),p95_seconds,24.74,7
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",UniProt,release 2026_04,"one call per run, weekly",main endpoint (human SOD1 example),uptime_share,1.0,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",UniProt,release 2026_04,"one call per run, weekly",main endpoint (human SOD1 example),example_ok_share,1.0,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",UniProt,release 2026_04,"one call per run, weekly",main endpoint (human SOD1 example),median_seconds,0.843,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",UniProt,release 2026_04,"one call per run, weekly",main endpoint (human SOD1 example),p95_seconds,16.738,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",UniProt,release 2026_04,"one call per run, weekly",main endpoint (human SOD1 example),release_changes,1,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",Ensembl,release 116,"one call per run, weekly",main endpoint (human SOD1 example),uptime_share,0.625,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",Ensembl,release 116,"one call per run, weekly",main endpoint (human SOD1 example),example_ok_share,0.625,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",Ensembl,release 116,"one call per run, weekly",main endpoint (human SOD1 example),median_seconds,9.562,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",Ensembl,release 116,"one call per run, weekly",main endpoint (human SOD1 example),p95_seconds,26.417,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",Ensembl,release 116,"one call per run, weekly",main endpoint (human SOD1 example),release_changes,0,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",NCBI Gene,not reported,"one call per run, weekly",main endpoint (human SOD1 example),uptime_share,1.0,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",NCBI Gene,not reported,"one call per run, weekly",main endpoint (human SOD1 example),example_ok_share,1.0,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",NCBI Gene,not reported,"one call per run, weekly",main endpoint (human SOD1 example),median_seconds,0.097,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",NCBI Gene,not reported,"one call per run, weekly",main endpoint (human SOD1 example),p95_seconds,0.198,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",ClinVar,not reported,"one call per run, weekly",main endpoint (human SOD1 example),uptime_share,1.0,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",ClinVar,not reported,"one call per run, weekly",main endpoint (human SOD1 example),example_ok_share,1.0,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",ClinVar,not reported,"one call per run, weekly",main endpoint (human SOD1 example),median_seconds,0.114,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",ClinVar,not reported,"one call per run, weekly",main endpoint (human SOD1 example),p95_seconds,0.418,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",RCSB PDB,not reported,"one call per run, weekly",main endpoint (human SOD1 example),uptime_share,1.0,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",RCSB PDB,not reported,"one call per run, weekly",main endpoint (human SOD1 example),example_ok_share,1.0,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",RCSB PDB,not reported,"one call per run, weekly",main endpoint (human SOD1 example),median_seconds,0.102,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",RCSB PDB,not reported,"one call per run, weekly",main endpoint (human SOD1 example),p95_seconds,0.206,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",AlphaFold DB,release 6,"one call per run, weekly",main endpoint (human SOD1 example),uptime_share,1.0,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",AlphaFold DB,release 6,"one call per run, weekly",main endpoint (human SOD1 example),example_ok_share,1.0,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",AlphaFold DB,release 6,"one call per run, weekly",main endpoint (human SOD1 example),median_seconds,0.333,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",AlphaFold DB,release 6,"one call per run, weekly",main endpoint (human SOD1 example),p95_seconds,0.57,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",AlphaFold DB,release 6,"one call per run, weekly",main endpoint (human SOD1 example),release_changes,0,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",InterPro,release 111.0,"one call per run, weekly",main endpoint (human SOD1 example),uptime_share,1.0,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",InterPro,release 111.0,"one call per run, weekly",main endpoint (human SOD1 example),example_ok_share,1.0,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",InterPro,release 111.0,"one call per run, weekly",main endpoint (human SOD1 example),median_seconds,0.67,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",InterPro,release 111.0,"one call per run, weekly",main endpoint (human SOD1 example),p95_seconds,1.162,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",InterPro,release 111.0,"one call per run, weekly",main endpoint (human SOD1 example),release_changes,1,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",QuickGO,not reported,"one call per run, weekly",main endpoint (human SOD1 example),uptime_share,1.0,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",QuickGO,not reported,"one call per run, weekly",main endpoint (human SOD1 example),example_ok_share,1.0,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",QuickGO,not reported,"one call per run, weekly",main endpoint (human SOD1 example),median_seconds,0.463,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",QuickGO,not reported,"one call per run, weekly",main endpoint (human SOD1 example),p95_seconds,0.755,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",STRING,release 12.5,"one call per run, weekly",main endpoint (human SOD1 example),uptime_share,1.0,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",STRING,release 12.5,"one call per run, weekly",main endpoint (human SOD1 example),example_ok_share,1.0,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",STRING,release 12.5,"one call per run, weekly",main endpoint (human SOD1 example),median_seconds,0.31,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",STRING,release 12.5,"one call per run, weekly",main endpoint (human SOD1 example),p95_seconds,0.378,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",STRING,release 12.5,"one call per run, weekly",main endpoint (human SOD1 example),release_changes,0,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",Reactome,release 98,"one call per run, weekly",main endpoint (human SOD1 example),uptime_share,1.0,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",Reactome,release 98,"one call per run, weekly",main endpoint (human SOD1 example),example_ok_share,1.0,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",Reactome,release 98,"one call per run, weekly",main endpoint (human SOD1 example),median_seconds,0.824,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",Reactome,release 98,"one call per run, weekly",main endpoint (human SOD1 example),p95_seconds,1.111,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",Reactome,release 98,"one call per run, weekly",main endpoint (human SOD1 example),release_changes,0,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",KEGG,not reported,"one call per run, weekly",main endpoint (human SOD1 example),uptime_share,1.0,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",KEGG,not reported,"one call per run, weekly",main endpoint (human SOD1 example),example_ok_share,1.0,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",KEGG,not reported,"one call per run, weekly",main endpoint (human SOD1 example),median_seconds,1.155,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",KEGG,not reported,"one call per run, weekly",main endpoint (human SOD1 example),p95_seconds,1.358,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",GEO,not reported,"one call per run, weekly",main endpoint (human SOD1 example),uptime_share,1.0,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",GEO,not reported,"one call per run, weekly",main endpoint (human SOD1 example),example_ok_share,1.0,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",GEO,not reported,"one call per run, weekly",main endpoint (human SOD1 example),median_seconds,0.121,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",GEO,not reported,"one call per run, weekly",main endpoint (human SOD1 example),p95_seconds,1.622,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",PRIDE,not reported,"one call per run, weekly",main endpoint (human SOD1 example),uptime_share,1.0,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",PRIDE,not reported,"one call per run, weekly",main endpoint (human SOD1 example),example_ok_share,1.0,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",PRIDE,not reported,"one call per run, weekly",main endpoint (human SOD1 example),median_seconds,1.139,8
+db-api-monitor,"weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)",PRIDE,not reported,"one call per run, weekly",main endpoint (human SOD1 example),p95_seconds,24.74,8
 db-api-monitor,"bioinfo-db-check reference: 2026-10-13 ~23:00 KST, home network in Seoul, 2 rounds x 5 calls",UniProt,as of 2026-10-13,"5 calls 1 s apart, twice",main endpoint (human SOD1 example),uptime_share,1.0,10
 db-api-monitor,"bioinfo-db-check reference: 2026-10-13 ~23:00 KST, home network in Seoul, 2 rounds x 5 calls",UniProt,as of 2026-10-13,"5 calls 1 s apart, twice",main endpoint (human SOD1 example),median_seconds,3.303,10
 db-api-monitor,"bioinfo-db-check reference: 2026-10-13 ~23:00 KST, home network in Seoul, 2 rounds x 5 calls",UniProt,as of 2026-10-13,"5 calls 1 s apart, twice",main endpoint (human SOD1 example),p95_seconds,4.887,10
