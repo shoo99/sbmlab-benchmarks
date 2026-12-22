@@ -1,0 +1,48 @@
+[2026-12-22 17:57:53 INFO ] FragDIA 0.13.0 (1e395d2, 2026-12-14 04:08 -0500; linux x86_64)
+[2026-12-22 17:57:53 INFO ] Command: /home/sysoft/fp25-hye/fragpipe-25.0/tools/engines/fragdia/linux/fragdia --num-threads 24 --spectral-library /mnt/g/fp25-hye/swath_predlib/fragpipe-predicted-speclib.parquet --output-dir /mnt/g/fp25-hye/swath_predlib/dia-quant-output --protein-database /home/sysoft/fp25-hye/db/hye_sp_rev.fasta --ms1-tol 10.0 --ms2-tol 20.0 --auto-tol --protein-inference 1 --run-precursor-q 0.01 --global-precursor-q 0.01 --run-peptide-q 0.01 --global-peptide-q 0.01 --run-protein-q 0.05 --global-protein-q 0.01 --intensity-mode blend --maxlfq 1 --include-decoys 0 --manifest /mnt/g/fp25-hye/swath_predlib/fragpipe-files.fp-manifest --msstats 0 --cleavage-block soft two-pass /mnt/g/fp25-hye/mzml/LFQ_TTOF6600_SWATH_Condition_A_Sample_Gamma_01.mzML /mnt/g/fp25-hye/mzml/LFQ_TTOF6600_SWATH_Condition_A_Sample_Beta_01.mzML /mnt/g/fp25-hye/mzml/LFQ_TTOF6600_SWATH_Condition_A_Sample_Alpha_01.mzML /mnt/g/fp25-hye/mzml/LFQ_TTOF6600_SWATH_Condition_B_Sample_Alpha_01.mzML /mnt/g/fp25-hye/mzml/LFQ_TTOF6600_SWATH_Condition_B_Sample_Gamma_01.mzML /mnt/g/fp25-hye/mzml/LFQ_TTOF6600_SWATH_Condition_B_Sample_Beta_01.mzML
+[2026-12-22 17:57:53 INFO ] Step 1/8: Reading the inputs, library and FASTA
+[2026-12-22 17:58:20 INFO ] Library m/z range: 399.50-1200.50 (the runs' isolation windows), 6028965 precursors read
+[2026-12-22 17:58:42 INFO ] Step 2/8: Pass 1 search (6 runs)
+[2026-12-22 17:58:42 INFO ]   Run 1/6: LFQ_TTOF6600_SWATH_Condition_A_Sample_Gamma_01
+[2026-12-22 18:00:11 INFO ]     Isolation windows over 399.50-1200.50 m/z, cycle 4.11 s
+[2026-12-22 18:11:08 INFO ]   Run 2/6: LFQ_TTOF6600_SWATH_Condition_A_Sample_Beta_01
+[2026-12-22 18:12:40 INFO ]     Isolation windows over 399.50-1200.50 m/z, cycle 4.11 s
+[2026-12-22 18:23:47 INFO ]   Run 3/6: LFQ_TTOF6600_SWATH_Condition_A_Sample_Alpha_01
+[2026-12-22 18:25:17 INFO ]     Isolation windows over 399.50-1200.50 m/z, cycle 4.11 s
+[2026-12-22 18:36:21 INFO ]   Run 4/6: LFQ_TTOF6600_SWATH_Condition_B_Sample_Alpha_01
+[2026-12-22 18:37:54 INFO ]     Isolation windows over 399.50-1200.50 m/z, cycle 4.11 s
+[2026-12-22 18:48:52 INFO ]   Run 5/6: LFQ_TTOF6600_SWATH_Condition_B_Sample_Gamma_01
+[2026-12-22 18:50:21 INFO ]     Isolation windows over 399.50-1200.50 m/z, cycle 4.11 s
+[2026-12-22 19:01:58 INFO ]   Run 6/6: LFQ_TTOF6600_SWATH_Condition_B_Sample_Beta_01
+[2026-12-22 19:03:28 INFO ]     Isolation windows over 399.50-1200.50 m/z, cycle 4.11 s
+[2026-12-22 19:14:08 WARN ] MS1 masses: 4 runs with a wide MS1 offset (LFQ_TTOF6600_SWATH_Condition_A_Sample_Gamma_01, LFQ_TTOF6600_SWATH_Condition_A_Sample_Beta_01, LFQ_TTOF6600_SWATH_Condition_B_Sample_Gamma_01 and 1 more)
+[2026-12-22 19:14:08 INFO ] Step 3/8: Building the Pass-2 library
+[2026-12-22 19:15:32 INFO ] Step 4/8: Pass 2 search (6 runs)
+[2026-12-22 19:15:58 INFO ]   Run 1/6: LFQ_TTOF6600_SWATH_Condition_A_Sample_Gamma_01
+[2026-12-22 19:18:32 INFO ]     Mass offsets: MS1 -3.6 ppm, MS2 -2.4 ppm
+[2026-12-22 19:19:04 INFO ]   Run 2/6: LFQ_TTOF6600_SWATH_Condition_A_Sample_Beta_01
+[2026-12-22 19:21:35 INFO ]     Mass offsets: MS1 +1.1 ppm, MS2 +3.4 ppm
+[2026-12-22 19:22:06 INFO ]   Run 3/6: LFQ_TTOF6600_SWATH_Condition_A_Sample_Alpha_01
+[2026-12-22 19:24:51 INFO ]     Mass offsets: MS1 -5.4 ppm, MS2 -4.0 ppm
+[2026-12-22 19:25:22 INFO ]   Run 4/6: LFQ_TTOF6600_SWATH_Condition_B_Sample_Alpha_01
+[2026-12-22 19:28:07 INFO ]     Mass offsets: MS1 -5.0 ppm, MS2 -3.4 ppm
+[2026-12-22 19:28:39 INFO ]   Run 5/6: LFQ_TTOF6600_SWATH_Condition_B_Sample_Gamma_01
+[2026-12-22 19:31:21 INFO ]     Mass offsets: MS1 -4.6 ppm, MS2 -3.0 ppm
+[2026-12-22 19:31:53 INFO ]   Run 6/6: LFQ_TTOF6600_SWATH_Condition_B_Sample_Beta_01
+[2026-12-22 19:34:25 INFO ]     Mass offsets: MS1 +1.2 ppm, MS2 +3.5 ppm
+[2026-12-22 19:34:57 INFO ] Step 5/8: Combining the runs
+[2026-12-22 19:35:07 INFO ] Step 6/8: FDR and protein inference
+[2026-12-22 19:35:07 INFO ] Modification forms: 188 of 563 precursors confirmed
+[2026-12-22 19:35:11 INFO ] Step 7/8: Quantification
+[2026-12-22 19:35:20 INFO ] Step 8/8: Writing reports
+[2026-12-22 19:35:38 INFO ] Done in 1h 32m 12s, peak memory 24.2 GB
+[2026-12-22 19:35:38 INFO ] Identified: 123,148 precursors, 97,424 peptides, 9,095 protein groups, 8,796 genes
+[2026-12-22 19:35:38 INFO ]   Run                                             precursors   peptides  protein groups
+[2026-12-22 19:35:38 INFO ]   LFQ_TTOF6600_SWATH_Condition_A_Sample_Gamma_01     112,958     89,971           8,753
+[2026-12-22 19:35:38 INFO ]   LFQ_TTOF6600_SWATH_Condition_A_Sample_Beta_01      112,793     89,908           8,831
+[2026-12-22 19:35:38 INFO ]   LFQ_TTOF6600_SWATH_Condition_A_Sample_Alpha_01     112,923     90,061           8,797
+[2026-12-22 19:35:38 INFO ]   LFQ_TTOF6600_SWATH_Condition_B_Sample_Alpha_01     112,777     89,859           8,836
+[2026-12-22 19:35:38 INFO ]   LFQ_TTOF6600_SWATH_Condition_B_Sample_Gamma_01     113,604     90,421           8,845
+[2026-12-22 19:35:38 INFO ]   LFQ_TTOF6600_SWATH_Condition_B_Sample_Beta_01      113,127     89,980           8,800
+[2026-12-22 19:35:38 INFO ] Output folder: /mnt/g/fp25-hye/swath_predlib/dia-quant-output
+[2026-12-22 19:35:38 INFO ]   Files: precursor.parquet, combined_precursor.tsv, combined_peptide.tsv, combined_protein.tsv, combined_gene.tsv, pass_2_library.tsv, fragdia-report.pdf

@@ -1,0 +1,41 @@
+FragDIA: 9095 protein groups, 1 species-ambiguous; DIA-NN 2.3.2 8943, 2.7.0 8947
+                  set species     n median   IQR within_0.5
+               <char>  <char> <int>  <num> <num>      <num>
+ 1:      DIA-NN 2.3.2   Human  5456 -0.004 0.080      0.986
+ 2:      DIA-NN 2.3.2   Yeast  2322 -1.064 0.166      0.959
+ 3:      DIA-NN 2.3.2   Ecoli   434  2.066 0.306      0.878
+ 4:      DIA-NN 2.7.0   Human  5469 -0.006 0.091      0.977
+ 5:      DIA-NN 2.7.0   Yeast  2466 -1.092 0.199      0.937
+ 6:      DIA-NN 2.7.0   Ecoli   571  2.006 0.556      0.783
+ 7: FragDIA Intensity   Human  5610 -0.006 0.156      0.960
+ 8: FragDIA Intensity   Yeast  2523 -1.080 0.287      0.901
+ 9: FragDIA Intensity   Ecoli   518  2.185 0.479      0.712
+10:    FragDIA MaxLFQ   Human  5605  0.009 0.082      0.980
+11:    FragDIA MaxLFQ   Yeast  2522 -1.128 0.177      0.946
+12:    FragDIA MaxLFQ   Ecoli   518  2.300 0.322      0.768
+
+Shared with DIA-NN 2.3.2: 7958 proteins
+   species     n FragDIA_within DIANN_within FragDIA_IQR DIANN_IQR
+    <char> <int>          <num>        <num>       <num>     <num>
+1:   Human  5291          0.990        0.989       0.076     0.078
+2:   Yeast  2253          0.960        0.967       0.164     0.159
+3:   Ecoli   414          0.819        0.886       0.248     0.294
+FragDIA-only (vs DIA-NN 2.3.2): 687
+              set species     n median   IQR within_0.5
+           <char>  <char> <int>  <num> <num>      <num>
+1: FragDIA MaxLFQ   Human   314 -0.021 0.368      0.812
+2: FragDIA MaxLFQ   Yeast   269 -1.042 0.497      0.836
+3: FragDIA MaxLFQ   Ecoli   104  1.963 0.839      0.567
+
+Shared with DIA-NN 2.7.0: 8113 proteins
+   species     n FragDIA_within DIANN_within FragDIA_IQR DIANN_IQR
+    <char> <int>          <num>        <num>       <num>     <num>
+1:   Human  5279          0.989        0.983       0.076     0.087
+2:   Yeast  2341          0.955        0.952       0.167     0.187
+3:   Ecoli   493          0.785        0.840       0.305     0.441
+FragDIA-only (vs DIA-NN 2.7.0): 532
+              set species     n median   IQR within_0.5
+           <char>  <char> <int>  <num> <num>      <num>
+1: FragDIA MaxLFQ   Human   326 -0.007 0.326      0.834
+2: FragDIA MaxLFQ   Yeast   181 -1.058 0.454      0.834
+3: FragDIA MaxLFQ   Ecoli    25  1.550 1.617      0.440

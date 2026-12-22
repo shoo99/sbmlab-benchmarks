@@ -1,0 +1,13 @@
+set,species,n,median,IQR,within_0.5
+DIA-NN 2.3.2,Human,5456,-0.004,0.08,0.986
+DIA-NN 2.3.2,Yeast,2322,-1.064,0.166,0.959
+DIA-NN 2.3.2,Ecoli,434,2.066,0.306,0.878
+DIA-NN 2.7.0,Human,5469,-0.006,0.091,0.977
+DIA-NN 2.7.0,Yeast,2466,-1.092,0.199,0.937
+DIA-NN 2.7.0,Ecoli,571,2.006,0.556,0.783
+FragDIA Intensity,Human,5610,-0.006,0.156,0.96
+FragDIA Intensity,Yeast,2523,-1.08,0.287,0.901
+FragDIA Intensity,Ecoli,518,2.185,0.479,0.712
+FragDIA MaxLFQ,Human,5605,0.009,0.082,0.98
+FragDIA MaxLFQ,Yeast,2522,-1.128,0.177,0.946
+FragDIA MaxLFQ,Ecoli,518,2.3,0.322,0.768

@@ -1,0 +1,7 @@
+quant,species,n,median,IQR,within_0.5
+Intensity,Human,4552,0.033,0.3,0.848
+Intensity,Yeast,1763,-1.103,0.452,0.732
+Intensity,Ecoli,335,2.275,0.985,0.469
+MaxLFQ Intensity,Human,4542,0.01,0.178,0.954
+MaxLFQ Intensity,Yeast,1761,-0.953,0.26,0.882
+MaxLFQ Intensity,Ecoli,335,1.865,0.454,0.761

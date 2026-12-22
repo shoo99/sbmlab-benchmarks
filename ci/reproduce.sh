@@ -74,6 +74,13 @@ if [ "$GROUP" = r ] || [ "$GROUP" = all ]; then
   check_out diann-2.7-hye "Rscript filt.R" filt.out
   run_ok diann-2.7-hye "Rscript export_fc.R"
   same_file diann-2.7-hye/fc_both_versions.csv
+  check_out fragpipe25-hye "Rscript score_fragdia.R" score_fragdia.out
+  same_file fragpipe25-hye/fragdia_scores.csv
+  check_out fragpipe25-hye "Rscript score_variants.R blend=swath_fragdia_combined_protein.tsv ms2=fragdia_ms2_combined_protein.tsv ms1=fragdia_ms1_combined_protein.tsv" score_intensity_modes.out
+  check_out fragpipe25-hye "Rscript score_variants.R norm3_default=swath_fragdia_combined_protein.tsv norm1=fragdia_norm1_combined_protein.tsv norm0=fragdia_norm0_combined_protein.tsv" score_normalization.out
+  check_out fragpipe25-hye "Rscript ecoli_check.R" ecoli_check.out
+  run_ok fragpipe25-hye "Rscript export_fc.R"
+  same_file fragpipe25-hye/fc_three.csv
   check_out de-pipeline-check/diann270 "Rscript diann_limma.R" diann_limma.out
   same_file de-pipeline-check/diann270/limma_results_filtered.csv
   check_out limma-3v3-sim "Rscript three_vs_three.R" output.txt

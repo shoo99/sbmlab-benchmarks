@@ -1,0 +1,20 @@
+        sp     n median   IQR within_0.5           set           column
+    <char> <int>  <num> <num>      <num>        <char>           <char>
+ 1:  Human  5605  0.038 0.084      0.981         norm0 MaxLFQ Intensity
+ 2:  Yeast  2522 -1.100 0.174      0.952         norm0 MaxLFQ Intensity
+ 3:  Ecoli   518  2.321 0.328      0.743         norm0 MaxLFQ Intensity
+ 4:  Human  5610  0.022 0.158      0.961         norm0    _01 Intensity
+ 5:  Yeast  2523 -1.053 0.283      0.901         norm0    _01 Intensity
+ 6:  Ecoli   518  2.205 0.475      0.701         norm0    _01 Intensity
+ 7:  Human  5605  0.010 0.084      0.981         norm1 MaxLFQ Intensity
+ 8:  Yeast  2522 -1.130 0.174      0.947         norm1 MaxLFQ Intensity
+ 9:  Ecoli   518  2.293 0.325      0.774         norm1 MaxLFQ Intensity
+10:  Human  5610 -0.006 0.158      0.960         norm1    _01 Intensity
+11:  Yeast  2523 -1.083 0.285      0.901         norm1    _01 Intensity
+12:  Ecoli   518  2.177 0.475      0.718         norm1    _01 Intensity
+13:  Human  5605  0.009 0.082      0.980 norm3_default MaxLFQ Intensity
+14:  Yeast  2522 -1.128 0.177      0.946 norm3_default MaxLFQ Intensity
+15:  Ecoli   518  2.300 0.322      0.768 norm3_default MaxLFQ Intensity
+16:  Human  5610 -0.006 0.156      0.960 norm3_default    _01 Intensity
+17:  Yeast  2523 -1.080 0.287      0.901 norm3_default    _01 Intensity
+18:  Ecoli   518  2.185 0.479      0.712 norm3_default    _01 Intensity

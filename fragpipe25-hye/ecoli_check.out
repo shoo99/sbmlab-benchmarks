@@ -1,0 +1,16 @@
+shared E. coli 414 
+median log2(B/A): FragDIA 2.303, DIA-NN 2.093; median difference FragDIA - DIA-NN: A side 0.376, B side 0.605
+               q     n FragDIA_median DIANN_median FragDIA_within DIANN_within
+          <fctr> <int>          <num>        <num>          <num>        <num>
+1:  A lowest 25%   104           2.36         2.12           0.75         0.89
+2:           2nd   103           2.29         2.06           0.78         0.88
+3:           3rd   103           2.32         2.08           0.87         0.85
+4: A highest 25%   104           2.27         2.10           0.93         0.94
+   A_all3_FragDIA
+            <num>
+1:           0.88
+2:           0.95
+3:           0.98
+4:           0.97
+Human shared 5291: median log2 FragDIA -0.003 DIA-NN 0.018
+Yeast shared 2253: median log2 FragDIA -1.144 DIA-NN -1.042

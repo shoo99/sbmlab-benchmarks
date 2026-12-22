@@ -1,0 +1,18 @@
+rows in combined_protein.tsv: 7992 
+contaminant rows: 0 
+   species     N
+    <char> <int>
+1:   Yeast  2262
+2:   Human  5105
+3:    <NA>     5
+4:   Ecoli   620
+              quant species     n median   IQR within_0.5
+             <char>  <char> <int>  <num> <num>      <num>
+1:        Intensity   Human  4552  0.033 0.300      0.848
+2:        Intensity   Yeast  1763 -1.103 0.452      0.732
+3:        Intensity   Ecoli   335  2.275 0.985      0.469
+4: MaxLFQ Intensity   Human  4542  0.010 0.178      0.954
+5: MaxLFQ Intensity   Yeast  1761 -0.953 0.260      0.882
+6: MaxLFQ Intensity   Ecoli   335  1.865 0.454      0.761
+Intensity         cells with a value: 87.7%
+MaxLFQ Intensity  cells with a value: 86.9%
