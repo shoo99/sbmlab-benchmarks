@@ -97,23 +97,23 @@ Area: statistics · Scored against: null (no group effect; fake labels within ba
 
 Area: databases · Scored against: none (status, latency, reported release and whether the documented example still works, over time) · [issue #9](https://github.com/shoo99/sbmlab-benchmarks/issues/9) (no post yet)
 
-**weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-16 (8 runs)**
+**weekly checks, github-actions ubuntu-24.04, 2026-11-04 to 2026-12-23 (9 runs)**
 
 | Tool | uptime_share (main endpoint (human SOD1 example)) | example_ok_share (main endpoint (human SOD1 example)) | median_seconds (main endpoint (human SOD1 example)) | p95_seconds (main endpoint (human SOD1 example)) | release_changes (main endpoint (human SOD1 example)) |
 |---|---|---|---|---|---|
-| UniProt | 1.0 | 1.0 | 0.843 | 16.738 | 1 |
-| Ensembl | 0.625 | 0.625 | 9.562 | 26.417 | 0 |
-| NCBI Gene | 1.0 | 1.0 | 0.097 | 0.198 |  |
-| ClinVar | 1.0 | 1.0 | 0.114 | 0.418 |  |
-| RCSB PDB | 1.0 | 1.0 | 0.102 | 0.206 |  |
-| AlphaFold DB | 1.0 | 1.0 | 0.333 | 0.57 | 0 |
-| InterPro | 1.0 | 1.0 | 0.67 | 1.162 | 1 |
-| QuickGO | 1.0 | 1.0 | 0.463 | 0.755 |  |
-| STRING | 1.0 | 1.0 | 0.31 | 0.378 | 0 |
-| Reactome | 1.0 | 1.0 | 0.824 | 1.111 | 0 |
-| KEGG | 1.0 | 1.0 | 1.155 | 1.358 |  |
-| GEO | 1.0 | 1.0 | 0.121 | 1.622 |  |
-| PRIDE | 1.0 | 1.0 | 1.139 | 24.74 |  |
+| UniProt | 1.0 | 1.0 | 0.867 | 16.738 | 1 |
+| Ensembl | 0.6667 | 0.6667 | 5.636 | 26.417 | 0 |
+| NCBI Gene | 1.0 | 1.0 | 0.142 | 0.264 |  |
+| ClinVar | 1.0 | 1.0 | 0.128 | 0.418 |  |
+| RCSB PDB | 1.0 | 1.0 | 0.11 | 0.223 |  |
+| AlphaFold DB | 1.0 | 1.0 | 0.316 | 0.57 | 0 |
+| InterPro | 1.0 | 1.0 | 0.724 | 1.162 | 1 |
+| QuickGO | 1.0 | 1.0 | 0.511 | 0.755 |  |
+| STRING | 1.0 | 1.0 | 0.302 | 0.378 | 0 |
+| Reactome | 1.0 | 1.0 | 0.794 | 1.111 | 1 |
+| KEGG | 1.0 | 1.0 | 1.135 | 1.358 |  |
+| GEO | 1.0 | 1.0 | 0.126 | 1.622 |  |
+| PRIDE | 1.0 | 1.0 | 1.191 | 24.74 |  |
 
 **bioinfo-db-check reference: 2026-10-13 ~23:00 KST, home network in Seoul, 2 rounds x 5 calls**
 
