@@ -81,6 +81,12 @@ if [ "$GROUP" = r ] || [ "$GROUP" = all ]; then
   check_out fragpipe25-hye "Rscript ecoli_check.R" ecoli_check.out
   run_ok fragpipe25-hye "Rscript export_fc.R"
   same_file fragpipe25-hye/fc_three.csv
+  check_out diann-norm-270 "Rscript score_norm.R" score_norm.out
+  same_file diann-norm-270/norm_scores.csv
+  same_file diann-norm-270/fc_norm.csv
+  check_out diann-norm-270 "Rscript calls_norm.R" calls_norm.out
+  same_file diann-norm-270/norm_calls.csv
+  check_out diann-norm-270 "Rscript check_reuse.R" check_reuse.out
   check_out de-pipeline-check/diann270 "Rscript diann_limma.R" diann_limma.out
   same_file de-pipeline-check/diann270/limma_results_filtered.csv
   check_out limma-3v3-sim "Rscript three_vs_three.R" output.txt

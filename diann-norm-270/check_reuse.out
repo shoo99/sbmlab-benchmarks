@@ -1,0 +1,12 @@
+full : groups 8947 | shared with full 8947 | proteins/run 8540.7 | cells differing in NA 0 | |dlog2| median 0 max 0 
+   HUMAN n=5469 median -0.006 within 97.7%
+   YEAST n=2466 median -1.092 within 93.7%
+   ECOLI n=571 median 2.006 within 78.3%
+default : groups 9012 | shared with full 8877 | proteins/run 8616.8 | cells differing in NA 930 | |dlog2| median 0.497 max 9.25 
+   HUMAN n=5530 median -0.013 within 98.9%
+   YEAST n=2498 median -1.049 within 96.2%
+   ECOLI n=588 median 1.857 within 76.2%
+default_fixed14 : groups 8947 | shared with full 8947 | proteins/run 8540.7 | cells differing in NA 0 | |dlog2| median 0 max 0 
+   HUMAN n=5469 median -0.006 within 97.7%
+   YEAST n=2466 median -1.092 within 93.7%
+   ECOLI n=571 median 2.006 within 78.3%

@@ -1,0 +1,220 @@
+
+DIA-NN 2.7.0 Academia  (Data-Independent Acquisition by Neural Networks)
+Compiled on Sep 15 2026 21:29:05
+Current date and time: Wed Dec 23 10:49:20 2026
+CPU: GenuineIntel Intel(R) Core(TM) i9-14900K
+SIMD instructions: AVX AVX2 FMA SSE4.1 SSE4.2 
+Logical CPU cores: 32
+74Gb out of 127Gb RAM is free
+diann.exe --f G:\diann-clean\raw\LFQ_TTOF6600_SWATH_Condition_A_Sample_Alpha_01.wiff --f G:\diann-clean\raw\LFQ_TTOF6600_SWATH_Condition_A_Sample_Beta_01.wiff --f G:\diann-clean\raw\LFQ_TTOF6600_SWATH_Condition_A_Sample_Gamma_01.wiff --f G:\diann-clean\raw\LFQ_TTOF6600_SWATH_Condition_B_Sample_Alpha_01.wiff --f G:\diann-clean\raw\LFQ_TTOF6600_SWATH_Condition_B_Sample_Beta_01.wiff --f G:\diann-clean\raw\LFQ_TTOF6600_SWATH_Condition_B_Sample_Gamma_01.wiff --lib C:\diann-hye\v270\lib\hye.predicted.speclib --fasta C:\diann-hye\hye_sp.fasta --temp G:\diann-clean\quant_v270 --threads 24 --verbose 1 --qvalue 0.01 --matrices --unimod4 --var-mods 1 --var-mod UniMod:35,15.994915,M --reanalyse --rt-profiling --use-quant --mass-acc 14 --mass-acc-ms1 10 --window 9 --out G:\diann-clean\norm270\default_fixed14\report.parquet 
+
+Thread number set to 24
+Output will be filtered at 0.01 FDR
+Precursor/protein x samples expression level matrices will be saved along with the main report
+Cysteine carbamidomethylation enabled as a fixed modification
+Maximum number of variable modifications set to 1
+Modification UniMod:35 with mass delta 15.9949 at M will be considered as variable
+MBR enabled; .quant files will only be saved to disk during the first pass
+The spectral library (if generated) will retain the original spectra but will include empirically-aligned RTs
+Existing .quant files will be used
+Scan window radius set to 9
+Mass accuracy will be fixed to 1.4e-05 (MS2) and 1e-05 (MS1)
+WARNING: peptidoform scoring enabled because variable modifications have been declared; to disable, use --no-peptidoforms
+The following variable modifications will be localised: UniMod:35 
+
+6 files will be processed
+[0:00] Loading spectral library C:\diann-hye\v270\lib\hye.predicted.speclib
+[0:05] Library annotated with sequence database(s): C:\diann-hye\hye_sp.fasta
+[0:06] Spectral library loaded: 31635 protein isoforms, 41965 protein groups and 6370129 precursors in 2411108 elution groups (targets and decoys).
+[0:06] Loading protein annotations from FASTA C:\diann-hye\hye_sp.fasta
+[0:07] Annotating library proteins with information from the FASTA database
+[0:07] Gene names missing for some isoforms
+[0:07] Library contains 31635 proteins, and 30696 genes
+[0:12] Initialising library
+
+First pass: generating a spectral library from DIA data
+[0:29] Cross-run analysis
+[0:29] Reading quantification information: 6 files
+[0:53] Target precursors at 1% global q-value: 111876
+[0:54] Quantifying peptides
+[1:53] Assembling protein groups
+[1:55] Quantifying proteins
+[1:55] Calculating q-values for protein and gene groups
+[1:58] Calculating global q-values for protein and gene groups
+[1:58] Protein groups with global q-value <= 0.01: 9329
+[2:01] Compressed report saved to G:\diann-clean\norm270\default_fixed14\report-first-pass.parquet. Use R 'arrow' or Python 'PyArrow' package to process
+[2:01] Site report saved to G:\diann-clean\norm270\default_fixed14\report-first-pass.site_report.parquet
+[2:01] Saving precursor levels matrix
+[2:02] Precursor levels matrix (1% precursor and protein group FDR) saved to G:\diann-clean\norm270\default_fixed14\report-first-pass.pr_matrix.tsv.
+[2:02] Manifest saved to G:\diann-clean\norm270\default_fixed14\report-first-pass.manifest.txt
+[2:02] Stats report saved to G:\diann-clean\norm270\default_fixed14\report-first-pass.stats.tsv
+[2:02] Generating spectral library:
+[2:06] 133009 target and 8614 decoy precursors saved
+[2:06] Spectral library saved to G:\diann-clean\norm270\default_fixed14\report-lib.parquet
+
+[2:06] Loading spectral library G:\diann-clean\norm270\default_fixed14\report-lib.parquet
+[2:09] Spectral library loaded: 15585 protein isoforms, 15441 protein groups and 141623 precursors in 122024 elution groups (targets and decoys).
+[2:09] Loading protein annotations from FASTA C:\diann-hye\hye_sp.fasta
+[2:10] Annotating library proteins with information from the FASTA database
+[2:10] Gene names missing for some isoforms
+[2:10] Library contains 15585 proteins, and 15102 genes
+[2:10] Initialising library
+[2:11] Saving the library to G:\diann-clean\norm270\default_fixed14\report-lib.parquet.skyline.speclib
+
+
+Second pass: using the newly created spectral library to reanalyse the data
+
+[2:11] File #1/6
+[2:11] Loading run G:\diann-clean\raw\LFQ_TTOF6600_SWATH_Condition_A_Sample_Alpha_01.wiff
+[26:25] Pre-processing...
+[26:26] 1895 MS1 and 187605 MS2 scans in 1895 (inferred) and 1895 (encoded) cycles, 133009 precursors in range
+[26:27] Calibrating with mass accuracies 24 (MS1), 25 (MS2)
+[26:28] RT window set to 2.44874
+[26:28] Recommended MS1 mass accuracy setting: 17 ppm
+[26:29] Searching decoys
+[26:37] Main search
+[26:51] Removing low confidence identifications
+[27:06] Removing interfering precursors
+[27:09] Training neural networks on 110908 target and 117755 decoy PSMs
+[28:14] Training neural networks on 110908 target and 117024 decoy PSMs
+[29:17] Precursors at 1% peptidoform FDR: 100616
+[29:17] Number of IDs at 0.01 FDR: 103043
+[29:17] Calculating protein q-values
+[29:18] Number of genes identified at 1% FDR: 8841 (precursor-level), 8634 (protein-level) (inference performed using proteotypic peptides only)
+[29:18] Quantification
+[29:20] Precursors with scored PTMs at 1% FDR: 263 out of 287 considered
+[29:20] Precursors with all scored PTM sites unoccupied at 1% FDR: 100584
+[29:20] Precursors with PTMs localised (when required) with > 90% confidence: 249 out of 263
+
+[29:22] File #2/6
+[29:22] Loading run G:\diann-clean\raw\LFQ_TTOF6600_SWATH_Condition_A_Sample_Beta_01.wiff
+[53:30] Pre-processing...
+[53:31] 1895 MS1 and 187605 MS2 scans in 1895 (inferred) and 1895 (encoded) cycles, 133009 precursors in range
+[53:31] Calibrating with mass accuracies 24 (MS1), 25 (MS2)
+[53:33] RT window set to 2.48302
+[53:33] Recommended MS1 mass accuracy setting: 16 ppm
+[53:34] Searching decoys
+[53:42] Main search
+[53:57] Removing low confidence identifications
+[54:11] Removing interfering precursors
+[54:14] Training neural networks on 110863 target and 118304 decoy PSMs
+[55:19] Training neural networks on 110863 target and 117442 decoy PSMs
+[56:22] Precursors at 1% peptidoform FDR: 99409
+[56:22] Number of IDs at 0.01 FDR: 101164
+[56:22] Calculating protein q-values
+[56:22] Number of genes identified at 1% FDR: 8634 (precursor-level), 8483 (protein-level) (inference performed using proteotypic peptides only)
+[56:22] Quantification
+[56:25] Precursors with scored PTMs at 1% FDR: 255 out of 267 considered
+[56:25] Precursors with all scored PTM sites unoccupied at 1% FDR: 99437
+[56:25] Precursors with PTMs localised (when required) with > 90% confidence: 243 out of 255
+
+[56:27] File #3/6
+[56:27] Loading run G:\diann-clean\raw\LFQ_TTOF6600_SWATH_Condition_A_Sample_Gamma_01.wiff
+[80:34] Pre-processing...
+[80:36] 1895 MS1 and 187605 MS2 scans in 1895 (inferred) and 1895 (encoded) cycles, 133009 precursors in range
+[80:36] Calibrating with mass accuracies 26 (MS1), 25 (MS2)
+[80:37] RT window set to 2.50378
+[80:37] Recommended MS1 mass accuracy setting: 16 ppm
+[80:38] Searching decoys
+[80:47] Main search
+[81:02] Removing low confidence identifications
+[81:16] Removing interfering precursors
+[81:19] Training neural networks on 110917 target and 117569 decoy PSMs
+[82:23] Training neural networks on 110917 target and 116704 decoy PSMs
+[83:25] Precursors at 1% peptidoform FDR: 100010
+[83:25] Number of IDs at 0.01 FDR: 102611
+[83:25] Calculating protein q-values
+[83:25] Number of genes identified at 1% FDR: 8713 (precursor-level), 8505 (protein-level) (inference performed using proteotypic peptides only)
+[83:25] Quantification
+[83:28] Precursors with scored PTMs at 1% FDR: 271 out of 280 considered
+[83:28] Precursors with all scored PTM sites unoccupied at 1% FDR: 100155
+[83:28] Precursors with PTMs localised (when required) with > 90% confidence: 257 out of 271
+
+[83:30] File #4/6
+[83:30] Loading run G:\diann-clean\raw\LFQ_TTOF6600_SWATH_Condition_B_Sample_Alpha_01.wiff
+[106:41] Pre-processing...
+[106:42] 1895 MS1 and 187605 MS2 scans in 1895 (inferred) and 1895 (encoded) cycles, 133009 precursors in range
+[106:42] Calibrating with mass accuracies 24 (MS1), 25 (MS2)
+[106:44] RT window set to 2.49776
+[106:44] Recommended MS1 mass accuracy setting: 14 ppm
+[106:45] Searching decoys
+[106:53] Main search
+[107:07] Removing low confidence identifications
+[107:22] Removing interfering precursors
+[107:25] Training neural networks on 110943 target and 116158 decoy PSMs
+[108:29] Training neural networks on 110943 target and 115723 decoy PSMs
+[109:32] Precursors at 1% peptidoform FDR: 101047
+[109:32] Number of IDs at 0.01 FDR: 102366
+[109:32] Calculating protein q-values
+[109:32] Number of genes identified at 1% FDR: 8937 (precursor-level), 8545 (protein-level) (inference performed using proteotypic peptides only)
+[109:32] Quantification
+[109:35] Precursors with scored PTMs at 1% FDR: 257 out of 275 considered
+[109:35] Precursors with all scored PTM sites unoccupied at 1% FDR: 100790
+[109:35] Precursors with PTMs localised (when required) with > 90% confidence: 250 out of 257
+
+[109:37] File #5/6
+[109:37] Loading run G:\diann-clean\raw\LFQ_TTOF6600_SWATH_Condition_B_Sample_Beta_01.wiff
+[132:41] Pre-processing...
+[132:42] 1895 MS1 and 187605 MS2 scans in 1895 (inferred) and 1895 (encoded) cycles, 133009 precursors in range
+[132:42] Calibrating with mass accuracies 24 (MS1), 25 (MS2)
+[132:44] RT window set to 2.44893
+[132:44] Recommended MS1 mass accuracy setting: 18 ppm
+[132:45] Searching decoys
+[132:53] Main search
+[133:08] Removing low confidence identifications
+[133:22] Removing interfering precursors
+[133:25] Training neural networks on 110857 target and 118009 decoy PSMs
+[134:29] Training neural networks on 110857 target and 117123 decoy PSMs
+[135:32] Precursors at 1% peptidoform FDR: 99392
+[135:32] Number of IDs at 0.01 FDR: 101968
+[135:32] Calculating protein q-values
+[135:32] Number of genes identified at 1% FDR: 8633 (precursor-level), 8504 (protein-level) (inference performed using proteotypic peptides only)
+[135:32] Quantification
+[135:35] Precursors with scored PTMs at 1% FDR: 257 out of 276 considered
+[135:35] Precursors with all scored PTM sites unoccupied at 1% FDR: 99514
+[135:35] Precursors with PTMs localised (when required) with > 90% confidence: 248 out of 257
+
+[135:37] File #6/6
+[135:37] Loading run G:\diann-clean\raw\LFQ_TTOF6600_SWATH_Condition_B_Sample_Gamma_01.wiff
+[158:47] Pre-processing...
+[158:49] 1895 MS1 and 187605 MS2 scans in 1895 (inferred) and 1895 (encoded) cycles, 133009 precursors in range
+[158:49] Calibrating with mass accuracies 26 (MS1), 25 (MS2)
+[158:51] RT window set to 2.51224
+[158:51] Recommended MS1 mass accuracy setting: 15 ppm
+[158:52] Searching decoys
+[159:00] Main search
+[159:15] Removing low confidence identifications
+[159:29] Removing interfering precursors
+[159:32] Training neural networks on 110946 target and 118090 decoy PSMs
+[160:36] Training neural networks on 110946 target and 117214 decoy PSMs
+[161:39] Precursors at 1% peptidoform FDR: 100227
+[161:39] Number of IDs at 0.01 FDR: 102757
+[161:39] Calculating protein q-values
+[161:39] Number of genes identified at 1% FDR: 8732 (precursor-level), 8573 (protein-level) (inference performed using proteotypic peptides only)
+[161:39] Quantification
+[161:42] Precursors with scored PTMs at 1% FDR: 254 out of 276 considered
+[161:42] Precursors with all scored PTM sites unoccupied at 1% FDR: 100129
+[161:42] Precursors with PTMs localised (when required) with > 90% confidence: 244 out of 254
+
+[161:44] Cross-run analysis
+[161:44] Reading quantification information: 6 files
+[161:47] Target precursors at 1% global q-value: 110178
+[161:47] Quantifying peptides
+[163:51] Quantification parameters: 0.403493, 0.0574836, 3.11452, 0.011494, 0.0125063, 0.0121772, 0.152233, 0.158776, 0.151574, 0.0133434, 0.0140792, 0.0137431, 0.120279, 0.140744, 0.137407, 0.0111486
+[164:15] Quantifying proteins
+[164:15] Calculating q-values for protein and gene groups
+[164:16] Calculating global q-values for protein and gene groups
+[164:16] Protein groups with global q-value <= 0.01: 9146
+[164:19] Compressed report saved to G:\diann-clean\norm270\default_fixed14\report.parquet. Use R 'arrow' or Python 'PyArrow' package to process
+[164:19] Site report saved to G:\diann-clean\norm270\default_fixed14\report.site_report.parquet
+[164:19] Saving precursor levels matrix
+[164:20] Precursor levels matrix (1% precursor and protein group FDR) saved to G:\diann-clean\norm270\default_fixed14\report.pr_matrix.tsv.
+[164:20] Saving protein group levels matrix
+[164:20] Protein groups matrix saved to G:\diann-clean\norm270\default_fixed14\report.pg_matrix.tsv.
+[164:20] Saving gene group levels matrix
+[164:20] Gene groups matrix saved to G:\diann-clean\norm270\default_fixed14\report.gg_matrix.tsv.
+[164:20] Saving unique genes levels matrix
+[164:20] Unique genes matrix saved to G:\diann-clean\norm270\default_fixed14\report.unique_genes_matrix.tsv.
+[164:20] Manifest saved to G:\diann-clean\norm270\default_fixed14\report.manifest.txt
+[164:20] Stats report saved to G:\diann-clean\norm270\default_fixed14\report.stats.tsv
+

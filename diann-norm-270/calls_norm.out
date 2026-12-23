@@ -1,0 +1,64 @@
+proteins complete in 6 runs in all three: 8353 
+sp
+Ecoli Human Yeast 
+  551  5410  2392 
+                [,1]      [,2]         [,3]      [,4]                 
+set             "default" "no_rt_norm" "no_norm" "no_norm_then_median"
+human_run_range "0.037"   "0.036"      "0.141"   "0.183"              
+median_cv       "4.3"     "4.3"        "5.4"     "4.1"                
+med_H           "-0.012"  "-0.014"     " 0.028"  " 0.153"             
+med_Y           "-1.053"  "-1.054"     "-1.012"  "-0.887"             
+med_E           "1.880"   "1.883"      "1.924"   "2.049"              
+wH              "99.2"    "99.2"       "99.2"    "98.8"               
+wY              "96.9"    "96.9"       "96.6"    "95.2"               
+wE              "79.5"    "79.1"       "80.6"    "84.4"               
+H_called        " 192"    " 210"       " 118"    "3303"               
+Y_called        "2285"    "2283"       "2305"    "2281"               
+E_called        "534"     "535"        "541"     "546"                
+FDP             " 6.4"    " 6.9"       " 4.0"    "53.9"               
+H_fc1.1         " 148"    " 155"       " 118"    "2741"               
+H_fc1.2         " 73"     " 69"        " 77"     "277"                
+H_fc            "13"      "12"         "16"      "21"                 
+Y_fc            "2251"    "2253"       "2260"    "2184"               
+E_fc            "534"     "535"        "541"     "543"                
+FDP_fc          "0.46"    "0.43"       "0.57"    "0.76"               
+                [,5]                          [,6]               
+set             "no_norm_then_centred_median" "no_norm_then_mode"
+human_run_range "0.057"                       "0.038"            
+median_cv       "4.2"                         "4.3"              
+med_H           " 0.041"                      "-0.015"           
+med_Y           "-0.999"                      "-1.055"           
+med_E           "1.937"                       "1.881"            
+wH              "99.2"                        "99.2"             
+wY              "96.4"                        "96.9"             
+wE              "81.1"                        "78.8"             
+H_called        " 369"                        " 213"             
+Y_called        "2269"                        "2284"             
+E_called        "537"                         "535"              
+FDP             "11.6"                        " 7.0"             
+H_fc1.1         " 173"                        " 157"             
+H_fc1.2         " 73"                         " 70"              
+H_fc            "15"                          "12"               
+Y_fc            "2228"                        "2254"             
+E_fc            "536"                         "535"              
+FDP_fc          "0.54"                        "0.43"             
+
+human per-run medians relative to their mean
+                                A1     A2     A3    B1     B2     B3
+default                      0.016  0.000  0.009 0.012 -0.015 -0.021
+no_rt_norm                   0.007  0.010  0.009 0.012 -0.012 -0.024
+no_norm                      0.003 -0.030 -0.010 0.090 -0.051 -0.002
+no_norm_then_median         -0.103 -0.060 -0.061 0.081  0.073  0.070
+no_norm_then_centred_median -0.029 -0.015 -0.013 0.028  0.016  0.014
+no_norm_then_mode            0.007  0.011  0.009 0.013 -0.015 -0.025
+
+pooled log2(B/A) of all proteins: median and half-sample mode (README check: both should be near 0)
+                            median   mode
+default                     -0.037 -0.003
+no_rt_norm                  -0.039 -0.006
+no_norm                      0.003  0.036
+no_norm_then_median          0.128  0.161
+no_norm_then_centred_median  0.016  0.050
+no_norm_then_mode           -0.040 -0.007
+
+per-run shift applied by the raw-intensity median, B minus A: 0.125 
